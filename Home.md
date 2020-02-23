@@ -4,6 +4,8 @@
 * 소개 
 * 스터디 한주 6개 item 3인 발표
 
+## 1주차 
+
 ## CHAPTER 2 객체 생성과 파괴 
 * [[item 1] 생성자 대신 정적 팩터리 메서드를 고려하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-1) 
 * [[item 2] 생성자에 매개변수가 많다면 빌더를 고려하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-2)
