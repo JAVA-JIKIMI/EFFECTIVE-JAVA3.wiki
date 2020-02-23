@@ -17,7 +17,7 @@
 * [[item 7] 다 쓴 객체 참조를 해제하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-7)
 * [[item 8] finalizer와 cleaner 사용을 피하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-8)
 * [[item 9] try-finally보다는 try-with-resources를 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-9)
-** CHAPTER 3 모든 객체의 공통 메서드  
+## CHAPTER 3 모든 객체의 공통 메서드  
 * [[item 10] equals는 일반 규약을 지켜 재정의하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-10)
 
 ## 4주차 
