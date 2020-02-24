@@ -122,8 +122,10 @@ Point 클래스
 ```java
 Point p1 = Point.convertStringToPoint("1000 500");
 Point p2 = Point.convertStringToPoint("300 500");
-```
-
+```  
+  
+[전체코드](https://github.com/sungjaeyoon/Algorithm/commit/40de337b15a890f64895886f542cd32a4f88858e)
+    
 ---
 
 ## 정리
