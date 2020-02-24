@@ -6,7 +6,13 @@
 ### 싱글턴을 만드는 방식 두가지
 * public static 멤버가 final 필드인 방식
 * 정적 팩토리 메서드를 public static 멤버로 제공 
-# 두방식 모두 생성자는 private로 감춰두고 유일한 인스턴스에 접근할 수 있는 수단으로 public static 멤버를 하나 마련해둔다. 
+
+* [x] 두방식 모두 생성자는 private로 감춰두고 유일한 인스턴스에 접근할 수 있는 수단으로 public static 멤버를 하나 마련해둔다. 
+ * **@RequestMapping**과 **@PathVariable** 애너테이션을 사용하여 스프링 MVC 핸들러 메서드가 자신이 조회한 데이터를 REST 서비스로 발행
+ * REST 서비스의 페이로드(전송하려는 데이터)를 생성하는 다양한 메커니즘 중 하나인 **MarshallingView** 클래스 사용
+* [ ] 애플리케이션에서 쓸 데이터를 서드파티 REST 서비스에서 가져오는 것
+
+# 
 
 ```java 
 
