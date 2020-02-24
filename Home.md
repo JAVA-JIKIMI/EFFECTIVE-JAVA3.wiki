@@ -19,8 +19,17 @@ Chapter 2 객체 생성과 파괴
 * [[item 9] try-finally보다는 try-with-resources를 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-9)
 
 Chapter 3 모든 객체의 공통 메서드  
-
 * [[item 10] equals는 일반 규약을 지켜 재정의하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-10)
+* [[item 11] equals는 재정의하려거든 hashCode도 재정의하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-11)
+* [[item 12] toString을 항상 재정의하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-12)
 
 ## 3주차 
+* [[item 13] clone 재정의는 주의해서 진행하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-13)
+* [[item 14] Comparable을 구현할지 고려하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-14)
+
+Chapter 4 클래스와 인터페이스   
+* [[item 15] 클래스와 멤버의 접근 권한을 최소화하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-15)
+* [[item 16] public 클래스에서는 public 필드가 아닌 접근자 메서드를 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-16)
+* [[item 17] 변경 가능성을 최소화하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-17)
+* [[item 18] 상속보다는 컴포지션을 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-18)
 
