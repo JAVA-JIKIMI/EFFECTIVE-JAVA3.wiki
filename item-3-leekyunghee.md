@@ -5,7 +5,7 @@
 
 ### 싱글턴을 만드는 방식 
 * public static 멤버가 final 필드인 방식
-* 정적 팩토리 메서드를 public static 멤버로 제공 
+* 정적 팩토리 메서드를 public static 멤버로 제공하는 방식  
 * [x] 두방식 모두 생성자는 private로 감춰두고 유일한 인스턴스에 접근할 수 있는 수단으로 public static 멤버를 하나 마련해둔다. 
 
 * 원소가 하나인 열거 타입을 선언하는 방식 
