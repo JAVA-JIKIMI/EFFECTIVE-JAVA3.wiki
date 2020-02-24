@@ -113,15 +113,15 @@ public Point(int x, int y) {
 		this.x = x;
 		this.y = y;
 	}
-public static Point convertStringtoPoint(String str) {
+public static Point convertStringToPoint(String str) {
 	String []arr = str.split(" ");
 	return new Point(Integer.parseInt(arr[0]), Integer.parseInt(arr[1]));
 }
 ```
 Point 클래스
 ```java
-Point p1 = Point.convertStringtoPoint("1000 500");
-Point p2 = Point.convertStringtoPoint("300 500");
+Point p1 = Point.convertStringToPoint("1000 500");
+Point p2 = Point.convertStringToPoint("300 500");
 ```
 
 ---
