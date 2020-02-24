@@ -100,7 +100,7 @@ List<Complaint> litany = Collections.list(someList);
 
 ---
 
-# 예제
+## 예제
 
 알고리즘 문제 풀이중 평소같았다면 X, Y 좌표를 스트링으로 받아 Point로 변환하는 함수를 생성자로 생성했을 텐데
 정적 팩터리 메소드로 구현해보았다.
