@@ -100,6 +100,32 @@ List<Complaint> litany = Collections.list(someList);
 
 ---
 
+# 예제
+
+알고리즘 문제 풀이중 평소같았다면 X, Y 좌표를 스트링으로 받아 Point로 변환하는 함수를 생성자로 생성했을 텐데
+정적 팩터리 메소드로 구현해보았다.
+
+입력예시) 1000 500
+
+```java
+public Point(int x, int y) {
+		super();
+		this.x = x;
+		this.y = y;
+	}
+public static Point convertStringtoPoint(String str) {
+	String []arr = str.split(" ");
+	return new Point(Integer.parseInt(arr[0]), Integer.parseInt(arr[1]));
+}
+```
+Point 클래스
+```java
+Point p1 = Point.convertStringtoPoint("1000 500");
+Point p2 = Point.convertStringtoPoint("300 500");
+```
+
+---
+
 ## 정리
 정적 팩터리 메서드의 장단점을 이해하고 사용하는 것이 좋다.   
 정적팩터리를 사용하는게 유리한 경우가 많으므로 무작정 `public` 생성자를 제공하던 습관이 있다면 고치자.
