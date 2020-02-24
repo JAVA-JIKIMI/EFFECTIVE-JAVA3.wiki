@@ -124,7 +124,7 @@ Point p1 = Point.convertStringToPoint("1000 500");
 Point p2 = Point.convertStringToPoint("300 500");
 ```  
   
-[전체코드](https://github.com/sungjaeyoon/Algorithm/commit/40de337b15a890f64895886f542cd32a4f88858e)
+[전체코드](https://github.com/sungjaeyoon/Algorithm/blob/master/src/BFS/P9205_%EB%A7%A5%EC%A3%BC_%EB%A7%88%EC%8B%9C%EB%A9%B4%EC%84%9C_%EA%B1%B8%EC%96%B4%EA%B0%80%EA%B8%B0.java)
     
 ---
 
