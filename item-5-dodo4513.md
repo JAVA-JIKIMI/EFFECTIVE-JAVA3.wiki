@@ -4,8 +4,7 @@
 
 ```java 
 String s = new String("bikini");     // 실행될 때마다 String 인스턴스를 새로 만든다. 
-String s = "bikini";    // 하나의 String 인스턴스를 사용한다. 
-}
+String s = "bikini";                 // 하나의 String 인스턴스를 사용한다. 
 ```
 > 생성자 대신 정적 팩토리 메서드를 제공하는 불변 클래스에서는 정적 팩토리 메서드를 사용해 불필요한 객체 생성을 피할 수 있다. 
 
