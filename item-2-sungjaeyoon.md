@@ -16,6 +16,7 @@
 ## 빌더 패턴
 클라이언트는 필수 생성자를 호출해 빌더 객체를 얻고 빌더 객체의 세터메소드를 사용하여 원하는 선택 매개변수를 설정한다.  
 
+### 객체 선언
 ~~~java
 class NutritionFacts{
     private final int servingSize;
@@ -46,9 +47,9 @@ class NutritionFacts{
         public Builder sodium(int val){sodium = val; return this;}
         public Builder carbohydrate(int val){carbohydrate = val; return this;}
 
-
-
-        
+        public NutritionFacts build(){
+            return new NutritionFacts(this);
+        }
     }
     
     private NutritionFacts(Builder builder){
@@ -61,11 +62,16 @@ class NutritionFacts{
     }
 }
 ~~~
+### 클라이언트 코드 
 ~~~java
 NutritionFacts cocaCola = new NutritionFacts.Builder(240,8)
       .calories(100).sodium(20).carbohydrate(27).build();
 ~~~
-필수 매개변수만 선언하고 나머지를
+다음과 같이 빌더패턴을 사용한다면 클라이언트가 코드및 읽기가 쉬워진다.  
+빌더 패턴에 장점만 있는 것은 아니다. 객체를 만드려면 이전에 빌더 객체를 먼저 만들어야한다.  
+빌더 객체의 생성비용이 크지는 않지만 성능에 민감하다면 문제가 될 수 있다.  
+또한 코드가 장황해져서 **매개변수가 4개이상은** 되야 값어치를 한다.  
 
-작성중...
-  
+---
+## 정리 
+생성자나 정적팩터리가 처리해야할 매개변수가 많다면 빌더패턴을 선택하는게 낫다.
