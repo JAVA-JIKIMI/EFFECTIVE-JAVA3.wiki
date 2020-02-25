@@ -45,6 +45,9 @@ class NutritionFacts{
         public Builder fat(int val){fat = val; return this;}
         public Builder sodium(int val){sodium = val; return this;}
         public Builder carbohydrate(int val){carbohydrate = val; return this;}
+
+
+
         
     }
     
@@ -62,6 +65,7 @@ class NutritionFacts{
 NutritionFacts cocaCola = new NutritionFacts.Builder(240,8)
       .calories(100).sodium(20).carbohydrate(27).build();
 ~~~
+필수 매개변수만 선언하고 나머지를
 
 작성중...
   
