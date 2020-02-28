@@ -97,7 +97,16 @@ JDBC에서는 **Connection**이 서비스 인터페이스 역할을, **DriverMan
 
 생성자처럼 API 설명에 명확히 드러나지 않으니 사용자는 정적 팩터리 메서드 방식 클래스를 **인스턴스화할 방법**을 알아내야 한다. 
 
-[정적 팩터리 메서드](https://www.notion.so/2fe7e1dc7efb4bce8e489ebf8f2c08d5)
+|Method|Example|
+|---|---|
+|from|Date d = Date.from(instance);|
+|of|"EnumSet.of(JACK| QUEEN| KING)|
+|valueof|BigInteger.valueOf(Integer.MAX_VALUE)|
+|instance| getInstance"|StackWalker.getInstance(options)|
+|create| newInstance"|"Array.newInstance(classObject| arrayLen);|
+|getType|Files.getFileStore(path)|
+|newType|Files.newBufferedReader(path)|
+|type|Collections.list(legacyLitany);|
 
 ## 정리
 
