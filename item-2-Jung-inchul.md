@@ -132,6 +132,23 @@ public class Student {
 > Q3. 스프링에서는 lombok을 사용하여 Builder 어노테이션만으로 빌더 패턴을 구현할 수 있다. 
 > 그런데 필수 값 설정이 가능할까?
 
+```
+@Builder
+public class  User {
+    @Builder.Default private String name = "incheol";
+    private String address;
+    private Integer age;
+
+    public static void main(String[] args) {
+        User incheol = User.builder()
+                                .address("seongnamsi")
+                                .age(10)
+                                .build();
+    }
+}
+
+```
+
 # 정리
 
 생성자나 정적 팩터리가 처리해야 할 매개변수가 많다면 빌더 패턴을 선택하는 게 더 낫다. 매개변수 중 다수가 필수가 아니거나 같은 타입이면 특히 더 그렇다. 빌더는 점층적 생성자보다 클라이언트 코드를 읽고 쓰기가 훨씬 **간결**하고 자바빈즈보다 훨씬 **안전**하다.
