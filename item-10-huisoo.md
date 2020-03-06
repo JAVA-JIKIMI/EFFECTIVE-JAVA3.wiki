@@ -115,7 +115,7 @@ System.out.println(cp.equals(p)); //false -->클래스가 다르다며 false
 ```
 
 
-##### 추이성 위반 Case
+- 추이성 위반 Case
 ```java
 class ColorPoint extends Point {
   
@@ -147,7 +147,7 @@ System.out.println(p1.equals(cp3)); //false  --> 추이성이 깨졌다. 색상�
 
 
 ```
-##### 무한재귀 발생 case
+- 무한재귀 발생 case
 
 ```java
 class SmellPoint extends Point {
@@ -185,12 +185,10 @@ o가 SmellPoint이므로 SmellPoint의 equals를 탄다.
 상속을 이용할 경우 동치관계가 깨진다. (getClass를 이용하는 경우도 문제가 생긴다.)
 
 
-#### 리스코프 치환 원칙
-- 어떤 타입에 있어 중요하다면, 그 하위 타입에서도 중요하다.
-- 자식 클래스는 부모 클래스에서 가능한 행위를 수행할 수 있어야 한다.
-- 부모.equals(자식) = false
-
-
+- 리스코프 치환 원칙
+> 어떤 타입에 있어 중요하다면, 그 하위 타입에서도 중요하다.
+> 자식 클래스는 부모 클래스에서 가능한 행위를 수행할 수 있어야 한다.
+> 부모.equals(자식) = false
 
 
 ```java
@@ -223,7 +221,7 @@ class Point {
 ```
 
 
-#### 상속대신 컴포지션을 사용하라
+- 상속대신 컴포지션을 사용하라
 상속 대신에 Point 변수를 갖도록 구성한다.
 
 ```java
@@ -254,11 +252,11 @@ public ColorPoint {
 
 
 
-#### 일관성
-- null이 아닌 모든 참조값 x,y에 대해 x.equals(y)를 반복해서 호출하면 항상 true를 반환하거나 항상 false를 반환한다.(불변객체 여부)
+#### 4. 일관성
+> null이 아닌 모든 참조값 x,y에 대해 x.equals(y)를 반복해서 호출하면 항상 true를 반환하거나 항상 false를 반환한다.(불변객체 여부)
 
-#### null아님
-- null이 아닌 모든 참조값 x에 대해 x.equals(null)은 false이다.
+#### 5. null아님
+> null이 아닌 모든 참조값 x에 대해 x.equals(null)은 false이다.
 
 
 
