@@ -51,8 +51,8 @@ public static Boolean valueOf(boolean b) {
 
 ### 입력 매개변수(인자)에 따라 매번 다른 클래스의 객체를 반환할 수 있다. 
 * 인자에 따라서 (팩토리패턴) A 타입일 경우 A 클래스 B 타입일 경우 B클래스 반환  
+* 매개변수에 따라서 다른 클래스를 반환한다. (다형성)  
 
-## 매개변수에 따라서 다른 클래스를 반환한다. (다형성)  
 1. 반환 타입의 하위 타입(상속받은 - 다형성) 이기만 하면 어떤 클래스의 객체를 반환 하던지 상관없다. (인터페이스를 상속을 받던) 
 >  EnumSet 클래스 - 상위 클래스 (아이템 36)는 public 생성자 없이 오직 정적 팩터리만 제공하는데 원소의 수에 따라 두가지 하위 클래스 중 하나의 인스턴스를 반환한다. 
 > 원소가 64개 이하면 원소들을 long 변수 하나로 관리하는 RegularEnumSet의 인스턴스를, 65개 이상이면 long 배열로 관리하는 JumboEnumSet의 인스턴스를 반환한다. 
@@ -88,10 +88,26 @@ public static Boolean valueOf(boolean b) {
 
 > 서비스 제공자가 실제 구현체이다. 
 
+
+``` 서비스 제공자 프레임워크는 3개의 핵심 컴포넌트로 이뤄진다. 
+* **서비스 인터페이스 (service interface)**
+* 제공자가 구현체를 등록할 때 사용하는 **제공자 등록 API (provider registration  API)**
+* 클라이언트가 서비스의 인스턴스를 인스턴스를 얻을 때 사용하는 **서비스 접근 API (service access API)**
+```
+> 종종 **서비스 제공자 인터페이스 (service provider interface)**
+> JDBC 에서는 Connection이 서비스 인터페이스 역할 
+> DriverManager.registerDriver가 제공자 등록 API 역할
+> DriverManager.getConnection이 서비스 접근 API 역할 
+> Driver가 서비스 제공자 인터페이스 역할을 수행 
+
+---  
+
 ## 정적 팩터리 메서드의 단점 
 
-- 상속을 하려면 public이나 protected 생성자가 필요하니 정적 팩터리 메서드만 제공하면 하위 클래스를 만들 수 없다.
-- 정적 팩터리 메서드는 개발자가 찾기 어렵다.
+### 상속을 하려면 public이나 protected 생성자가 필요하니 정적 팩터리 메서드만 제공하면 하위 클래스를 만들 수 없다.
+
+
+### 정적 팩터리 메서드는 개발자가 찾기 어렵다.
 
 > 핵심 정리 
 ```
