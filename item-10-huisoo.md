@@ -150,7 +150,7 @@ System.out.println(p1.equals(cp3)); //false  --> 추이성이 깨졌다. 색상�
 
 
 ```
-#####무한재귀 발생 case
+##### 무한재귀 발생 case
 
 ```java
 class SmellPoint extends Point {
@@ -200,6 +200,9 @@ public boolean equals(Object o) {
 
 #### null아님
 - null이 아닌 모든 참조값 x에 대해 x.equals(null)은 false이다.
+
+
+
 
 ### 요약 equals 메서드 구현방법
  1. == 연산자를 사용해 자기 자신의 참조인지 확인하라
