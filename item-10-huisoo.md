@@ -5,13 +5,13 @@
 
 ### equals를 재정의하지 않는 경우
 - 각 인스턴스가 본질적으로 고유하다
-   : 값이 아닌 동작을 개체로 표현하는 경우 (ex. Thread)
+-- 값이 아닌 동작을 개체로 표현하는 경우 (ex. Thread)
 
 - 논리적 동치성(p->q, ~q->~p)을 확인 할 필요가 없다
-   : 클라이언트가 원치 않거나 애초에 필요치 않다고 판단 할 수 있다(기본 equals로 해결).
+-- 클라이언트가 원치 않거나 애초에 필요치 않다고 판단 할 수 있다(기본 equals로 해결).
 
 - 상위클래스에서 재정의한 equals가 하위 클래스에도 적용된다.
-   : set, Map, List의 경우 Abstract(Type)의 equals를 쓴다.
+-- set, Map, List의 경우 Abstract(Type)의 equals를 쓴다.
 - 클래스가 private, package-private여서 equals를 호출할 일이 없는 경우
 - 싱글턴을 보장하는 클래스(인스턴스 통제 클래스, Enum(열거타입))인 경우- 객체 간 동등성, 동일성이 보장된다.
 
@@ -105,10 +105,7 @@ class ColorPoint extends Point {
     return super.equals(o) && this.color == ((ColorPoint) o).color;
   }
 }
-```
 
-eqauls 결과
-```java
 
 Point p = new Point(1,2);
 ColorPoint cp = new ColorPoint(1, 2, Color.RED);
@@ -117,6 +114,7 @@ ColorPoint cp = new ColorPoint(1, 2, Color.RED);
 System.out.println(p.equals(cp)); //true --> 색상을 무시함
 System.out.println(cp.equals(p)); //false -->클래스가 다르다며 false
 ```
+
 
 ##### 추이성 위반 Case
 ```java
@@ -169,30 +167,92 @@ class SmellPoint extends Point {
   }
 }
 
-```
-
-```java
 Point p1 = new ColorPoint(1, 2, Color.RED);
 Point p2 = new SmellPoint(1, 2, Smell.SWEET);
 
 System.out.println(p1.equals(p2)); // StackOverflow
+
+//StackOverflow 이유
+/*p1는 ColorPoint 클래스의 인스턴스이다.
+p1.equals(p2) 코드는 ColorPoint의 equals 메서드를 탄다.
+ColorPoint의 2번째 if에 걸린다(o는 SmellPoint 타입이기 때문에, SmellPoint는 Point이지만 ColorPoint는 아님)
+o가 SmellPoint이므로 SmellPoint의 equals를 탄다.
+다시 두 번째 if에서 걸린다.
+또 다시 ColorPoint의 equals를 탄다.
+무한 재귀가 발생한다.*/
+
 ```
+객체생성가능(instantiable)를 상속하여 새로운 속성을 추가하면 equals 규약을 어기지 않을 방법이 없다.
+상속을 이용할 경우 동치관계가 깨진다. (getClass를 이용하는 경우도 문제가 생긴다.)
 
-그래서 해법은 무엇일까? 구체 클래스를 확장해 새로운 값을 추가하면서 equals 규약을 만족시킬 방법은 존재하지 않는다.
-객체 지향적 추상화의 이점을 포기하지 않는한 말이다.
 
-이는 getClass 검사로 바꾸면 구체클래스 상속이 가능할 수 있다고 들릴지 모르지만 이는 전혀 맞지않다.
+#### 리스코프 치환 원칙
+- 어떤 타입에 있어 중요하다면, 그 하위 타입에서도 중요하다.
+- 자식 클래스는 부모 클래스에서 가능한 행위를 수행할 수 있어야 한다.
+- 부모.equals(자식) = false
+
+
 
 
 ```java
-public boolean equals(Object o) {
-        if (o == null || o.getClass() != getClass()) {
-             return false; 
-        } 
-        Point p = (Point) o;
-        return p.x == x && p.y == y;
+class Point {
+  
+  private final int x;
+  private final int y;
+
+  private static final Set<Point> unitCircle = Set.of(new Point(0, -1),
+   new Point(0, 1),
+   new Point(-1, 0),
+   new Point(1, 0)
+  );
+
+  public static boolean onUnitCircle(Point p) {
+    return unitCircle.contains(p);
+  }
+
+  @Override
+  public boolean equals(Object o) {
+    if(o == null || o.getClass() != this.getClass()) {
+      return false;
+    }
+
+    Point p = (Point) o;
+    return this.x == p.x && this.y = p.y;
+  }
 }
+//같은 구현 클래스의 객체와 비교할 때만 true를 반환한다.
 ```
+
+
+#### 상속대신 컴포지션을 사용하라
+상속 대신에 Point 변수를 갖도록 구성한다.
+
+```java
+public ColorPoint {
+  private Point point;
+  private Color color;
+
+  public ColorPoint(int x, int y, Color color) {
+   **** this.point = new Point(x, y);
+    this.color = Objects.requireNonNull(color);
+  }
+
+  ****public Point asPoint() {
+    return this.point;
+  }
+
+  @Override
+  public boolean equals(Object o) {
+    if(!(o instanceof ColorPoint)) {
+      return false;
+    }
+    ColorPoint cp = (ColorPoint) o;
+    return this.point.equals(cp) && this.color.equals(cp.color);
+  }
+}
+
+```
+
 
 
 #### 일관성
