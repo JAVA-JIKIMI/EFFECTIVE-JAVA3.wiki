@@ -1,28 +1,27 @@
 ## equals는 일반 규약을 지켜 재정의하라
 - equals 메서드는 Object의 정보들에 대해 동등성을 비교하는 목적으로 사용한다.
-
 - equals 메서드를 잘못 작성하면 잘못된 결과를 만들 수 있다.
 
 ### equals를 재정의하지 않는 경우
 - 각 인스턴스가 본질적으로 고유하다
--- 값이 아닌 동작을 개체로 표현하는 경우 (ex. Thread)
+> 값이 아닌 동작을 개체로 표현하는 경우 (ex. Thread)
 
 - 논리적 동치성(p->q, ~q->~p)을 확인 할 필요가 없다
--- 클라이언트가 원치 않거나 애초에 필요치 않다고 판단 할 수 있다(기본 equals로 해결).
+> 클라이언트가 원치 않거나 애초에 필요치 않다고 판단 할 수 있다(기본 equals로 해결).
 
 - 상위클래스에서 재정의한 equals가 하위 클래스에도 적용된다.
--- set, Map, List의 경우 Abstract(Type)의 equals를 쓴다.
+> set, Map, List의 경우 Abstract(Type)의 equals를 쓴다.
 - 클래스가 private, package-private여서 equals를 호출할 일이 없는 경우
 - 싱글턴을 보장하는 클래스(인스턴스 통제 클래스, Enum(열거타입))인 경우- 객체 간 동등성, 동일성이 보장된다.
 
 ### equals를 재정의하는 경우 5가지 일반 규약
 
-#### 반사성
-null이 아닌 모든 참조 값 x에 대해 x.equals(x)를 만족해야한다.
-자기 자식과 비교했을 때 같아야 한다.
+#### 1. 반사성
+> null이 아닌 모든 참조 값 x에 대해 x.equals(x)를 만족해야한다.
+> 자기 자식과 비교했을 때 같아야 한다.
 
-#### 대칭성
-null이 아닌 모든 참조 값 x,y에 대해 x.equals(y)가 true 이면 y.equals(x) true를 만족해야한다.
+#### 2. 대칭성
+> null이 아닌 모든 참조 값 x,y에 대해 x.equals(y)가 true 이면 y.equals(x) true를 만족해야한다.
 ```java
 public final class CaseInsensitiveString {
   private final String s;
@@ -55,8 +54,8 @@ public boolean equals(Object o) {
 }
 ```
 
-#### 추이성
-null이 아닌 모든 참조 값 x,y,z에 대해 x.equals(y)가 true이고, y.equals(z)가 true이면 x.equals(z)도 true를 만족해야 한다.
+#### 3. 추이성
+> null이 아닌 모든 참조 값 x,y,z에 대해 x.equals(y)가 true이고, y.equals(z)가 true이면 x.equals(z)도 true를 만족해야 한다.
 
 예시) Point클래스와 ColorPoint클래스(ColorPoint는 Point클래스를 상속한 클래스이다.)
 ```java
