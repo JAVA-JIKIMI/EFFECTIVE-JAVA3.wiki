@@ -1,6 +1,7 @@
 > Effective Java 3e 아이템 5를 요약한 내용 입니다.
 
 많은 클래스가 하나 이상의 자원에 의존한다. 이런 클래스를 **정적 유틸리티 클래스**로 구현한 모습을 드물지 않게 볼 수 있다. 
+> Q1. 정적 유틸리티 클래스란 무엇일까? 그리고 어떤게 있을까?
 
     public class SpellChecker {
     	privte static final Lexion dictionary = ...;
