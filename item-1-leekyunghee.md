@@ -18,7 +18,7 @@ public static Boolean valueOf(boolean b) {
 
 > BigInteger.probablePrime (자바 4+)
 
-둘중 어느쪽이 **값이 소수인 BigInteger를 반환한다** 는 의미를 더 잘 설명할 것 같은지 생각해보자. 
+* 둘중 어느쪽이 **값이 소수인 BigInteger를 반환한다** 는 의미를 더 잘 설명할 것 같은지 생각해보자. 
 
 2. 하나의 시그니처로는 생성자 하나만 만들 수 있다. 입력 매개변수들의 순서를 다르게 한 생성자를 새로 추가하는 식으로 이 제한을 피해볼 수도 있지만 좋지 않다. 
 > 그런 API를 사용하는 개발자는 각 생성자가 어떤 역할을 하는지 정확히 기억하기 어려워 엉뚱한 것을 호출하는 실수를 할 수 있다. 
@@ -90,10 +90,11 @@ public static Boolean valueOf(boolean b) {
 
 
 ``` 서비스 제공자 프레임워크는 3개의 핵심 컴포넌트로 이뤄진다. 
-* **서비스 인터페이스 (service interface)**
-* 제공자가 구현체를 등록할 때 사용하는 **제공자 등록 API (provider registration  API)**
-* 클라이언트가 서비스의 인스턴스를 인스턴스를 얻을 때 사용하는 **서비스 접근 API (service access API)**
+**서비스 인터페이스 (service interface)**
+제공자가 구현체를 등록할 때 사용하는 **제공자 등록 API (provider registration  API)**
+클라이언트가 서비스의 인스턴스를 인스턴스를 얻을 때 사용하는 **서비스 접근 API (service access API)**
 ```
+
 > 종종 **서비스 제공자 인터페이스 (service provider interface)**
 > JDBC 에서는 Connection이 서비스 인터페이스 역할 
 > DriverManager.registerDriver가 제공자 등록 API 역할
