@@ -64,5 +64,17 @@ static String firstLineOfFile(String path, String defaultVal){
 ```
 - try-with-resources에서도 catch 절 사용이 가능하다
 - catch를 이용하여 다수의 예외처리가 가능하다.
+
+
+
+##참고
+AutoCloseable이란?
+ - JAVA7부터 추가 된 인터페이스.
+
+```java
+public interface AutoCloseable{
+   void close() throws Exception;
+}
+```
   
 
