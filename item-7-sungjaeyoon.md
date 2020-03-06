@@ -2,7 +2,23 @@
   
 가비지 컬렉션 언어에서는 메모리 누수를 찾기가 아주 까다롭다.   
 때문에 **해당 참조를 다 사용한 후 null 처리하면 된다.**
-      
+
+### `Stack`에서 메모리를 직접 관리하는 예제
+~~~java
+public class Stack { 
+    private Object[] elements; 
+    ... 
+    public Object pop() { 
+        if (size == 0) 
+            throw new EmptyStackException(); 
+        return elements[--size]; // 문제점 
+    } 
+    ... 
+}
+~~~
+위 코드는 pop() 메소드에서 size를 감소시키지만 해당 값은 그대로 있어 메모리 누수가 발생하는 것을 볼 수 있다.
+
+
 스택에서 pop을 할 경우 null 처리를 해준 코드
 ~~~java
 Object result = elements[--size]; 
@@ -15,7 +31,7 @@ return result;
   
 또한 **캐시**역시 메모리 누수를 발생시키는 주범이다.  
 캐시를 직접 구현할 경우 객체를 캐시에 넣어두고 잊는 등 문제의 소지가 있다.  
-이를 방지하고자 WeakHashMap을 사용하여 캐시를 만들자. 다 쓴 엔트리는 즉시 제거될 것이다.  
+이를 방지하고자 WeakHashMap을 사용하여 캐시를 만든다면 다 쓴 엔트리는 즉시 제거될 것이다.  
 
 메모리 누수의 세 번째 주범은 **리스너 혹은 콜백**이다.  
 클라이언트가 콜백을 등록만 하고 해지하지 않는다면 계속해서 콜백이 쌓여간다.  
