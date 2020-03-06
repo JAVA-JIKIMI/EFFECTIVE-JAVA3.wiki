@@ -6,7 +6,7 @@ public static Boolean valueOf(boolean b) {
     return b? Boolean.TRUE : Boolean.False;
 }
 ```
-> 참고로 정적 팩토리 메서드는 디자인 패턴에서의 팩토리 메서드와는 무관하다.
+**참고로 정적 팩토리 메서드는 디자인 패턴에서의 팩토리 메서드와는 무관하다.**
 
 ---
 
@@ -59,6 +59,7 @@ public static Boolean valueOf(boolean b) {
 1. 반환 타입의 하위 타입(상속받은 - 다형성) 이기만 하면 어떤 클래스의 객체를 반환 하던지 상관없다. (인터페이스를 상속을 받던)
  
 >  EnumSet 클래스(아이템 36) - (상위 클래스를 말함) 는 public 생성자 없이 오직 정적 팩터리만 제공하는데 원소의 수에 따라 두가지 하위 클래스 중 하나의 인스턴스를 반환한다. 
+
 > 원소가 64개 이하면 원소들을 long 변수 하나로 관리하는 RegularEnumSet의 인스턴스를, 65개 이상이면 long 배열로 관리하는 JumboEnumSet의 인스턴스를 반환한다. 
 
 ```java 
