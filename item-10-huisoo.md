@@ -15,13 +15,13 @@
 -- 클래스가 private, package-private여서 equals를 호출할 일이 없는 경우
 -- 싱글턴을 보장하는 클래스(인스턴스 통제 클래스, Enum(열거타입))인 경우- 객체 간 동등성, 동일성이 보장된다.
 
-### equals를 재정의하는 경우 일반 규약
+### equals를 재정의하는 경우 5가지 일반 규약
 
-- 반사성
+#### 반사성
 null이 아닌 모든 참조 값 x에 대해 x.equals(x)를 만족해야한다.
 자기 자식과 비교했을 때 같아야 한다.
 
-- 대칭성
+#### 대칭성
 null이 아닌 모든 참조 값 x,y에 대해 x.equals(y)가 true 이면 y.equals(x) true를 만족해야한다.
 ```java
 public final class CaseInsensitiveString {
@@ -55,7 +55,7 @@ public boolean equals(Object o) {
 }
 ```
 
-추이성
+#### 추이성
 null이 아닌 모든 참조 값 x,y,z에 대해 x.equals(y)가 true이고, y.equals(z)가 true이면 x.equals(z)도 true를 만족해야 한다.
 
 예시) Point클래스와 ColorPoint클래스(ColorPoint는 Point클래스를 상속한 클래스이다.)
@@ -118,7 +118,7 @@ System.out.println(p.equals(cp)); //true --> 색상을 무시함
 System.out.println(cp.equals(p)); //false -->클래스가 다르다며 false
 ```
 
-추이성 위반 Case
+##### 추이성 위반 Case
 ```java
 class ColorPoint extends Point {
   
@@ -149,7 +149,7 @@ System.out.println(p1.equals(cp3)); //false  --> 추이성이 깨졌다. 색상�
 
 
 ```
-무한재귀 발생 case
+#####무한재귀 발생 case
 
 ```java
 class SmellPoint extends Point {
@@ -178,14 +178,14 @@ System.out.println(p1.equals(p2)); // StackOverflow
 ```
 
 
-일관성
+#### 일관성
  - null이 아닌 모든 참조값 x,y에 대해 x.equals(y)를 반복해서 호출하면 항상 true를 반환하거나 항상 false를 반환한다.(불변객체 여부)
  -
 
-null아님
+#### null아님
 null이 아닌 모든 참조값 x에 대해 x.equals(null)은 false이다.
 
-요약 equals 메서드 구현방법
+### 요약 equals 메서드 구현방법
  1. == 연산자를 사용해 자기 자신의 참조인지 확인하라
    - 자기자신이면 true
  2. instanceof 연산자로 입력이 올바른 타입인지 확인하라
