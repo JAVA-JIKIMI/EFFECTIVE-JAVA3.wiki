@@ -3,14 +3,14 @@
 가비지 컬렉션 언어에서는 메모리 누수를 찾기가 아주 까다롭다.   
 때문에 **해당 참조를 다 사용한 후 null 처리하면 된다.**
       
-아래 코드는 스택에서 pop을 할 경우 null 처리를 해준다.
+스택에서 pop을 할 경우 null 처리를 해준 코드
 ~~~java
 Object result = elements[--size]; 
 elements[size] = null; 
 return result;
 ~~~
 
-이러한 방법의 이점은 null 처리한 객체를 다시 참조할때 NullpointerException을 던지며 잘못된 일을 수행할 일이없게 해준다.  
+이러한 방법의 이점은 null 처리한 객체를 다시 참조할때 NullpointerException을 던지며 잘못된 참조를 방지한다.  
 **자기 메모리를 직접 관리하는 클래스라면 프로그래머는 항시 메모리 누수에 주의해야 한다.**
   
 또한 **캐시**역시 메모리 누수를 발생시키는 주범이다.  
