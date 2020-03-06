@@ -94,7 +94,7 @@ public class BulgogiPizza implements Pizza{ ... }
 public interface Pizza {
     void cook();
 
-    public static BulgogiPizza(Boolean isVegiterian, String topping){
+    public static BakedPizza(Boolean isVegiterian, String topping){
         return isVegiterian ? new VegitablePizza(topping); : new BulgogiPizza(topping);
     }
 }
