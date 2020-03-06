@@ -67,6 +67,21 @@
 
 자바 9에서는 private 정적 메서드까지 허락하지만 정적 필드와 정적 멤버 클래스는 여전히 public이어야 한다. 
 
+```
+public interface Pizza {
+    void cook();
+
+    public static BulgogiPizza(String topping){
+        return new BulgogiPizza(topping);
+    }
+}
+
+public class BulgogiPizza implements Pizza{ ... }
+```
+
+> Q1. 컬렉션 프레임워크는 45개 클래스를 공개 하지 않았다는 게 무슨 뜻일까?
+
+
 ## 4. 입력 매개변수에 따라 매번 다른 클래스의 객체를 반환할 수 있다.
 
 **EnumSet** 클래스는 public 생성자 없이 오직 **정적 팩터리**만 제공하는데, OpenJDK에서는 원소의 수에 따라 두 가지 하위 클래스 중 하나의 인스턴스를 반환한다. 
@@ -74,6 +89,19 @@
 원소가 64개 이하면 원소들을 long 변수 하나로 관리하는 **RegularEnumSet**의 인스턴스, 65개 이상이면 **JumboEnumSet**의 인스턴스를 반환한다. 
 
 클라이언트는 팩터리가 건네주는 객체가 어느 클래스의 인스턴스인지 알 수도 없고 알 필요도 없다. EnumSet의 **하위 클래스**이기만 하면 되는 것이다. 
+
+```
+public interface Pizza {
+    void cook();
+
+    public static BulgogiPizza(Boolean isVegiterian, String topping){
+        return isVegiterian ? new VegitablePizza(topping); : new BulgogiPizza(topping);
+    }
+}
+
+public class BulgogiPizza implements Pizza{ ... }
+public class VegitablePizza implements Pizza{ ... }
+```
 
 ## 5. 정적 팩터리 메서드를 작성하는 시점에는 반환할 객체의 클래스가 존재하지 않아도 된다.
 
@@ -91,17 +119,17 @@ JDBC에서는 **Connection**이 서비스 인터페이스 역할을, **DriverMan
 
 이 제약은 상속보다는 **컴포지션**을 사용하도록 유도하고 **불변 타입**으로 만들려면 이 제약을 지켜야 한다는 점에서 오히려 **장점**으로 받아들일 수도 있다. 
 
-## 정적 팩터리 메서드는 프로그래머가 찾기 어렵다.
+## 2. 정적 팩터리 메서드는 프로그래머가 찾기 어렵다.
 
 생성자처럼 API 설명에 명확히 드러나지 않으니 사용자는 정적 팩터리 메서드 방식 클래스를 **인스턴스화할 방법**을 알아내야 한다. 
 
 |Method|Example|
 |---|---|
 |from|Date d = Date.from(instance);|
-|of|"EnumSet.of(JACK| QUEEN| KING)|
+|of|EnumSet.of(JACK \| QUEEN \| KING)|
 |valueof|BigInteger.valueOf(Integer.MAX_VALUE)|
-|instance| getInstance"|StackWalker.getInstance(options)|
-|create| newInstance"|"Array.newInstance(classObject| arrayLen);|
+|instance| getInstance|
+|create| newInstance|
 |getType|Files.getFileStore(path)|
 |newType|Files.newBufferedReader(path)|
 |type|Collections.list(legacyLitany);|
