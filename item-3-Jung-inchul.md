@@ -24,6 +24,8 @@ private 생성자는 **public static final** 필드인 **Elvis.INSTANCE**를 초
 > - 두 번째 장점은 바로 **간결함**이다.
 
 > 리플렉션 API란?
+> - 런타임에 메모리에 할당된 클래스의 내부를 분석할 수 있도록 제공하는 API
+> - Field[] fields = bookClass.getDeclaredFields(); // 해당 인스턴스의 메소드를 조회
 
 싱글턴을 만드는 두 번째 방법에서는 **정적 팩터리 메서드**를 public static 멤버로 제공한다. 
 
