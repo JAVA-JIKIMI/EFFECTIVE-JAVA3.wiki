@@ -2,7 +2,6 @@
 * 인스턴스를 생성할 때 생성자에 필요한 자원을 넘겨주는 방식이다. 
 * 의존 객체 주입의 한 형태로 맞춤법 검사기(예시)를 생성할 때 객체인 사전을 주입해주면 된다. 
 
-
 ### 의존 객체 주입 패턴
 ```java 
 public class SpellChecker {
@@ -14,11 +13,42 @@ public class SpellChecker {
     public List<String> suggestings (String typo) { ... } 
 }
 ```
+*  
 
 ### 팩토리 메서드 패턴 
 * 생성자에 자원 팩토리를 넘겨주는 방식 
 * 팩토리란 호출할 때마다 특정 타입의 인스턴스를 반복해서 만들어주는 객체를 말한다. 
 * 자바 8에서 소개한 `Supplier<T>` 인터페이스가 팩토리를 표현한 완벽한 예시이다.  
+
+### 잘못 사용한 예시 - 유연하지 않고 테스트하기 어렵다. 
+## 정적 유틸리티를 잘못 사용한 예 
+```java
+public class SpellChecker {
+    private static final Lexicon dictionary = ...;
+    
+    private SpellChecker() {}  // 객체 생성 방지 
+    public static boolean isValid(String word) { ... }
+    public static List<String> suggestings (String typo) { ... } 
+}
+
+```
+
+## 싱글턴을 잘못 사용한 예 
+```java
+public class SpellChecker {
+    private final Lexicon dictionary = ...;
+    
+    private SpellChecker(...) {}  
+    private static SpellChecker INSTANCE = new SpellChecker(...); 
+    public boolean isValid(String word) { ... } 
+    public List<String> suggetions(String type)  { ... } 
+}
+* dictionary를 단 하나만 사용한다고 가정한다는 점  
+* 사전 하나로 이 모든 쓰임에 대응할 수 있게 한다는 점 
+* 사용하는 자원에 따라 동작이 달라지는 클래스에는 정적 유틸리티 클래스나 싱글턴 방식이 적합하지 않다. 
+
+```
+
 
 > 핵심 정리 
 ```
