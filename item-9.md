@@ -32,6 +32,7 @@ static void copy(String src, String dst) throws IOException{
 }
 ```
 - 자원이 2이상인 경우 try-finally 방식은 지저분하다.
+- try 예외 발생 후 finally도 예외가 발생할 경우 finally안의 예외가 기록으로 남아 디버그가 어렵다.(개발자는 먼저 발생하는 예외를 알고 싶다)
 
 
 ```java
@@ -46,8 +47,9 @@ static void copy(String src, String dst) throws IOException{
 }
 ```
 - 문제를 진단하기에도 좋다
-- try 예외 발생 후 finally도 예외가 발생할 경우 finally안의 예외가 기록으로 남아 디버그가 어렵다.
-
+- try문과 close에서 예외가 모두 발생할 때, try문 예외가 기록되고 나머지는 숨겨진다.
+- 숨겨진 예외들은 스택 추적 내용에 숨겨져있어 (suppresed) 꼬리표를 달고 출력된다.
+- 자바7의 getSuppresed 메서드를 이용하면 프로그램 코드에서 가져올 수 있다.
 
 
 ```java
