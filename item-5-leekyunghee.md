@@ -48,11 +48,11 @@ public class SpellChecker {
     public boolean isValid(String word) { ... } 
     public List<String> suggetions(String type)  { ... } 
 }
+```
 * dictionary를 단 하나만 사용한다고 가정한다는 점  
 * 사전 하나로 이 모든 쓰임에 대응할 수 있게 한다는 점 
 * 사용하는 자원에 따라 동작이 달라지는 클래스에는 정적 유틸리티 클래스나 싱글턴 방식이 적합하지 않다. 
 
-```
 
 
 > 핵심 정리 
