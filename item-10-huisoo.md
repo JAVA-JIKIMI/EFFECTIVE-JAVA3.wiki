@@ -250,8 +250,6 @@ public ColorPoint {
 
 ```
 
-
-
 #### 4. 일관성
 > null이 아닌 모든 참조값 x,y에 대해 x.equals(y)를 반복해서 호출하면 항상 true를 반환하거나 항상 false를 반환한다.(불변객체 여부)
 
@@ -259,23 +257,21 @@ public ColorPoint {
 > null이 아닌 모든 참조값 x에 대해 x.equals(null)은 false이다.
 
 
-
-
 ### 요약 equals 메서드 구현방법
  1. == 연산자를 사용해 자기 자신의 참조인지 확인하라
-   - 자기자신이면 true
+> 자기자신이면 true
  2. instanceof 연산자로 입력이 올바른 타입인지 확인하라
-   - null 검사
+> null 검사
  3. 입력을 올바른 타입으로 형변환하라.
  4. 입력 객체와 자기 자신의 대응되는 핵심 필드들이 모두 일치하는지 하나씩 검사하라.
-   : 기본 타입 필드는 ==연산자로 비교
-   : 참조타입 필드는 equals()로 비교
-   : float은 Float.compare(float,float), double은 Double.compare(double,double)로 비교, Float.NaN, -0.0f 때문
+> 기본 타입 필드는 ==연산자로 비교
+> 참조타입 필드는 equals()로 비교
+> float은 Float.compare(float,float), double은 Double.compare(double,double)로 비교, Float.NaN, -0.0f 때문
  5. 성능을 위해 다를 가능성이 더 크거나, 비용이 싼 필드를 먼저 비교하라.
 
-* 위 구현방법으로 다 구현했다면, 대칭성/추이성/일관성을 확인한다.
-* 단위테스트를 작성해 돌려보거나 AutoValue 애노테이션을 사용하자.
-* 사람 < IDE < AutoValue
+** 위 구현방법으로 다 구현했다면, 대칭성/추이성/일관성을 확인한다.
+** 단위테스트를 작성해 돌려보거나 AutoValue 애노테이션을 사용하자.
+** 사람 < IDE < AutoValue
 
 ### 주의사항
 - equals를 재정의할 땐 hashCode도 반드시 재정의하자(Item 11)
