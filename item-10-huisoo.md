@@ -52,6 +52,7 @@ public final class CaseInsensitiveString {
 public boolean equals(Object o) {
   return o instanceof CaseInsensitiveString && ((CaseInsensitiveString) o).s.equalsIgnoreCase(s);
 }
+//형변환을 통해 간단히 처리 가능
 ```
 
 #### 3. 추이성
