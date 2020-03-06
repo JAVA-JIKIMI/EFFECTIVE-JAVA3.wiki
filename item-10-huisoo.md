@@ -106,18 +106,78 @@ class ColorPoint extends Point {
   }
 }
 ```
-- Point를 ColorPoint에 비교한 결과와 ColorPoint를 Point와 비교한 결과가 다를 수 있다.
-- Point의 equals는 색상을 무시한다.
-- ColorPoint의 equals는 입력 매개변수와 클래스 종류가 다르다며 매번 false를 반환한다.
 
+eqauls 결과
 ```java
 
 Point p = new Point(1,2);
 ColorPoint cp = new ColorPoint(1, 2, Color.RED);
 
-System.out.println(p.equals(cp)); //true
-System.out.println(cp.equals(p)); //false
+// Point를 ColorPoint에 비교한 결과와 ColorPoint를 Point와 비교한 결과가 다를 수 있다.
+System.out.println(p.equals(cp)); //true --> 색상을 무시함
+System.out.println(cp.equals(p)); //false -->클래스가 다르다며 false
 ```
+
+추이성 위반 Case
+```java
+class ColorPoint extends Point {
+  
+  private final Color color;
+
+  @Override
+  public boolean equals(Object o) {
+    if(!(o instanceof Point)) return false;
+
+    //o가 일반 Point이면 색상을 무시햐고 x,y정보만 비교한다.
+    if(!(o instanceof ColorPoint)) return o.equals(this);
+    
+    //o가 ColorPoint이면 색상까지 비교한다.
+    return super.equals(o) && this.color == ((ColorPoint) o).color;
+  }
+}
+```
+
+```java
+ColorPoint p1 = new ColorPoint(1, 2, Color.RED);
+Point p2 = new Point(1, 2);
+ColorPoint p3 = new ColorPoint(1, 2, Color.BLUE);
+
+System.out.println(p1.equals(p2)); //true  --> 색상 무시
+System.out.println(p2.equals(p3)); //true  --> 색상 무시
+System.out.println(p1.equals(cp3)); //false  --> 추이성이 깨졌다. 색상까지 고려(Red != BLUE)
+
+
+
+```
+무한재귀 발생 case
+
+```java
+class SmellPoint extends Point {
+  
+  private final Smell smell;
+
+  @Override
+  public boolean equals(Object o) {
+    if(!(o instanceof Point)) return false;
+
+    //o가 일반 Point이면 색상을 무시햐고 x,y정보만 비교한다.
+    if(!(o instanceof SmellPoint)) return o.equals(this);
+    
+    //o가 ColorPoint이면 색상까지 비교한다.
+    return super.equals(o) && this.smell == ((SmellPoint) o).smell;
+  }
+}
+
+```
+
+```java
+Point p1 = new ColorPoint(1, 2, Color.RED);
+Point p2 = new SmellPoint(1, 2, Smell.SWEET);
+
+System.out.println(p1.equals(p2)); // StackOverflow
+```
+
+
 
 
 
