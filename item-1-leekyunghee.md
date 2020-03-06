@@ -56,8 +56,9 @@ public static Boolean valueOf(boolean b) {
 * 인자에 따라서 (팩토리패턴) A 타입일 경우 A 클래스 B 타입일 경우 B클래스 반환  
 * 매개변수에 따라서 다른 클래스를 반환한다. (다형성)  
 
-1. 반환 타입의 하위 타입(상속받은 - 다형성) 이기만 하면 어떤 클래스의 객체를 반환 하던지 상관없다. (인터페이스를 상속을 받던) 
->  EnumSet 클래스 - 상위 클래스 (아이템 36)는 public 생성자 없이 오직 정적 팩터리만 제공하는데 원소의 수에 따라 두가지 하위 클래스 중 하나의 인스턴스를 반환한다. 
+1. 반환 타입의 하위 타입(상속받은 - 다형성) 이기만 하면 어떤 클래스의 객체를 반환 하던지 상관없다. (인터페이스를 상속을 받던)
+ 
+>  EnumSet 클래스(아이템 36) - (상위 클래스를 말함) 는 public 생성자 없이 오직 정적 팩터리만 제공하는데 원소의 수에 따라 두가지 하위 클래스 중 하나의 인스턴스를 반환한다. 
 > 원소가 64개 이하면 원소들을 long 변수 하나로 관리하는 RegularEnumSet의 인스턴스를, 65개 이상이면 long 배열로 관리하는 JumboEnumSet의 인스턴스를 반환한다. 
 
 ```java 
@@ -109,9 +110,39 @@ public static Boolean valueOf(boolean b) {
 ## 정적 팩터리 메서드의 단점 
 
 ### 상속을 하려면 public이나 protected 생성자가 필요하니 정적 팩터리 메서드만 제공하면 하위 클래스를 만들 수 없다.
-
+* 기본 생성자가 private 일 경우 상속 불가 이므로 
 
 ### 정적 팩터리 메서드는 개발자가 찾기 어렵다.
+* 팩토리 패턴이나 싱글톤을 쓸 경우 관례처럼 사용되는 메서드 명명 규칙을 따르자.
+```java
+- from 
+Date d = Date.from(instant);   // 매개변수를 하나 받아서 해당 타입의 인스턴스를 반환하는 형변환 메서드 
+
+- of
+Set<Rank> faceCards = EnumSet.of(JACK, QUEEN, KING);    // 여러 매개변수를 받아 적합한 타입의 인스턴스를 반환하는 집계 메서드
+
+- valueOf
+BigInteger prime = BigInteger.valueOf(Integer.MAX_VALUE); 
+
+- instace / getInstance
+StackWalker luke = StackWalker.getInstance(options);     // (매개변수를 받는다면) 매개변수로 명시한 인스턴스를 반환하지만 같은 인스턴스 임을 보장하지 않는다. 
+
+- create / newInstance 
+Object newArray = Array.newInstance(classObject, arrayLen);  // instance 혹은 getInstance와 같지만 매번 사로운 인스턴스를 생성해 반환함을 보장한다. 
+
+- getType
+FileStore fs = Files.getFileStore(path)    //  getInstance와 같으나, 생성할 클래스가 아닌 다른 클래스에 팩터리 메서드를 정의할 때 쓴다. "Type"은 팩터리 메서드가 반환할 객체의 타입이다. 
+
+- newType    
+BufferedReader br = Files.newBufferedReader(path);    // newInstance와 같으나, 생성할 클래스가 아닌 다른 클래스에 팩터리 메서드를 정의할 때 쓴다. "Type"은 팩터리 메서드가 반환할 객체의 타입이다. 
+
+- type
+getType과 newType의 간결한 버전
+List<Complaint> litany = Collections.list(legacyLitany);
+
+
+```
+
 
 > 핵심 정리 
 ```
