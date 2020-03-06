@@ -4,16 +4,16 @@
 - equals 메서드를 잘못 작성하면 잘못된 결과를 만들 수 있다.
 
 ### equals를 재정의하지 않는 경우
--- 각 인스턴스가 본질적으로 고유하다
+- 각 인스턴스가 본질적으로 고유하다
    : 값이 아닌 동작을 개체로 표현하는 경우 (ex. Thread)
 
--- 논리적 동치성(p->q, ~q->~p)을 확인 할 필요가 없다
+- 논리적 동치성(p->q, ~q->~p)을 확인 할 필요가 없다
    : 클라이언트가 원치 않거나 애초에 필요치 않다고 판단 할 수 있다(기본 equals로 해결).
 
--- 상위클래스에서 재정의한 equals가 하위 클래스에도 적용된다.
+- 상위클래스에서 재정의한 equals가 하위 클래스에도 적용된다.
    : set, Map, List의 경우 Abstract(Type)의 equals를 쓴다.
--- 클래스가 private, package-private여서 equals를 호출할 일이 없는 경우
--- 싱글턴을 보장하는 클래스(인스턴스 통제 클래스, Enum(열거타입))인 경우- 객체 간 동등성, 동일성이 보장된다.
+- 클래스가 private, package-private여서 equals를 호출할 일이 없는 경우
+- 싱글턴을 보장하는 클래스(인스턴스 통제 클래스, Enum(열거타입))인 경우- 객체 간 동등성, 동일성이 보장된다.
 
 ### equals를 재정의하는 경우 5가지 일반 규약
 
@@ -148,6 +148,7 @@ System.out.println(p1.equals(cp3)); //false  --> 추이성이 깨졌다. 색상�
 
 
 
+
 ```
 #####무한재귀 발생 case
 
@@ -177,13 +178,28 @@ Point p2 = new SmellPoint(1, 2, Smell.SWEET);
 System.out.println(p1.equals(p2)); // StackOverflow
 ```
 
+그래서 해법은 무엇일까? 구체 클래스를 확장해 새로운 값을 추가하면서 equals 규약을 만족시킬 방법은 존재하지 않는다.
+객체 지향적 추상화의 이점을 포기하지 않는한 말이다.
+
+이는 getClass 검사로 바꾸면 구체클래스 상속이 가능할 수 있다고 들릴지 모르지만 이는 전혀 맞지않다.
+
+
+```java
+public boolean equals(Object o) {
+        if (o == null || o.getClass() != getClass()) {
+             return false; 
+        } 
+        Point p = (Point) o;
+        return p.x == x && p.y == y;
+}
+```
+
 
 #### 일관성
- - null이 아닌 모든 참조값 x,y에 대해 x.equals(y)를 반복해서 호출하면 항상 true를 반환하거나 항상 false를 반환한다.(불변객체 여부)
- -
+- null이 아닌 모든 참조값 x,y에 대해 x.equals(y)를 반복해서 호출하면 항상 true를 반환하거나 항상 false를 반환한다.(불변객체 여부)
 
 #### null아님
-null이 아닌 모든 참조값 x에 대해 x.equals(null)은 false이다.
+- null이 아닌 모든 참조값 x에 대해 x.equals(null)은 false이다.
 
 ### 요약 equals 메서드 구현방법
  1. == 연산자를 사용해 자기 자신의 참조인지 확인하라
@@ -192,6 +208,9 @@ null이 아닌 모든 참조값 x에 대해 x.equals(null)은 false이다.
    - null 검사
  3. 입력을 올바른 타입으로 형변환하라.
  4. 입력 객체와 자기 자신의 대응되는 핵심 필드들이 모두 일치하는지 하나씩 검사하라.
+   : 기본 타입 필드는 ==연산자로 비교
+   : 참조타입 필드는 equals()로 비교
+   : float은 Float.compare(float,float), double은 Double.compare(double,double)로 비교, Float.NaN, -0.0f 때문
  5. 성능을 위해 다를 가능성이 더 크거나, 비용이 싼 필드를 먼저 비교하라.
 
 * 위 구현방법으로 다 구현했다면, 대칭성/추이성/일관성을 확인한다.
