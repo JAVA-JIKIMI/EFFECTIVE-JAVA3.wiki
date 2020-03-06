@@ -99,10 +99,11 @@ public static Boolean valueOf(boolean b) {
 
 
 > 종종 **서비스 제공자 인터페이스 (service provider interface)**
-> JDBC 에서는 Connection이 서비스 인터페이스 역할 
-> DriverManager.registerDriver가 제공자 등록 API 역할
-> DriverManager.getConnection이 서비스 접근 API 역할 
-> Driver가 서비스 제공자 인터페이스 역할을 수행 
+
+* JDBC 에서는 Connection이 서비스 인터페이스 역할 
+* DriverManager.registerDriver가 제공자 등록 API 역할
+* DriverManager.getConnection이 서비스 접근 API 역할 
+* Driver가 서비스 제공자 인터페이스 역할을 수행 
 
 ---  
 
