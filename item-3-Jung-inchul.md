@@ -17,9 +17,10 @@ private 생성자는 **public static final** 필드인 **Elvis.INSTANCE**를 초
 
 예외는 단 한 가지, 권한이 있는 클라이언트는 **리플렉션 API**인 AccessibleObject.setAccessible을 사용해 private생성자를 호출할 수 있다. 이러한 공격을 방어하려면 생성자를 수정하여 두 번째 객체가 생성되려 할 때 예외를 던지게 하면 된다. 
 
-> 이렇게 하면 어떤 장점이 있을까? <br/>
-> public static 필드가 final이니 절대로 **다른 객체를 참조할 수 없다.** <br/>
-> 두 번째 장점은 바로 **간결함**이다.<br/>
+> 이렇게 하면 어떤 장점이 있을까?
+
+- public static 필드가 final이니 절대로 **다른 객체를 참조할 수 없다.**  
+- 두 번째 장점은 바로 **간결함**이다. 
 
 **리플렉션 API란?**
 
