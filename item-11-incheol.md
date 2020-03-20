@@ -33,12 +33,14 @@ hashCode 재정의를 잘못했을 때 크게 문제가 되는 조항은 **두 �
     - result = 31 * result + c
 - result를 반환한다.
 
-    @Override public int hashCode() {
-    	int result = Short.hashCode(areaCode);
-    	result = 31 * Short.hashCode(prefix);
-    	result = 31 * Short.hashCode(linenum);
-    	return result;
-    }
+```
+@Override public int hashCode() {
+    int result = Short.hashCode(areaCode);
+    result = 31 * Short.hashCode(prefix);
+    result = 31 * Short.hashCode(linenum);
+    return result;
+}
+```
 
 ### 그렇다면 왜 31을 사용했을까?
 
