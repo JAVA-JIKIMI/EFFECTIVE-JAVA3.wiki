@@ -1,2 +1,2 @@
 # 
-* [[item 15] 클래스와 멤버의 접근 권한을 최소화하라 @Jung-inchul ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-15-Jung-inchul)  
+* [[item 15] 클래스와 멤버의 접근 권한을 최소화하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-15-incheol)  
