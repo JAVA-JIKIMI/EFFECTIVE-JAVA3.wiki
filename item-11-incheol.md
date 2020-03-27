@@ -13,7 +13,7 @@ hashCode 재정의를 잘못했을 때 크게 문제가 되는 조항은 `두 �
 `HashMap`은 해시코드가 다른 엔트리끼리는 `동치성 비교`를 시도조차 하지 않도록 최적화되어 있으므로 별도의 객체를 HashMap의 Key로 사용할 경우 원하는 값을 리턴 받지 못할 것이다. 
 
 ### hashmap 동등 비교 과정
-![image](https://ibb.co/Q8tZNKn)
+![image](https://i.ibb.co/xmdyj7G/dShPCEh.png)
 
 > 동등성이랑 동일성은 무엇일까? <br/>
 > 동등성(동치성) : 두 객체가 동일한 정보를 담고 있는지? <br/>
