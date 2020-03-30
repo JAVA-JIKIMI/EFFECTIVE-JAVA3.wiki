@@ -32,4 +32,5 @@ Chapter 4 클래스와 인터페이스
 * [[item 16] public 클래스에서는 public 필드가 아닌 접근자 메서드를 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-16)
 * [[item 17] 변경 가능성을 최소화하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-17)
 * [[item 18] 상속보다는 컴포지션을 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-18)
-
+* [[item 19] 상속을 고려해 설계하고 문서화하라. 그러지 않았다면 상속을 금지하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-19)
+* [[item 20] 추상 클래스보다는 인터페이스를 우선하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-20)
