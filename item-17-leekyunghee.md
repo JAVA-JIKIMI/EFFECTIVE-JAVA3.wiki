@@ -20,7 +20,7 @@
 - 클래스에 가변 객체를 참조하는 필드가 하나라도 있다면 클라이언트에서 그 객체의 참조를 얻을 수 없도록 해야 한다. 
 - 생성자, 접근자 readObject 메서드(아이템 88) 모두에서 방어적 복사를 수행하라. 
 
-```
+```java
 불변 복소수 클래스 
 public final class Complex {
     private final double re;
@@ -94,7 +94,7 @@ public final class Complex {
 
 * 불변 객체에 대해서는 그 어떤 스레드도 다른 스레드에 영향을 줄 수 없으니 불변 객체는 안심하고 공유할 수 있다. 
 
-```
+```java
 public static final Complex ZERO = new Complex(0,0);
 public static final Complex ONE = new Complex(1,0);
 public static final Complex I = new Complex(0,1);
@@ -112,14 +112,14 @@ public static final Complex I = new Complex(0,1);
 
 ### 불변 객체의 단점 
 * 값이 다르면 반드시 독립된 객체로 만들어야 한다. 
-```
+```java
 BigInteger moby = ...;
 moby = moby.flipBit(0);
 
 // BigInteger에서 비트 하나를 바꿔야 한다고 할 경우 
 ```
 
-```
+```java
 BitSet moby = ...;
 moby = moby.flip(0);
 
@@ -132,7 +132,7 @@ moby = moby.flip(0);
 
 ### 불변 클래스를 만드는 설계 방법 
 * 모든 생성자를 private 혹은 package-private으로 만들고 public 정적 팩타리를 제공하는 방법 
-```
+```java
 public final class Complex {
     private final double re;
     private final double im;
