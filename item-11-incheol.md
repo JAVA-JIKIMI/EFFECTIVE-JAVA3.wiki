@@ -94,3 +94,5 @@ public final class String {
 - https://nesoy.github.io/articles/2018-06/Java-equals-hashcode
 - https://minwan1.github.io/2018/07/03/2018-07-03-equals,hashcode/
 - https://www.journaldev.com/21095/java-equals-hashcode
+
+- https://medium.com/@circlee7/string-%EA%B0%9D%EC%B2%B4%EC%97%90-%EB%8C%80%ED%95%9C-%ED%95%B4%EC%8B%9C-%ED%95%A8%EC%88%98-8dab5fdaafe6
