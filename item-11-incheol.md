@@ -85,5 +85,12 @@ public final class String {
 `equals를 재정의할 때는 hashCode도 반드시 재정의해야 한다.` 그렇지 않으면 프로그램이 제대로 동작하지 않을 것이다. 재정의한 hashCode는 Object의 API 문서에 기술된 일반 규약을 따라야 하며, `서로 다른 인스턴스라면 되도록 해시코드도 서로 다르게 구현해야 한다.` 이렇게 구현하기가 어렵지는 않지만 조금 따분한 일이긴 하다. 하지만 걱정마시라 `AutoValue` 프레임워크를 사용하면 멋진 equals와 hashCode를 자동으로 만들어준다.
 
 ## 질문
--  Q1. hashcode 값을 42로 하면 왜 하나의 키에 몰리게 될까? hashcode값과 equals는 비교 안하는걸까?
+-  Q1. hashcode 값을 42로 하면 왜 하나의 키에 몰리게 될까? hashcode값과 equals는 비교 안하는걸까?<br/>
+-> 31은 소수이면서 홀수이기 때문에 선택된 값이다. 만일 그 값이 짝수였고 곱셈 결과가 오버플로되었다면 정보는 사라졌을 것이다. 2로 곱하는 것은 비트를 왼쪽으로 shift하는 것과 같기 때문이다. 소수를 사용하는 이점은 그다지 분명하지 않지만 전통적으로 널리 사용된다. 31의 좋은 점은 곱셈을 시프트와 뺄셈의 조합으로 바꾸면 더 좋은 성능을 낼 수 있다는 것이다(31 * i는 (i « 5) - i 와 같다). 최신 VM은 이런 최적화를 자동으로 실행한다.
+![https://i.ibb.co/d0p2zhx/Java-equals-and-hash-Code-Journal-Dev-2020-04-04-00-35-08.png](https://i.ibb.co/d0p2zhx/Java-equals-and-hash-Code-Journal-Dev-2020-04-04-00-35-08.png)
 -  Q2. 31을 사용하지 않고 짝수나 다른 수를 사용할 경우 발생하는 이슈가 무엇일까?
+
+## 참고
+- https://nesoy.github.io/articles/2018-06/Java-equals-hashcode
+- https://minwan1.github.io/2018/07/03/2018-07-03-equals,hashcode/
+- https://www.journaldev.com/21095/java-equals-hashcode
