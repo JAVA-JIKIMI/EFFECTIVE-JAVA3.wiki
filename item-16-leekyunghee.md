@@ -4,7 +4,7 @@
 * API를 수정하지 않고는 내부 표현을 바꿀 수 없음 
 * 불변식을 보장할 수 없음
 * 외부에서 필드에 접근할 때 부수작업을 수행 할 수 없음
-```
+```java
 class Point {
     public double x;
     public double y;
@@ -13,7 +13,7 @@ class Point {
 * 필드를 모두 private로 변경
 * public getter 추가 
 
-```
+```java
 class Point {
     private double x;
     private double y;
