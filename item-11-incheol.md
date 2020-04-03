@@ -89,10 +89,12 @@ public final class String {
 -> 31은 소수이면서 홀수이기 때문에 선택된 값이다. 만일 그 값이 짝수였고 곱셈 결과가 오버플로되었다면 정보는 사라졌을 것이다. 2로 곱하는 것은 비트를 왼쪽으로 shift하는 것과 같기 때문이다. 소수를 사용하는 이점은 그다지 분명하지 않지만 전통적으로 널리 사용된다. 31의 좋은 점은 곱셈을 시프트와 뺄셈의 조합으로 바꾸면 더 좋은 성능을 낼 수 있다는 것이다(31 * i는 (i « 5) - i 와 같다). 최신 VM은 이런 최적화를 자동으로 실행한다.
 ![https://i.ibb.co/d0p2zhx/Java-equals-and-hash-Code-Journal-Dev-2020-04-04-00-35-08.png](https://i.ibb.co/d0p2zhx/Java-equals-and-hash-Code-Journal-Dev-2020-04-04-00-35-08.png)
 -  Q2. 31을 사용하지 않고 짝수나 다른 수를 사용할 경우 발생하는 이슈가 무엇일까?
-
+  - 소수가 아닌 다른 수를 사용하는건 정보를 손실할 수 있는 이유가 있다.(구체적인 정보 손실은 이유를 모르겠음)
+  - 소수 중에 31을 사용하는 이유는 시프트와 뺄셈으로 대체할 수 있어 JVM 내부적으로 최적화해서 계산할 수 있다. 
 ## 참고
 - https://nesoy.github.io/articles/2018-06/Java-equals-hashcode
 - https://minwan1.github.io/2018/07/03/2018-07-03-equals,hashcode/
 - https://www.journaldev.com/21095/java-equals-hashcode
 
 - https://medium.com/@circlee7/string-%EA%B0%9D%EC%B2%B4%EC%97%90-%EB%8C%80%ED%95%9C-%ED%95%B4%EC%8B%9C-%ED%95%A8%EC%88%98-8dab5fdaafe6
+- https://c10106.tistory.com/4869
