@@ -90,7 +90,7 @@ public final class String {
 ![https://i.ibb.co/d0p2zhx/Java-equals-and-hash-Code-Journal-Dev-2020-04-04-00-35-08.png](https://i.ibb.co/d0p2zhx/Java-equals-and-hash-Code-Journal-Dev-2020-04-04-00-35-08.png)
 -  Q2. 31을 사용하지 않고 짝수나 다른 수를 사용할 경우 발생하는 이슈가 무엇일까?
   - 소수가 아닌 다른 수를 사용하는건 정보를 손실할 수 있는 이유가 있다.(구체적인 정보 손실은 이유를 모르겠음)
-  - 소수 중에 31을 사용하는 이유는 시프트와 뺄셈으로 대체할 수 있어 JVM 내부적으로 최적화해서 계산할 수 있다. 
+  - 소수 중에 31을 사용하는 이유는 시프트와 뺄셈으로 대체할 수 있어 JVM 내부적으로 최적화해서 계산할 수 있다. (31 * i == (i << 5) - i)
 ## 참고
 - https://nesoy.github.io/articles/2018-06/Java-equals-hashcode
 - https://minwan1.github.io/2018/07/03/2018-07-03-equals,hashcode/
