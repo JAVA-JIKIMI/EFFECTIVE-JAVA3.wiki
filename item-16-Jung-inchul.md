@@ -1,7 +1,7 @@
 > Effective Java 3e 아이템 16를 요약한 내용 입니다.
 
 객체 지향 프로그래머는 필드 들은 모두 private으로 바꾸고 public 접근자(getter)를 추가한다. 
-
+```java
     class Point {
     	private double x;
     	private double y;
@@ -17,7 +17,7 @@
     	public void setX(double x) { this.x = x; }
     	public void setY(double y) { this.y = y; }
     }
-
+```
 public 클래스라면 이 방식이 맞다. 패키지 바깥에서 접근할 수 있는 클래스라면 접근자를 제공함으로써 클래스 내부 표현 방식을 언제든 바꿀 수 있는 유연성을 얻을 수 있다. 
 
 > Q. 캡슐화에 대해서 어떻게 생각하나?
@@ -28,7 +28,7 @@ A. 디미터의 법칙, 묻지말고 시켜라
 자바 플랫폼 라이브러리에도 public 클래스의 필드를 직접 노출하지 말라는 규칙을 어기는 사례가 종종 있다. 대표적인 예가 java.awt.package 패키지의 **Point**와 **Dimension** 클래스다. 
 
 public 클래스의 필드가 불변이라면 직접 노출할 때의 단점이 조금은 줄어들지만, 여전히 결코 좋은 생각이 아니다. 단, 불변식은 보장할 수 있게 된다. 
-
+```java
     public final class Time {
     	private static final int HOURS_PER_DAY = 24;
     	private static final int MINUTES_PER_HOUR = 60;
@@ -46,7 +46,7 @@ public 클래스의 필드가 불변이라면 직접 노출할 때의 단점이 
     	}
     	...
     }
-
+```
 ## 정리
 
 public 클래스는 절대 가변 필드를 직접 노출해서는 안 된다. 불변 필드라면 노출해도 덜 위험하지만 완전히 안심할 수는 없다. 하지만 package-private 클래스나 private 중첩 클래스에서는 종종 (불변이든 가변이든) 필드를 노출하는 편이 나을 때도 있다.
