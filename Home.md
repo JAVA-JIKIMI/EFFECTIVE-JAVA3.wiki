@@ -46,5 +46,5 @@ Chapter 5 제네릭
 * [[item 26] 로 타입은 사용하지 말라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-26)
 * [[item 27] 비검사 경고를 제거하라 @dodo4513 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-27)
 * [[item 28] 배열보다는 리스트를 사용하라 @dodo4513 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-28)
-* [[item 29] 이왕이면 제네릭 타입으로 만들라 @junghyun ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-29)
-* [[item 30] 이왕이면 제네릭 메서드로 만들라 @junghyun ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-30)
+* [[item 29] 이왕이면 제네릭 타입으로 만들라 @junghyunlyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-29)
+* [[item 30] 이왕이면 제네릭 메서드로 만들라 @junghyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-30)
