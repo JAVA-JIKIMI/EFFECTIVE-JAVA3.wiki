@@ -15,8 +15,11 @@ private final Collection<Stamp> stamps = ...;
 ```
 
 ## List같은 Raw 타입은 사용해서는 안되나 List<Object> 처럼 임의 객체를 허용하는 매개변수화 타입은 괜찮다. 
+
 * Raw 타입인 List와 매개변수화 타입은 List<Object>의 차이
+
 > List는 제네릭 타입에서 완전히 발을 뺀 것이고 List<Object>는 모든 타입을 허용한다는 의사를 컴파일러에 명확히 전달 
+
 > 매개변수로 List를 받는 메서드에 List<String>을 넘길 수 있지만 List<Object>를 받는 메서드에는 넘길 수 없다. 
 
 ## 제네릭의 하위 타입 규칙 
@@ -35,9 +38,7 @@ public class Raw {
         list.add(o);     // [unchecked] call to add(E) as member of the raw type List
     } 
 }
-```java
-
-
+```
 
 
 > 핵심 정리 
