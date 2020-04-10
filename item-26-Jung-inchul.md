@@ -26,7 +26,7 @@ public class StampCollection {
 
 `List` 같은 로 타입은 사용해서는 안 되나, `List<Object>`처럼 임의 객체를 허용하는 매개변수화 타입은 괜찮다.
 
-### List와 List<Object>의 차이는 무엇일까?
+### `List`와 `List<Object>`의 차이는 무엇일까?
 
 `List`는 제네릭 타입에서 완전히 발을 뺀 것이고, `List<Object>`는 모든 타입을 `허용`한다는 의사를 컴파일러에 명확히 전달한 것이다. 즉, `List<String>`은 로 타입인 List의 `하위` 타입이지만, `List<Object>`의 하위 타입은 아니다. 그 결과, `List<Object>` 같은 매개 변수 화 타입을 사용할 때와 달리 List 같은 로 타입을 사용하면 `타입 안전성`을 잃게 된다.
 
@@ -46,7 +46,7 @@ static int numElementsInCommon(Set s1, Set s2) {
 static int numElementsInCommon(Set<?> s1, Set<?> s2) { ... }
 ```
 
-### Set과 Set<?>의 차이는 무엇일까?
+### `Set`과 `Set<?>`의 차이는 무엇일까?
 
 **와일드카드 타입은 안전하고, 로 타입은 안전하지 않다.** 로 타입 컬렉션에는 아무 원소나 넣을 수 있으니 `타입 불변식`을 훼손하기 쉽다. 반면, Collection<?>에는 (`null 외에는`) 어떤 원소도 넣을 수 없다. 다른 원소를 넣으려 하면 컴파일할 때 다음의 오류 메시지를 보게 될 것이다.
 
