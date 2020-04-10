@@ -3,6 +3,7 @@
 ## 0주차 들어가기 
 * [소개](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/소개)  
 * 한주에 아이템 5개씩 업로드 하고 각자 하나씩 발표
+* [오프라인 모임내용](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/오프라인)  
 
 ## 1, 2 주차 
 Chapter 2 객체 생성과 파괴
