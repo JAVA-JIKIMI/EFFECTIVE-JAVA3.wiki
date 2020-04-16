@@ -49,3 +49,5 @@ Chapter 5 제네릭
 * [[item 28] 배열보다는 리스트를 사용하라 @dodo4513 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-28)
 * [[item 29] 이왕이면 제네릭 타입으로 만들라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-29)
 * [[item 30] 이왕이면 제네릭 메서드로 만들라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-30)
+* [[item 31] 한정적 와일드카드를 사용해 API 유연성을 높이라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-31)
+* [[item 32] 제네릭과 가변인수를 함께 쓸 때는 신중하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-32)
