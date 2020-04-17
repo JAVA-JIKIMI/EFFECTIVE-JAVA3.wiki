@@ -44,5 +44,5 @@ public enum Ensemble {
 > 핵심 정리 
 ```
 EnumSet 과 EnumMap 같이 열거 타입 기반의 범용 자료구조를 쓸 목적이 아니라면 
-original 메서드는 절대 사용하지 말자.
+original 메서드는 사용하지 말자.
 ```
