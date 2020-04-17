@@ -53,7 +53,7 @@ Chapter 5 제네릭
 ## 6주차
 * [[item 31] 한정적 와일드카드를 사용해 API 유연성을 높이라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-31)
 * [[item 32] 제네릭과 가변인수를 함께 쓸 때는 신중하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-32)
-* [[item 35] original 메서드 대신 인스턴스 필드를 사용하라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-35)
+* [[item 35] ordinal 메서드 대신 인스턴스 필드를 사용하라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-35)
 * [[item 36] 비트 필드 대신 EnumSet을 사용하라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-36)
 * [[item 37] ordinal 인덱싱 대신 EnumMap을 사용하라 @dodo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-37)
 * [[item 38] 확장할 수 있는 열거 타입이 필요하면 인터페이스를 사용하라 @dodo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-38)
