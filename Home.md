@@ -53,3 +53,7 @@ Chapter 5 제네릭
 ## 6주차
 * [[item 31] 한정적 와일드카드를 사용해 API 유연성을 높이라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-31)
 * [[item 32] 제네릭과 가변인수를 함께 쓸 때는 신중하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-32)
+
+## 
+
+* [[item 40] 아이템40 @Override 애너테이션을 일관되게 사용하라 @dodo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-40)
