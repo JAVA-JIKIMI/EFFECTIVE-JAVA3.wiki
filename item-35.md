@@ -1,0 +1,1 @@
+* [[item 35] original 메서드 대신 인스턴스 필드를 사용하라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-35-leekyunghee)  
