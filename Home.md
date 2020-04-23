@@ -66,5 +66,6 @@ Chapter 6 열거 타입과 애너테이션
 
 ## 7주차
 * [[item 41] 아이템41 정의하려는 것이 타입이라면 마커 인터페이스를 사용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-41)
+
 Chapter 7 람다와 스트림
 * [[item 42] 아이템42 익명클래스보다는 람다를 사용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-42)
