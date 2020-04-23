@@ -1,4 +1,4 @@
-## 익명 클래스보다는 람다를 사용하라 
+## 익명(이름없는) 클래스 보다는 람다를 사용하라 
 * 자바에서 함수 타입을 표현할 때 추상 메서드를 하나만 담은 인터페이스(드물게는 추상 클래스)를 사용했다. 
 - 이런 인터페이스의 인스턴스를 함수 객체라고 하여 특정 함수나 동작을 나타내는 데 썼다. 
 > 문자열을 길이순으로 정렬하는데 정렬을 위한 비교 함수로 익명 클래스를 사용한다. 
@@ -19,10 +19,10 @@ public class SortFourWays {
         List<String> words = Arrays.asList(args);
 
         // 코드 42-1 익명 클래스의 인스턴스를 함수 객체로 사용 - 낡은 기법이다! (254쪽)
-        Collections.sort(words, new Comparator<String>() {
+        Collections.sort(words, **new** Comparator<String>() **{**
             public int compare(String s1, String s2) {
                 return Integer.compare(s1.length(), s2.length());
-            }
+            **}**
         });
         System.out.println(words);
         Collections.shuffle(words);
