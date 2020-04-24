@@ -127,4 +127,4 @@ public static <E> void swapHelper(List<E> list, int i, int j) {
 
 ## 참고
 - https://www.programcreek.com/2013/12/raw-type-set-vs-unbounded-wildcard-set/
-- https://stackoverflow.com/questions/22860582/java-generics-wildcard-vs-type-parametere
+- https://hajsoftutorial.com/java-difference-unbounded-wildcard-raw-type/
