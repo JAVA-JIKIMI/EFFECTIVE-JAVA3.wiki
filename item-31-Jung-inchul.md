@@ -32,7 +32,7 @@ public void pushAll(Iterable<? extends E> src) {
         push(e);
 }
 ```
-그렇다면 아래와 같은 메소드가 추가되었다. 
+기능 확장으로 아래와 같은 메소드가 추가되었다. 
 ```java
 public void popAll(Collection<E> dst) {
     when (!isEmpty())
@@ -76,7 +76,18 @@ Set<Integer> integers = Set.of(1,3,5);
 Set<Double> doubles = Set.of(2.0, 4.0, 6.0);
 Set<Number> numbers = union(integers, doubles);
 ```
-앞의 코드는 자바8부터 제대로 컴파일된다. `자바7`까지는 이 코드를 컴파일하면 오류 메시지를 보게 될 것이다. 그렇다면 자바7까지는 어떻게 해결할 수 있을까?
+앞의 코드는 자바8부터 제대로 컴파일된다. `자바7`까지는 이 코드를 컴파일하면 오류 메시지를 보게 될 것이다. 
+```
+Union.java:14: error: incompatible types
+    Set<Number> numbers = union(integers, doubles);
+                               ^
+required: Set<Number>
+found: Set<INT#1>
+where INT#1, INT#2 are intersection types:
+    INT#1 extends Number, Comparable<? extends INT#2>
+    INT#2 extends Number, Comparable<?>
+```
+### 그렇다면 자바7까지는 어떻게 해결할 수 있을까?
 
 컴파일러가 올바른 타입을 추론하지 못할 때면 언제든 명시적 타입 인수를 사용해서 타입을 알려주면 된다. 
 ```java
