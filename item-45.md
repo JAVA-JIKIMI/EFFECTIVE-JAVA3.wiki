@@ -1,1 +1,1 @@
-* [[item 39] 명명 패턴보다 애너테이션을 사용하라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-39-JungHyunLyoo)
+* [[item 45] 스트림은 주의해서 사용하라 @dodo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-45-dodo4513)
