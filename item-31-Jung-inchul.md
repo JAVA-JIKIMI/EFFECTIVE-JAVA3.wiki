@@ -124,3 +124,6 @@ public static <E> void swapHelper(List<E> list, int i, int j) {
 ## 정리
 
 조금 복잡하더라도 `와일드카드` 타입을 적용하면 API가 훨씬 유연해진다. 그러니 널리 쓰일 `라이브러리`를 작성한다면 반드시 와일드카드 타입을 적절히 사용해줘야 한다. `PECS` 공식을 기억하자. 즉, 생산자(producer)는 extends를 소비자(consumer)는 super를 사용한다. `Comparable`과 `Comparator`는 모두 소비자라는 사실도 잊지 말자
+
+## 참고
+- https://www.programcreek.com/2013/12/raw-type-set-vs-unbounded-wildcard-set/
