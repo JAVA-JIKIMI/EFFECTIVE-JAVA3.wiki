@@ -1,0 +1,1 @@
+* [[item 44] 표준 함수형 인터페이스를 사용하라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-44-JungHyunLyoo)
