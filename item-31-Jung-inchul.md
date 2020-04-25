@@ -43,7 +43,7 @@ public void popAll(Collection<E> dst) {
 ```java
 Strack<Number> numberStack = new Stack<>();
 Iterable<Object> objects = ...;
-numberStack.pushAll(objects);
+numberStack.popAll(objects);
 ```
 이 클라이언트 코드를 앞의 popAll 코드와 함께 컴파일하면 "**Collection<Object>는 Collection<Number>의 하위 타입이 아니다**"라는 비슷한 오류가 발생한다.
 
