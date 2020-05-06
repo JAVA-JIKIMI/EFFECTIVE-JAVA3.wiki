@@ -73,8 +73,8 @@ Chapter 7 람다와 스트림
 * [[item 44] 아이템44 표준 함수형 인터페이스를 사용하라@JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-44)
 * [[item 45] 아이템45 스트림은 주의해서 사용하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-45)
 * [[item 46] 아이템46 스트림에서는 부작용 없는 함수를 사용하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-46)
-* [[item 47] 아이템47 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-47)
-* [[item 48] 아이템48 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-47)
+* [[item 47] 아이템47 반환 타입으로는 스트림보다 컬렉션이 낫다 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-47)
+* [[item 48] 아이템48 스트림 병렬화는 주의해서 적용하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-48)
 
 Chapter 8 메서드
 * [[item 47] 아이템49 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-49)
