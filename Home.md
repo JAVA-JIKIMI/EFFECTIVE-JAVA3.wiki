@@ -79,8 +79,11 @@ Chapter 7 람다와 스트림
 * [[item 48] 아이템48 스트림 병렬화는 주의해서 적용하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-48)
 
 Chapter 8 메서드
-* [[item 49] 아이템49 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-49)
+* [[item 49] 아이템49 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-49)
 * [[item 50] 아이템50 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-50)
-* [[item 51] 아이템51 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-51)
-* [[item 52] 아이템52 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-52)
+* [[item 51] 아이템51 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-51)
+* [[item 52] 아이템52 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-52)
+* [[item 53] 아이템53 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-50)
+* [[item 54] 아이템54 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-51)
+* [[item 55] 아이템55 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-52)
 
