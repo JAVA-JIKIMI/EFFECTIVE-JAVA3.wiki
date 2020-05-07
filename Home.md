@@ -83,7 +83,7 @@ Chapter 8 메서드
 * [[item 50] 아이템50 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-50)
 * [[item 51] 아이템51 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-51)
 * [[item 52] 아이템52 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-52)
-* [[item 53] 아이템53 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-50)
-* [[item 54] 아이템54 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-51)
-* [[item 55] 아이템55 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-52)
+* [[item 53] 아이템53 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-53)
+* [[item 54] 아이템54 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-54)
+* [[item 55] 아이템55 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-55)
 
