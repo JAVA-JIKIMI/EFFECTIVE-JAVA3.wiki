@@ -49,6 +49,7 @@ static Stream<BigInteger> primes() {
 (min, max, count, sum), anyMatch, allMatch, noneMatch처럼 조건에 맞으면 바로 반환되는 메서드도 병렬화에 적합하다. 반면, 가변 축소를 수행하는 Stream의 collect 메서드는 병렬화에 적합하지 않다. 
 
 > 가변 축소 메서드란?
+결과값을 가공하여 새로운 리스트로 추출하는 메서드이다.
 
 ```java
 List<String> list = Arrays.asList("Mike", "Nicki", "John");
