@@ -65,7 +65,7 @@ create a placeholder for that type to refer to the type that T must be.
 
 예를들어 (Pair<?,?> x, Pair<?,?> y) 라는 매개 변수가 있다면, 4개의 독립적인 capture가  생성된다.
 
-각 ? 에는 연관성이 없기 때문.(연광성이 있으면 같은 capture가 지정되나보다)
+각 ? 에는 연관성이 없기 때문.(연관성이 있으면 같은 capture가 지정되나보다)
 ```
 
 ## 에러의 진짜 의미
