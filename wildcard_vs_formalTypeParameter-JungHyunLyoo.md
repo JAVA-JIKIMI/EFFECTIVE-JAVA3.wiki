@@ -1,8 +1,14 @@
-오랜시간 다같이 고민했던 <와일드카드와 정규 타입 매개변수(T, E 등)의 차이>에 대해 답을 얻은 것 같다.
+오랜시간 다같이 고민했던 <와일드카드와 정규 타입 매개변수(T, E 등)의 차이>에 대해 
 
-ibm 개발자 페이지에서 도움을 얻을 수 있었다. (https://www.ibm.com/developerworks/library/j-jtp04298/index.html)
+답을 얻은 것 같다.
+
+ibm 개발자 페이지에서 도움을 얻을 수 있었다. 
+
+(https://www.ibm.com/developerworks/library/j-jtp04298/index.html)
 
 위 페이지의 Contents > Wildcard capture 에 우리가 원하는 내용이 딱 있었다.
+
+## Box 예제
 
 먼저 Box라는 인터페이스와 Box를 rebox하는 메서드가 있다.
 
@@ -18,9 +24,11 @@ public void rebox(Box<?> box) {
 ```
 rebox 메서드를 호출해본다고 생각해보자.
 
-위 메소드는 호출될 때 결정될 와일드카드 타입의 객체를 꺼낸 후 다시 집어넣는 자연스러운
+위 메소드의 호출부가 컴파일 될 때 매개변수의 와일드카드 타입이 결정된다.
 
-하지만 아래의 rebox메서드를 실행하면 다음과 같은 에러가 뜬다.
+그리고 box내의 객체를 꺼낸 후 다시 집어넣는다.
+
+별다른 오류가 없을 것 같지만 사실 다음과 같은 에러가 뜬다.
 ```
 Rebox.java:8: put(capture#337 of ?) in Box<capture#337 of ?> cannot be applied
    to (java.lang.Object)
@@ -28,3 +36,74 @@ Rebox.java:8: put(capture#337 of ?) in Box<capture#337 of ?> cannot be applied
        ^
 ```
 
+## capture란?
+capture#337 of ? 
+
+이 오류가 무엇을 의미할까??
+
+컴파일러가 내부 객체의 타입이 와일드카드를 통해 정의되는 변수를 만나면(rebox 메서드의 box 파라미터와 같은)
+
+컴파일러는 Box<T> 형태에 맞출 수 있는 특정한 T를 생성한다. (의역 많이 들어갔음!!)
+```
+<원래의 문장>
+
+When the compiler encounters a variable with a wildcard in its type, such as the box parameter of rebox(), 
+
+it knows that there must have been some T for which box is a Box<T>. It does not know what type T represents, but it can
+
+create a placeholder for that type to refer to the type that T must be.)
+```
+
+와일드카드를 통해 생성되는 그 특정 T들을 capture라고 한다! 
+
+위 메서드의 경우에, 컴파일러는 "capture#337 of ?" 라는 이름을 붙여준 것이다
+
+```
+<참고>
+
+컴파일러는 만나는 모든 ? 마다 독립적인 capture를 붙여준다.
+
+예를들어 (Pair<?,?> x, Pair<?,?> y) 라는 매개 변수가 있다면, 4개의 capture 이름이 생성된다.
+
+각 ? 에는 연관성이 없기 때문.(연광성이 있으면 같은 capture 이름이 지정되나보다)
+```
+
+## 에러의 진짜 의미
+위 에러 메세지는 아래 두 입이 비교 가능한지 확인 할 수 없기 때문에 put을 호출할 수 없다는 것을 의미한다.
+
+- put에 전달될 실제 파라미터의 타입 ( get()의 return 타입인 Object)
+
+- formal parameter 타입 ( ?가 변환되는 capture#337 of ? )
+
+? 는 애초에 ? extends Object를 의미하므로 컴파일러는 Object를 반환 타입으로 인식한다.
+
+(이 경우에 더 정확히는 ? extends Object보단 capture#337 of ? extends Object인 것 같다고 '추측'한다.)
+
+## 결론
+결국 와일드카드로 매개 변수를 선언할 경우, get은 얼마든지 할 수 있지만 (왜냐하면 Object로 리턴해서 쓸 수 있기 때문)
+
+set, put 등은 할 수 없다. (왜냐하면 capture#337 of ? 타입과 같은 형태로 형변환을 해야 저장할 수 있는데 저 형태는 실제 호출부가
+
+컴파일되는 시점에 정해지기 때문에 코드로 어찌 넣을 방법이 없다 <- 역시 추측)
+
+## 정규 타입 매개변수와의 비교
+
+```java
+private void reboxWildcard(Box<?> box) {
+    Object o = box.get();//무조건 Object 타입으로만 참조 가능
+    box.put(o);//capture 형태로 형변환 할 방법이 없기 때문에 put 불가능 -> 컴파일 에러남!!!!!!!!!!!!!
+}
+
+private <T> void reboxT(Box<T> box) {
+    Object o = box.get();//Object 타입 참조 가능
+    box.put((T) o);
+        
+    T o2 = box.get();//매개변수 타입으로도 참조 가능
+    box.put(o2);
+}
+```
+정규 타입 매개변수를 사용하면 코드를 작성할 때 '저장'을 할 수 있다.
+
+저장할 타입을 명확히 알 수 있기 때문(T, E 등)
+
+하지만 와일드카드가 변환될 capture타입을 알 수 없기 때문에 '저장'할 방법이 없다. 
