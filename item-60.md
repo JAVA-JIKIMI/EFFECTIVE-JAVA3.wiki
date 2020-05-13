@@ -1,0 +1,1 @@
+* [[item 60] 정확한 답이 필요하다면 float와 double은 피하라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-60-JungHyunLyoo)
