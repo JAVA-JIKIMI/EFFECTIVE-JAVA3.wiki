@@ -87,4 +87,5 @@ Chapter 8 메서드
 * [[item 54] 아이템54 null이 아닌, 빈 컬렉션이나 배열을 반환하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-54)
 * [[item 55] 아이템55 옵셔널 반환은 신중히 하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-55)
 
- @JungHyunLyoo
+Chapter 9 일반적인 프로그래밍 원칙
+* [[item 60] 아이템60 정확한 답이 필요하다면 float와 double은 피하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-60)
