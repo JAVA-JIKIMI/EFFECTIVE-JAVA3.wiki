@@ -89,3 +89,4 @@ Chapter 8 메서드
 
 Chapter 9 일반적인 프로그래밍 원칙
 * [[item 60] 아이템60 정확한 답이 필요하다면 float와 double은 피하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-60)
+* [[item 61] 아이템61 박싱된 기본 타입보다는 기본 타입을 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-61)
