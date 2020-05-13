@@ -53,7 +53,7 @@ public static void main(String[] args) {
     System.out.println("잔돈(달러): " + funds);
 }
 ```
-BigDecimal은 내부적으로 char 배열을 사용하여 값을 처리한다
+참고로 BigDecimal은 내부적으로 char 배열을 사용하여 값을 처리한다
 ```java
 public BigDecimal(char[] in, int offset, int len, MathContext mc)
 ```
