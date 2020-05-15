@@ -86,7 +86,13 @@ Chapter 8 메서드
 * [[item 53] 아이템53 가변인수는 신중히 사용하라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-53)
 * [[item 54] 아이템54 null이 아닌, 빈 컬렉션이나 배열을 반환하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-54)
 * [[item 55] 아이템55 옵셔널 반환은 신중히 하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-55)
+* [[item 56] 아이템56 공개된 API 요소에는 항상 문서화 주석을 작성하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-56)
 
 Chapter 9 일반적인 프로그래밍 원칙
+* [[item 57] 아이템57 지역변수의 범위를 최소화하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-57)
+* [[item 58] 아이템58
+* [[item 59] 아이템59
 * [[item 60] 아이템60 정확한 답이 필요하다면 float와 double은 피하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-60)
 * [[item 61] 아이템61 박싱된 기본 타입보다는 기본 타입을 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-61)
+* [[item 62] 아이템62
+* [[item 63] 아이템63
