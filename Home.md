@@ -90,8 +90,8 @@ Chapter 8 메서드
 
 Chapter 9 일반적인 프로그래밍 원칙
 * [[item 57] 아이템57 지역변수의 범위를 최소화하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-57)
-* [[item 58] 아이템58
-* [[item 59] 아이템59
+* [[item 58] 아이템58 전통적인 for문보다는 for-each문을 사용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-58)
+* [[item 59] 아이템59 라이브러리를 익히고 사용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-59)
 * [[item 60] 아이템60 정확한 답이 필요하다면 float와 double은 피하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-60)
 * [[item 61] 아이템61 박싱된 기본 타입보다는 기본 타입을 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-61)
 * [[item 62] 아이템62 다른 타입이 적절하다면 문자열 사용을 피하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-62)
