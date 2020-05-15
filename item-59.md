@@ -53,8 +53,8 @@ public static void main(String[] args) {
 
 # 표준 라이브러리 기능을 사용하는 것이 좋아보이지만 실상은 많은 프로그래머가 직접 구현해 쓰고 있다 왜그럴까?
 * 아마도 라이브러리에 그런 기능이 있는지 모르기 때문이다. 
-* [java8-feat, java9-feat] 읽어볼만 하다. 
-> https://www.oracle.com/technetwork/java/javase/10-relnote-issues-4108729.html#NewFeature
+[java8-feature, java9-feature]
+(https://www.oracle.com/technetwork/java/javase/10-relnote-issues-4108729.html#NewFeature)
 * 라이브러리가 너무 방대하여 모든 API 문서를 공부하기는 벅차겠지만 자바 프로그래머라면 적어도 **java.lang, java.util, java.io** 와 그 하위 패키지들에는 익숙해져야 한다. 
 * 라이브러리는 매년 아주 빠르게 성장하고 있으니 모든 기능을 요약하는 건 무리다. 
 * 컬렉션 프레임워크와 스트림 라이브러리, java.util.concurrent의 동시성 기능도 마찬가지로 알아두면 큰 도움이 된다. 
