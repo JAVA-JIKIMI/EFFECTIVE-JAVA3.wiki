@@ -96,3 +96,4 @@ Chapter 9 일반적인 프로그래밍 원칙
 * [[item 61] 아이템61 박싱된 기본 타입보다는 기본 타입을 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-61)
 * [[item 62] 아이템62 다른 타입이 적절하다면 문자열 사용을 피하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-62)
 * [[item 63] 아이템63 문자열 연결은 느리니 주의하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-63)
+* [[item 64] 객체는 인터페이스를 사용해 참조하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-64)
