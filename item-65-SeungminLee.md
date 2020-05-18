@@ -34,52 +34,8 @@
 
 ### 리플렉션은 인스턴스 생성에만 사용하고, 만든 인스턴스는 인터페이스나 상위 클래스로 참조해 사용하라. ###
 
-```java
- public static void main(String[] args) {
+<script src="https://gist.github.com/absinthe4902/fadb76a1024a3703f6e1621feb406f7b.js"></script>
 
-
-    // 클래스 이름을 Class 객체로 변환
-    Class<? extends Set<String>> cl = null;
-    try {
-      cl = (Class<? extends Set<String>>)  // 비검사 형변환, @SuppressWarnings을 쓰고 주석을 달아야 한다.item27
-          Class.forName("java.util.HashSet");
-    } catch (ClassNotFoundException e) {
-      fatalError("클래스를 찾을 수 없습니다.");
-    }
-
-    // 생성자를 얻는다.
-    Constructor<? extends Set<String>> cons = null;
-    try {
-      cons = cl.getDeclaredConstructor(); // java.lang.reflect 사용
-    } catch (NoSuchMethodException e) {
-      fatalError("매개변수 없는 생성자를 찾을 수 없습니다.");
-    }
-
-    // 집합의 인스턴스를 만든다.
-    Set<String> s = null;
-    try {
-      s = cons.newInstance();  // java.lang.reflect 사용
-    } catch (IllegalAccessException e) {
-      fatalError("생성자에 접근할 수 없습니다.");
-    } catch (InstantiationException e) {
-      fatalError("클래스를 인스턴스화할 수 없습니다.");
-    } catch (InvocationTargetException e) {
-      fatalError("생성자가 예외를 던졌습니다: " + e.getCause());
-    } catch (ClassCastException e) {
-      fatalError("Set을 구현하지 않은 클래스입니다.");
-    }
-
-    // 생성한 집합을 사용한다. 상위 인터페이스인 Set의 메서드를 사용
-    s.addAll(Arrays.asList("a","b","c").subList(1, 3));
-    System.out.println(s);
-  }
-
-  private static void fatalError(String msg) {
-    System.err.println(msg);
-    System.exit(1);
-  }
-}
-```
 1. forName()에 String 형태의 클래스 파일명을 넣어주면 해당하는 클래스를 반환해준다. 단, 실제 클래스가 만들어진 것은 아니라서 메모리에 올라오지 않았다.
 2. newInstance() 를 사용해서 클래스의 인스턴스를 만들어준다. 
 3. java.io.reflect가 제공해준 생성자로 인스턴스를 생성한 이후 부터는 reflect의 기능을 쓰지 않고 인터페이스나 상위 클래스를 참조해서 사용한다. 
