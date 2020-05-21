@@ -102,7 +102,7 @@ Chapter 9 일반적인 프로그래밍 원칙
 * [[item 67] 아이템67]
 * [[item 68] 아이템68]
 * [[item 69] 아이템69]
-* [[item 70] 아이템70 복구할 수 있는 상황에는 검사 예외를, 프로그래밍 오류에는 런타임 예외를 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-70)
+* [[item 70] 아이템70 복구할 수 있는 상황에는 검사 예외를, 프로그래밍 오류에는 런타임 예외를 사용하라 @JungHyunLyoo]https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-70)
 * [[item 71] 아이템71 필요 없는 검사 예외 사용은 피하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-
 JAVA3/wiki/item-71)
 * [[item 72] 아이템72]
