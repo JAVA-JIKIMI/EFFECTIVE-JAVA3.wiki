@@ -98,19 +98,18 @@ Chapter 9 일반적인 프로그래밍 원칙
 * [[item 63] 아이템63 문자열 연결은 느리니 주의하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-63)
 * [[item 64] 아이템64 객체는 인터페이스를 사용해 참조하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-64)
 * [[item 65] 아이템65 리플렉션보다는 인터페이스를 사용하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-65)
-* [[item 66] 아이템66
-* [[item 67] 아이템67
-* [[item 68] 아이템68
-* [[item 69] 아이템69
+* [[item 66] 아이템66]
+* [[item 67] 아이템67]
+* [[item 68] 아이템68]
+* [[item 69] 아이템69]
 * [[item 70] 아이템70 복구할 수 있는 상황에는 검사 예외를, 프로그래밍 오류에는 런타임 예외를 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-70)
 * [[item 71] 아이템71 필요 없는 검사 예외 사용은 피하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-
 JAVA3/wiki/item-71)
-* [[item 72] 아이템72
-* [[item 73] 아이템73
-* [[item 74] 아이템74
-* [[item 75] 아이템75
+* [[item 72] 아이템72]
+* [[item 73] 아이템73]
+* [[item 74] 아이템74]
+* [[item 75] 아이템75]
 * [[item 76] 아이템76 가능한 한 실패 원자적으로 만들라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-76)
 * [[item 77] 아이템77 예외를 무시하지 말라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-77)
-* [[item 75] 아이템75
-* [[item 75] 아이템75
-
+* [[item 75] 아이템75]
+* [[item 75] 아이템75]
