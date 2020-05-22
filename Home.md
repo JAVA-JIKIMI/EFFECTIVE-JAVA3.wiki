@@ -99,7 +99,7 @@ Chapter 9 일반적인 프로그래밍 원칙
 * [[item 64] 객체는 인터페이스를 사용해 참조하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-64)
 * [[item 65] 리플렉션보다는 인터페이스를 사용하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-65)
 
-## 5주차
+## 9주차
 * [[item 66] 네이티브 메서드는 신중히 사용하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-66)
 * [[item 67] 최적화는 신중히 하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-67)
 * [[item 68]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-68)
