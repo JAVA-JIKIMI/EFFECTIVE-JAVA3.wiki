@@ -110,8 +110,8 @@ Chapter 10 예외
 * [[item 71] 필요 없는 검사 예외 사용은 피하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-71)
 * [[item 72] 아이템72 표준 예외를 사용하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-72)
 * [[item 73] 아이템73 추상화 수준에 맞는 예외를 던지라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-73)
-* [[item 74]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-74)
-* [[item 75]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-75)
+* [[item 74] 아이템74 메서드가 던지는 모든 예외를 문서화하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-74)
+* [[item 75] 아이템75 예외의 상세 메시지에 실패 관련 정보를 담으라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-75)
 * [[item 76] 가능한 한 실패 원자적으로 만들라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-76)
 * [[item 77] 예외를 무시하지 말라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-77)
 
