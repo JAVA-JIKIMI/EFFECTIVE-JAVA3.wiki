@@ -102,10 +102,10 @@ Chapter 9 일반적인 프로그래밍 원칙
 ## 9주차
 * [[item 66] 네이티브 메서드는 신중히 사용하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-66)
 * [[item 67] 최적화는 신중히 하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-67)
-* [[item 68]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-68)
+* [[item 68] 일반적으로 통용되는 명명 규칙을 따르라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-68)
 
 Chapter 10 예외
-* [[item 69]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-69)
+* [[item 69] 예외는 진짜 예외 상황에만 사용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-69)
 * [[item 70] 복구할 수 있는 상황에는 검사 예외를, 프로그래밍 오류에는 런타임 예외를 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-70)
 * [[item 71] 필요 없는 검사 예외 사용은 피하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-71)
 * [[item 72] 아이템72 표준 예외를 사용하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-72)
