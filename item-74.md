@@ -1,0 +1,1 @@
+* [[item 74] 메서드가 던지는 모든 예외를 문서화하라 @SeungminLee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-74-seungminlee)
