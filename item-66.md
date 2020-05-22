@@ -1,0 +1,2 @@
+# 
+* [[item 66] 네이티브 메서드는 신중히 사용하라 @Jung-inchul ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-66-Jung-inchul) 
