@@ -98,8 +98,8 @@ Chapter 9 일반적인 프로그래밍 원칙
 * [[item 63] 아이템63 문자열 연결은 느리니 주의하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-63)
 * [[item 64] 아이템64 객체는 인터페이스를 사용해 참조하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-64)
 * [[item 65] 아이템65 리플렉션보다는 인터페이스를 사용하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-65)
-* [[item 66] 아이템66](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-66)
-* [[item 67] 아이템67](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-67)
+* [[item 66] 아이템66]네이티브 메서드는 신중히 사용하라 @incheol(https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-66)
+* [[item 67] 아이템67]최적화는 신중히 하라 @incheol(https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-67)
 * [[item 68] 아이템68](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-68)
 
 Chapter 10 예외
