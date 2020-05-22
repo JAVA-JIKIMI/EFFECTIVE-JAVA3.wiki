@@ -101,6 +101,8 @@ Chapter 9 일반적인 프로그래밍 원칙
 * [[item 66] 아이템66](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-66)
 * [[item 67] 아이템67](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-67)
 * [[item 68] 아이템68](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-68)
+
+Chapter 10 예외
 * [[item 69] 아이템69](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-69)
 * [[item 70] 아이템70 복구할 수 있는 상황에는 검사 예외를, 프로그래밍 오류에는 런타임 예외를 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-70)
 * [[item 71] 아이템71 필요 없는 검사 예외 사용은 피하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-71)
@@ -110,6 +112,8 @@ Chapter 9 일반적인 프로그래밍 원칙
 * [[item 75] 아이템75](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-75)
 * [[item 76] 아이템76 가능한 한 실패 원자적으로 만들라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-76)
 * [[item 77] 아이템77 예외를 무시하지 말라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-77)
+
+Chapter 11 동시성
 * [[item 78] 아이템78](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-78)
 * [[item 79] 아이템79](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-79)
 * [[item 80] 아이템80](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-80)
@@ -117,6 +121,8 @@ Chapter 9 일반적인 프로그래밍 원칙
 * [[item 82] 아이템82](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-82)
 * [[item 83] 아이템83](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-83)
 * [[item 84] 아이템84](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-84)
+
+Chapter 12 직렬화
 * [[item 85] 아이템85](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-85)
 * [[item 86] 아이템86](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-86)
 * [[item 87] 아이템87](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-87)
