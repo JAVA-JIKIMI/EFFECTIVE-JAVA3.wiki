@@ -68,6 +68,7 @@ try {
     //do something
 }
 ```
+**<메서드 쪼개기 after>**
 ```java
 if (obj.actionPermitted(args)) {
     obj.action(args);
