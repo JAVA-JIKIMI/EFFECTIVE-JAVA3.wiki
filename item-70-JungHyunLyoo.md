@@ -5,11 +5,9 @@
 
 메서드를 호출하는 클라이언트에서 복구할거라 여겨지는 상황이라면 
 
-(오류에 대한 책임을 클라이언트에게 넘기고 싶다면)
+(오류에 대한 책임을 클라이언트에게 넘기고 싶다면) 검사 예외(checked exception)를, 
 
-검사 예외(checked exception)를, 그렇지 않으면 
-
-비검사 예외(unchecked exception)를 사용하자.
+그렇지 않으면 비검사 예외(unchecked exception)를 사용하자.
 
 ## 검사 예외의 특징(Exception)
 **Exception 클래스**가 바로 대표적인 검사 예외 클래스이다.
