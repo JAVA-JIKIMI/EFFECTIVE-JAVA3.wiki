@@ -33,7 +33,7 @@ API를 제대로 사용해도 발생할 수 있는 예외이거나, 프로그래
 
 }
 ```
-**<메서드 쪼개기 before>**
+**<메서드 쪼개기 after>**
 ```java
 } catch (TheCheckedException e) {
     e.printStackTrace();
