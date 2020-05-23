@@ -34,22 +34,22 @@ public class JNIJava {
 
 ```java
 public class RuntimeTest {
-	public static void main(String[] args) throws IOException, InterrupedException {
-		Runtime rt = Runtime.getRuntime();
-		Process pc = null;
-		try {
-			//외부 프로세스 실행
-			pc = rt.exec("실행 할 프로그램 경로 또는 명령어");
-			System.out.println("Microsoft Excel Excute!!");
-		} catch (IOException e) {
-			e.printStackTrace();
-		} finally {
-			// 명령어 종료시 까지 대기
-			pc.waitFor();
-			// 명령어 종료시 하위 프로세스 제거
-			pc.destroy();
-		}
+    public static void main(String[] args) throws IOException, InterrupedException {
+        Runtime rt = Runtime.getRuntime();
+            Process pc = null;
+                try {
+                    //외부 프로세스 실행
+		    pc = rt.exec("실행 할 프로그램 경로 또는 명령어");
+	            System.out.println("Microsoft Excel Excute!!");
+	    } catch (IOException e) {
+	   	e.printStackTrace();
+	} finally {
+		// 명령어 종료시 까지 대기
+		pc.waitFor();
+		// 명령어 종료시 하위 프로세스 제거
+		pc.destroy();
 	}
+    }
 }
 ```
 
