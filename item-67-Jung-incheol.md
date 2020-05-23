@@ -38,7 +38,7 @@ public Dimension size() {
 }
 ```
 
-`Dimension`을 불변으로 만드는 게 가장 이상적이지만, `getSize`를 `getWidth`와 `getHeight`도 나누는 방법도 있다. 즉, `Dimension` 객체의 기본 타입 값들을 따로따로 반환하는 방식이다. 
+`Dimension`을 불변으로 만드는 게 가장 이상적이지만, `getSize`를 `getWidth`와 `getHeight`로 나누는 방법도 있다. 즉, `Dimension` 객체의 기본 타입 값들을 따로따로 반환하는 방식이다. 
 
 ```java
 public Long getSize() {
