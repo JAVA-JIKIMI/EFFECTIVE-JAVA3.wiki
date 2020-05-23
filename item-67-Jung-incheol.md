@@ -42,7 +42,7 @@ public Dimension size() {
 
 ```java
 public Long getSize() {
-		return this.getWight() * this.getHeight();
+    return this.getWight() * this.getHeight();
 }
 ```
 
