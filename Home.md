@@ -115,6 +115,7 @@ Chapter 10 예외
 * [[item 76] 가능한 한 실패 원자적으로 만들라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-76)
 * [[item 77] 예외를 무시하지 말라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-77)
 
+## 10주차
 Chapter 11 동시성
 * [[item 78]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-78)
 * [[item 79]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-79)
