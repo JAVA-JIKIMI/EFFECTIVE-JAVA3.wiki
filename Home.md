@@ -127,8 +127,8 @@ Chapter 11 동시성
 
 Chapter 12 직렬화
 * [[item 85] 자바 직렬화의 대안을 찾으라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-85)
-* [[item 86]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-86)
-* [[item 87]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-87)
+* [[item 86] Serializable을 구현할지는 신중히 결정하라](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-86)
+* [[item 87] 커스텀 직렬화 형태를 고려해보라](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-87)
 * [[item 88]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-88)
 * [[item 89]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-89)
 * [[item 90]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-90)
