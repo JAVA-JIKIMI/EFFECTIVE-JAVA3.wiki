@@ -1,0 +1,1 @@
+* [[item 86] Serializable을 구현할지는 신중히 결정하라 @SeungminLee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-86-Seungmin)
