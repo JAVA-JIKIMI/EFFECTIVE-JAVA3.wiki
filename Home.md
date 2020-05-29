@@ -123,10 +123,10 @@ Chapter 11 동시성
 * [[item 81]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-81)
 * [[item 82]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-82)
 * [[item 83]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-83)
-* [[item 84]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-84)
+* [[item 84] 프로그램의 동작을 스레드 스케줄러에 기대지 말라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-84)
 
 Chapter 12 직렬화
-* [[item 85]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-85)
+* [[item 85] 자바 직렬화의 대안을 찾으라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-85)
 * [[item 86]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-86)
 * [[item 87]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-87)
 * [[item 88]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-88)
