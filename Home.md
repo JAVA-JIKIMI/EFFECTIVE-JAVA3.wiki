@@ -119,8 +119,8 @@ Chapter 10 예외
 Chapter 11 동시성
 * [[item 78] 공유 중인 가변 데이터는 동기화해 사용하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-78)
 * [[item 79] 과도한 동기화는 피하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-79)
-* [[item 80]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-80)
-* [[item 81]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-81)
+* [[item 80] 스레드보다는 실행자, 태스크, 스트림을 애용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-80)
+* [[item 81] wait와 notify보다는 동시성 유틸리티를 애용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-81)
 * [[item 82] 스레드 안전성 수준을 문서화하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-82)
 * [[item 83] 지연 초기화는 신중히 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-83)
 * [[item 84] 프로그램의 동작을 스레드 스케줄러에 기대지 말라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-84)
