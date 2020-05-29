@@ -121,8 +121,8 @@ Chapter 11 동시성
 * [[item 79] 과도한 동기화는 피하라 @incheol](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-79)
 * [[item 80]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-80)
 * [[item 81]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-81)
-* [[item 82]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-82)
-* [[item 83]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-83)
+* [[item 82] 스레드 안전성 수준을 문서화하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-82)
+* [[item 83] 지연 초기화는 신중히 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-83)
 * [[item 84] 프로그램의 동작을 스레드 스케줄러에 기대지 말라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-84)
 
 Chapter 12 직렬화
