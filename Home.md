@@ -129,6 +129,6 @@ Chapter 12 직렬화
 * [[item 85] 자바 직렬화의 대안을 찾으라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-85)
 * [[item 86] Serializable을 구현할지는 신중히 결정하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-86)
 * [[item 87] 커스텀 직렬화 형태를 고려해보라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-87)
-* [[item 88]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-88)
-* [[item 89]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-89)
+* [[item 88] readObject 메서드는 방어적으로 작성하라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-88)
+* [[item 89] 인스턴스 수를 통제해야 한다면 readResolve보다는 열거 타입을 사용하라 @lsucret](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-89)
 * [[item 90]](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-90)
