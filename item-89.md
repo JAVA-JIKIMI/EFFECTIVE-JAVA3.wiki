@@ -42,7 +42,7 @@ public class Elvis implements Serializable {
 }
 ```
 
-- 싱글턴이 non_transient 한 참조 필드를 가지고 있다면, 그 필드의 내용은 readResolve 메서드가 실해오디기 전에 역직렬화된다.
+- 싱글턴이 non_transient 한 참조 필드를 가지고 있다면, 그 필드의 내용은 readResolve 메서드가 실행되기 전에 역직렬화된다.
 - 잘 조작된 스트림을 써서 해당 참조 필드의 내용이 역직렬화되는 시점에 해당 인스턴스의 참조를 훔쳐올 수 있다.
 
 ### first draft 공격(도둑 클래스 및 실행코드)
@@ -88,6 +88,7 @@ public class ElvisImpersonator {
 ```
 
 - 싱글턴에 서로 다른 두 개의 인스턴스를 생성할 수 있음을 증명한 코드
+- 참조를 훔쳐와 다른 값을 넣었다(impersonator)
 - 모든 필드를 transient 선언을 해서 고칠 수도 있지만,
 Elvis를 원소 하나짜리 열거 타입으로 바꾸는 편이 더 낫다.
 
@@ -118,6 +119,7 @@ public enum Elvis {
 - final이 아닌 클래스라면 메서드 사용을 허가할 범위를 고려해 접근제한자를 작성한다.
 (private, package-private, protexted, public)
 
+&nbsp;
 ## 정리
 
 ```
