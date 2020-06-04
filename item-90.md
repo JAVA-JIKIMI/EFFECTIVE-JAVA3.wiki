@@ -77,3 +77,78 @@ class Period implements Serializable {
 → 이런 객체의 메서드를 readResolve 안에서 호출하려 하면 ClassCastException이 발생
 3. 실행속도가 느려진다  
 → 이번 Period 예제의 경우 방어적 복사 때보다 14% 느려짐
+
+
+### 직렬화 프록시 패턴을 활용한 EnumSet
+
+- 이 클래스는 public 생성자 없이 정적 팩터리들만 제공한다
+- (OpenJDK를 보면) 열거 타입의 크기에 따라 두 하위 클래스 중 하나의 인스턴스를 반환한다.  
+→ 원소가 64개 이하: RegularEnumSet  
+→ 원소가 64개 초과: JumboEnumSet
+
+
+- 만약 원소 64개짜리 열거 타입의 EnumSet을 직렬화한 후, 원소 5개 추가해 역직렬화 하면?
+    1. 처음 직렬화 될땐 RegularEnumSet 인스턴스이다.
+    2. 역직렬화는 JumboEnumSet 인스턴스로 만들어진다.
+- EnumSet은 직렬화 프록시 패턴을 사용해 위와 같은 동작을 가능하게 한다.
+
+```java
+// package java.util.EnumSet의 코드 일부
+
+public abstract class EnumSet<E extends Enum<E>> extends AbstractSet<E>
+    implements Cloneable, java.io.Serializable
+{
+    /**
+     * The class of all the elements of this set.
+     */
+    final Class<E> elementType;
+
+    /**
+     * All of the values comprising T.  (Cached for performance.)
+     */
+    final Enum<?>[] universe;
+
+    private static Enum<?>[] ZERO_LENGTH_ENUM_ARRAY = new Enum<?>[0];
+
+    EnumSet(Class<E>elementType, Enum<?>[] universe) {
+        this.elementType = elementType;
+        this.universe    = universe;
+    }
+
+    public static <E extends Enum<E>> EnumSet<E> noneOf(Class<E> elementType) {
+        Enum<?>[] universe = getUniverse(elementType);
+        if (universe == null)
+            throw new ClassCastException(elementType + " not an enum");
+
+        if (universe.length <= 64)
+            return new RegularEnumSet<>(elementType, universe);
+        else
+            return new JumboEnumSet<>(elementType, universe);
+    }
+
+    private static class SerializationProxy <E extends Enum<E>>
+        implements java.io.Serializable
+    {
+        private final Class<E> elementType;
+
+        private final Enum<?>[] elements;
+
+        SerializationProxy(EnumSet<E> set) {
+            elementType = set.elementType;
+            elements = set.toArray(ZERO_LENGTH_ENUM_ARRAY);
+        }
+
+        // instead of cast to E, we should perhaps use elementType.cast()
+        // to avoid injection of forged stream, but it will slow the implementation
+        @SuppressWarnings("unchecked")
+        private Object readResolve() {
+            EnumSet<E> result = EnumSet.noneOf(elementType);
+            for (Enum<?> e : elements)
+                result.add((E)e);
+            return result;
+        }
+
+        private static final long serialVersionUID = 362491234563181265L;
+    }
+}
+```
