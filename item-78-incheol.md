@@ -28,7 +28,15 @@ public class StopThread {
 }
 ```
 
-위의 코드를 보면 1초 후 `stopRequested`를 `true`로 설정하면 `backgroundTread`는 반복문을 빠져나올 것처럼 보일 것이다. 이는 `stopRequested` 필드를 동기화해 접근하면 이 문제를 해결할 수 있다. 
+위의 코드를 보면 1초 후 `stopRequested`를 `true`로 설정하면 `backgroundTread`는 반복문을 빠져나올 것처럼 보일 것이다. 하지만 내 컴퓨터에서는 도통 끝날 줄 모르고 영원히 수행되었다. 원인은 동기화하지 않으면 메인 스레드가 수정한 값을 백그라운드 스레드가 언제쯤에나 보게 될지 보증할 수 없다.  동기화가 빠지면 가상 머신이 다음과 같은 최적화를 수행할 수도 있는 것이다. 
+
+```java
+if (!stopRequested)
+	while (true)
+		i++;
+```
+
+이는 `stopRequested` 필드를 동기화해 접근하면 이 문제를 해결할 수 있다. 
 
 ```java
 public class StopThread {
