@@ -53,13 +53,13 @@ public class StopThread {
 	public static void main(String[] args) throws InterruptedException {
 		Thread backgroudThread = new Tread(() -> {
 			int i = 0;
-			while (!stopRequested) 
+			while (!stopRequested()) 
 				i ++;
 		});
 		backgroundThread.start();
 
 		TimeUnit.SECONDS.sleep(1);
-		stopRequested = true;
+		stopRequested();
 	}
 }
 ```
