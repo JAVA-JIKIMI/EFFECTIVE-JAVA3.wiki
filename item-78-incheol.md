@@ -15,7 +15,7 @@ public class StopThread {
 	private static boolean stopRequested;
 
 	public static void main(String[] args) throws InterruptedException {
-		Thread backgroudThread = new Tread(() -> {
+		Thread backgroundThread = new Thread(() -> {
 			int i = 0;
 			while (!stopRequested) 
 				i ++;
