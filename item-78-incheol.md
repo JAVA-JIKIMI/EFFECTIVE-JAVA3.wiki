@@ -51,7 +51,7 @@ public class StopThread {
 	}
 
 	public static void main(String[] args) throws InterruptedException {
-		Thread backgroudThread = new Tread(() -> {
+		Thread backgroundThread = new Thread(() -> {
 			int i = 0;
 			while (!stopRequested()) 
 				i ++;
@@ -59,7 +59,7 @@ public class StopThread {
 		backgroundThread.start();
 
 		TimeUnit.SECONDS.sleep(1);
-		stopRequested();
+		requestStop();
 	}
 }
 ```
