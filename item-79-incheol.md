@@ -91,7 +91,7 @@ set.addObserver(new SetObserver<>() {
 
 ```java
 private void notifyElementAdded(E element) {
-	List<SetObserver<E>> snapshop = null;
+	List<SetObserver<E>> snapshot = null;
 	synchronized(observers) {
 		snapshot = new ArrayList<>(observers);
 	}
