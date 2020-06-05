@@ -64,7 +64,7 @@ public class StopThread {
 }
 ```
 
-반복문에서 매번 동기화하는 비용이 크진 않지만 속도가 더 빠른 대안이 있다. `stopRequested` 필드를 `volatile`으로 선언하면 동기화를 생각해도 된다. `volatile` 한정자는 `배타적` 수행과는 상관없지만 항상 가장 퇴근에 기록된 값을 읽게 됨을 보장한다. 
+반복문에서 매번 동기화하는 비용이 크진 않지만 속도가 더 빠른 대안이 있다. `stopRequested` 필드를 `volatile`으로 선언하면 동기화를 생각해도 된다. `volatile` 한정자는 `배타적` 수행과는 상관없지만 항상 가장 최근에 기록된 값을 읽게 됨을 보장한다. 
 
 ```java
 public class StopThread {
