@@ -26,14 +26,14 @@ API를 제대로 사용해도 발생할 수 있는 예외이거나, 프로그래
 
 아래 두 코드는 프로그래머(API 사용자)가 검사 예외를 책임지는 사례다.
 
-**<메서드 쪼개기 before>**
+**<before>**
 ```java
 } catch (TheCheckedException e) { 
     throw new AssertionError();  
 
 }
 ```
-**<메서드 쪼개기 after>**
+**<after>**
 ```java
 } catch (TheCheckedException e) {
     e.printStackTrace();
