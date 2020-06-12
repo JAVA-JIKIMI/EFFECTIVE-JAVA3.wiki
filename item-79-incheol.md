@@ -80,20 +80,20 @@ public static void main(String[] args) {
 구독 해지 하는 관찰자를 작성하는데 `removeObserver`를 직접 호출하지 않고 실행자 서비스(`ExecutorService`, 아이템 80)를 사용해 다른 스레드한테 부탁할 것이다. 
 
 ```java
-set.addObserver(new SetObserver<>() {
-	public void added(ObservableSet<Integer> s, Integer e) {
-		System.out.println(e);
-		if (e == 23) {
-			ExecutorService exec = Executors.newSingleThrteadExcutor();
-			try {
-				exec.submit(() -> s.removeObserver(this)).get();
-			} catch (ExecutionException | InterrupedException ex) {
-				throw new AssertionError(ex);
-			} finally {
-				exec.shutdown();
-			}
-		}
-	}
+set.addObserver(new SetObserver<Integer>() {
+    public void added(ObservableSet<Integer> s, Integer e) {
+        System.out.println(e);
+        if (e == 23) {
+            ExecutorService exec = Executors.newSingleThreadExecutor();
+            try {
+                exec.submit(() -> s.removeObserver(this)).get();
+            } catch (ExecutionException | InterruptedException ex) {
+                throw new AssertionError(ex);
+            } finally {
+                exec.shutdown();
+            }
+        }
+    }
 });
 ```
 
