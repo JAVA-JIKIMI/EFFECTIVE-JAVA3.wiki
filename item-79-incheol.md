@@ -61,7 +61,7 @@ public class ObservableSet<E> extends ForwardingSet<E> {
 public static void main(String[] args) {
 	ObservableSet<Integer> set = new ObservableSet<>(New HashSet<>());
 	
-	set.addObserver(new SetObserver<>() {
+	set.addObserver(new SetObserver<Integer>() {
 		public void added(ObservableSet<Integer> s, Integer e) {
 			System.out.println(e);
 			if (e == 23) s.removeObserver(this);
