@@ -48,6 +48,7 @@ exec.shutdown();
 * 반면 Executor Framework에서는 작업 단위와 실행 메커니즘이 분리된다. 
 * 작업 단위를 나타내는 핵심 추상 개념이 태스크다. 
 > Runnable, Callable (Runnable과 비슷하지만 값을 반환하고 임의의 예외를 던질 수 있다.) 
+  Runable 또는 Callable 구현 클래스로 작업을 생성합니다. 둘의 차이는 작업이 끝난 후 리턴 값이 있냐 없느냐의 차이입니다.
 * 태스크를 수행하는 일반적인 메커니즘이 바로 ExcutorService이다. 태스크 수행을 실행자 서비스에 맡기면 원하는 태스크 수행 정책을 선택할 수 있고 생각이 바뀌면 언제든 변경할 수 있다.  
 
 ## 자바 7이 되면서 Executor Framework는 Fork-join 태스크를 지원하도록 확장
