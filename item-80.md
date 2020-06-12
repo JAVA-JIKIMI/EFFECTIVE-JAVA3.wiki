@@ -6,6 +6,7 @@
 ## java.util.concurrent 패키지가 등장
 * 이 패키지는 Executor framework 라고 하는 인터페이스 기반의 유연한 테스크 실행 기능을 담고 있다. 
 * 모든 면에서 뛰어난 작업 큐를 다음의 단 한줄로 생성할 수 있게 되었다. 
+* 자바는 스레드 풀을 생성하고 사용할 수 있도록 java.util.concurrent.ExecutorService 인터페이스와 Executors 클래스 메소드 중 newCachedThreadPool과 newFixedThreadPool 메소드를 제공하고 있다.
 
 ```java
 ExcutorService exec  = Executors.newSingleThreadExcutor();
