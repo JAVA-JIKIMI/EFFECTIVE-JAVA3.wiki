@@ -50,7 +50,7 @@ exec.shutdown();
 > Runnable, Callable (Runnable과 비슷하지만 값을 반환하고 임의의 예외를 던질 수 있다.) 
 * 태스크를 수행하는 일반적인 메커니즘이 바로 ExcutorService이다. 태스크 수행을 실행자 서비스에 맡기면 원하는 태스크 수행 정책을 선택할 수 있고 생각이 바뀌면 언제든 변경할 수 있다.  
 
-# 자바 7이 되면서 Executor Framework는 Fork-join 태스크를 지원하도록 확장
+## 자바 7이 되면서 Executor Framework는 Fork-join 태스크를 지원하도록 확장
 1. 포크-조인 태스크는 포크-조인 풀이라는 특별한 실행자 서비스가 실행해준다. 
 2. 포크-조인 태스크, 즉 ForkJoinTask의 인스턴스는 작은 하위 태스크로 나뉠 수 있고, ForkJoinPool을 구성하는 스레드들이 이 태스크들을 처리하며 일을 먼저 끝낸 스레드는 다른 스레드의 남은 태스크를 가져와 대신 처리할 수도 있다. 
 
