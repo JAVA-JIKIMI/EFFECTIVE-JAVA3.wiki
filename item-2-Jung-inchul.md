@@ -8,7 +8,7 @@
 > 필수 매개변수만 받는 생성자 , 필수 매개변수와 선택 매개변수 1개를 받는 생성자
 > 형태로 선택 매개변수를 전부 다 받는 생성자까지 늘려가는 방식
 
-```
+```java
 public class Student {
     private String name;
     private String email;
@@ -77,7 +77,7 @@ public class Student {
 점층적 생성자 패턴의 **안전성**과 자바빈즈 패턴의 **가독성**을 겸비한 빌더 패턴이다. 클라이언트는 필요한 객체를 직접 만드는 대신, 필수 매개변수만으로 생성자(혹은 정적 팩터리)를 호출해 빌더 객체를 얻는다. 
 
 빌더는 생성할 클래스 안에 정적 멤버 클래스로 만들어두는게 보통이다. 
-
+```java
     public class NutritionFacts {
     	private final int servingSize;
     	private final int servings;
@@ -116,7 +116,7 @@ public class Student {
     			carbohydrate = builder.carbohydrate;
     		}
     }
-
+```
 빌더의 세터 메서드들은 빌더 자신을 반환하기 때문에 연쇄적으로 호출할 수 있다. 
 
     NutritionFacts cocaCola = new NutritionFacts.Builder(240, 8).calories(100).fat(35).sodium(40).carbohydrate(1).build();
@@ -132,7 +132,7 @@ public class Student {
 > Q3. 스프링에서는 lombok을 사용하여 Builder 어노테이션만으로 빌더 패턴을 구현할 수 있다. 
 > 그런데 필수 값 설정이 가능할까?
 
-```
+```java
 @Builder
 public class  User {
     @Builder.Default private String name = "incheol";
