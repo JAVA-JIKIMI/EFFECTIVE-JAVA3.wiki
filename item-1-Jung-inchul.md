@@ -79,7 +79,6 @@ public interface Pizza {
 public class BulgogiPizza implements Pizza{ ... }
 ```
 
-> Q1. 컬렉션 프레임워크는 45개 클래스를 공개 하지 않았다는 게 무슨 뜻일까?
 
 
 ## 4. 입력 매개변수에 따라 매번 다른 클래스의 객체를 반환할 수 있다.
