@@ -5,7 +5,7 @@
 * 한주에 각자 아이템 2개씩 업로드 하고 발표 (정인철 -> 유정현 -> 박효원 -> 이경희 -> 노시준 -> ???)
 * [오프라인 모임내용](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/오프라인)  
 
-## 1, 2 주차 
+
 Chapter 2 객체 생성과 파괴
 * [[item 1] 생성자 대신 정적 팩터리 메서드를 고려하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-1) 
 * [[item 2] 생성자에 매개변수가 많다면 빌더를 고려하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-2)
@@ -14,13 +14,11 @@ Chapter 2 객체 생성과 파괴
 * [[item 5] 자원을 직접 명시하지 말고 의존 객체 주입을 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-5)
 * [[item 6] 불필요한 객체 생성을 피하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-6)
 * [[item 7] 다 쓴 객체 참조를 해제하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-7)
-* [[item 8] finalizer와 cleaner 사용을 피하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-8)
-* [[item 9] try-finally보다는 try-with-resources를 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-9)
+* [[item 8] finalizer와 cleaner 사용을 피하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-8) - 
+* [[item 9] try-finally보다는 try-with-resources를 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-9) - 
 
 Chapter 3 모든 객체의 공통 메서드  
 * [[item 10] equals는 일반 규약을 지켜 재정의하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-10)
-
-## 3주차
 * [[item 11] equals는 재정의하려거든 hashCode도 재정의하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-11)
 * [[item 12] toString을 항상 재정의하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-12) 
 * [[item 13] clone 재정의는 주의해서 진행하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-13)
@@ -28,15 +26,11 @@ Chapter 3 모든 객체의 공통 메서드
 
 Chapter 4 클래스와 인터페이스   
 * [[item 15] 클래스와 멤버의 접근 권한을 최소화하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-15)
-
-## 4주차
 * [[item 16] public 클래스에서는 public 필드가 아닌 접근자 메서드를 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-16)
 * [[item 17] 변경 가능성을 최소화하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-17)
 * [[item 18] 상속보다는 컴포지션을 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-18)
 * [[item 19] 상속을 고려해 설계하고 문서화하라. 그러지 않았다면 상속을 금지하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-19)
 * [[item 20] 추상 클래스보다는 인터페이스를 우선하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-20)
-
-## 5주차
 * [[item 21] 인터페이스는 구현하는 쪽을 생각해 설계하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-21)
 * [[item 22] 인터페이스는 타입을 정의하는 용도로만 사용하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-22)
 * [[item 23] 태그 달린 클래스보다는 클래스 계층구조를 활용하라 @sungjaeyoon ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-23)
@@ -49,8 +43,6 @@ Chapter 5 제네릭
 * [[item 28] 배열보다는 리스트를 사용하라 @dodo4513 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-28)
 * [[item 29] 이왕이면 제네릭 타입으로 만들라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-29)
 * [[item 30] 이왕이면 제네릭 메서드로 만들라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-30)
-
-## 6주차
 * [[item 31] 한정적 와일드카드를 사용해 API 유연성을 높이라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-31)
 * [[item 32] 제네릭과 가변인수를 함께 쓸 때는 신중하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-32)
 * [[item 33] 타입 안전 이종 컨테이너를 고려하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-33)
@@ -63,8 +55,6 @@ Chapter 6 열거 타입과 애너테이션
 * [[item 38] 확장할 수 있는 열거 타입이 필요하면 인터페이스를 사용하라 @dodo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-38)
 * [[item 39] 명명 패턴보다 에너테이션을 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-39)
 * [[item 40] @Override 애너테이션을 일관되게 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-40)
-
-## 7주차
 * [[item 41] 정의하려는 것이 타입이라면 마커 인터페이스를 사용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-41)
 
 Chapter 7 람다와 스트림
@@ -73,8 +63,6 @@ Chapter 7 람다와 스트림
 * [[item 44] 표준 함수형 인터페이스를 사용하라@JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-44)
 * [[item 45] 스트림은 주의해서 사용하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-45)
 * [[item 46] 스트림에서는 부작용 없는 함수를 사용하라 @dodo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-46)
-
-## 8주차
 * [[item 47] 반환 타입으로는 스트림보다 컬렉션이 낫다 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-47)
 * [[item 48] 스트림 병렬화는 주의해서 적용하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-48)
 
