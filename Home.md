@@ -2,7 +2,7 @@
 
 ## 0주차 들어가기 
 * [소개](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/소개)  
-* 한주에 각자 아이템 1개씩 업로드 하고 발표 (박효원 -> 이경희 -> 노시준 -> 정인철 -> 유정현)
+* 한주에 각자 아이템 1개씩 업로드 하고 발표 (박효원 -> 이경희 -> 노시준 -> 유정현-> 정인철)
 * [오프라인 모임내용](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/오프라인)  
 
 
@@ -14,12 +14,12 @@ Chapter 2 객체 생성과 파괴
 * [[item 5] 자원을 직접 명시하지 말고 의존 객체 주입을 사용하라 @효원](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-5)
 * [[item 6] 불필요한 객체 생성을 피하라 @경희](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-6)
 * [[item 7] 다 쓴 객체 참조를 해제하라 @시준](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-7)
-* ~~[[item 8] finalizer와 cleaner 사용을 피하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-8)~~
-* ~~[[item 9] try-finally보다는 try-with-resources를 사용하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-9)~~ 
+* [[item 8] finalizer와 cleaner 사용을 피하라 @정현](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-8)
+* [[item 9] try-finally보다는 try-with-resources를 사용하라 @정현](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-9)
 
 Chapter 3 모든 객체의 공통 메서드  
 * [[item 10] equals는 일반 규약을 지켜 재정의하라 @인철](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-10)
-* [[item 11] equals는 재정의하려거든 hashCode도 재정의하라 @정현](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-11)
+* [[item 11] equals는 재정의하려거든 hashCode도 재정의하라](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-11)
 * [[item 12] toString을 항상 재정의하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-12) 
 * [[item 13] clone 재정의는 주의해서 진행하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-13)
 * [[item 14] Comparable을 구현할지 고려하라 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-14)
