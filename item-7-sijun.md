@@ -20,13 +20,13 @@ public class Stack {
 
 	public void push(Object e) {
 		ensureCapacity();
-		elements[size++] = eㅁ;
+		elements[size++] = e;
 	}
 
 	public Object pop() {
 		if (size == 0)
 			throw new EmptyStackException();
-		return elements[--size]; // 문제 : pop() 한 대상을 가비지 컬렉터가 회수하지 않음
+		return elements[--size]; // 문제 : pop() 대상을 가비지 컬렉터가 회수하지 않음
 	}
 
 	private void ensureCapacity() {
