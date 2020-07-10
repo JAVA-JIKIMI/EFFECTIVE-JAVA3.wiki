@@ -79,11 +79,3 @@ public final class Time {
 ---
 ### 참고 자료
 - [중첩(Nested) 클래스](https://docs.oracle.com/javase/tutorial/java/javaOO/nested.html)
-- java.awt.Component.getSize()
-  - Component.getSize()가 width, height를 필드로 가지고 있는 Dimension을 return하는데, 이때 Dimension을 new를 통해 새로운 인스턴스를 생성해서 return 하게 된다. -> 수백만 개를 생성해야 한다면 성능 저하가 일어날 수 있다.
-    - Dimension의 필드(height, width)가 public으로 되어 있기 때문에 바로 접근이 가능하여 이를 방지하기 위해 새로운 인스턴스를 생성해 return하도록 만든 듯 싶다.
-      - [java7 component getSize()](https://docs.oracle.com/javase/7/docs/api/java/awt/Component.html#getSize())
-      - [java8 component getSize()](https://docs.oracle.com/javase/8/docs/api/java/awt/Component.html#getSize--)
-      - [java14 component getSize()](https://docs.oracle.com/en/java/javase/14/docs/api/java.desktop/java/awt/Component.html#getSize())
-      - [java14 component getWidth()](https://docs.oracle.com/en/java/javase/14/docs/api/java.desktop/java/awt/Component.html#getWidth())
-         - getSize() 대신 getWidth(), getHeight()를 쓰라고 권유하고 있다
