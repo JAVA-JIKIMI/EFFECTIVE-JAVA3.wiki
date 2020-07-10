@@ -53,7 +53,7 @@ class Point {
 
 ```{.java .numberLines}
 public final class Time {
-	private static final int HOURS_PER_DAY = 24;      // 이거랑 책이랑 어떤게 가독성이 높은지, 더 많이 쓰이는지
+	private static final int HOURS_PER_DAY = 24;
 	private static final int MINUTES_PER_HOUR = 60;
 	
 	public final int hour;
