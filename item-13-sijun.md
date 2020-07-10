@@ -37,7 +37,7 @@ class Main {
 - `Cloneable`을 구현 → 객체의 필드들을 하나하나 복사한 객체 반환
 - `Cloneable`을 미구현 → `CloneNotSupportedException`을 던짐
 
-# 'Cloneable' 사용 시 주의할 점
+# `Cloneable` 사용 시 주의할 점
 
 ## 1. 가변 객체 참조 CASE
 
@@ -148,6 +148,9 @@ Entry deepCopy() {
 	return result;
 }
 ```
+
+
+---
 
 ### Cloneable 사용법 정리
 
