@@ -41,7 +41,7 @@ class Point {
 ---
  
 ### public 클래스의 필드를 직접 노출시킨 사례
-- java.awt.package의 Point와 Deimension (아직도 해결되지 못했다, ([item67](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-67))
+- java.awt.package의 Point와 Dimension (아직도 해결되지 못했다, [item67](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-67))
 
 ---
 ### public 클래스의 final 필드를 직접 노출했을 때
