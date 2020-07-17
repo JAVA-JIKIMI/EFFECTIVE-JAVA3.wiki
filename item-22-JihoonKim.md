@@ -2,10 +2,12 @@
 
 ### 인터페이스
 - 자신을 구현한 클래스의 instance를 참조할 수 있는 타입 역할
-- 클래스가 어떤 인터페이스를 구현한다는 것은 자신의 instance로 무엇을 할 수 있는지를 클라이언트에 얘기해주는 것
+- '클래스가 어떤 인터페이스를 구현한다는 것'은 '자신의 instance로 뭘 할 수 있는지에 대해 클래스가 클라이언트에 얘기해주는 것'
 ---
 ### 상수 인터페이스 안티 패턴
-상수 인터페이스 : 메서드 없이, static final 필드로만 이루어진 인터페이스
+#### 상수 인터페이스
+- 메서드 없이, static final 필드로만 이루어진 인터페이스
+- 정규화된 이름(qualifed name)을 피하고자 구현하곤 함
 
 ```java
 public interface PhysicalConstants {
@@ -20,17 +22,14 @@ public interface PhysicalConstants {
 - 숫자 끝에 사용 불가  
 - [guide 문서](https://docs.oracle.com/javase/7/docs/technotes/guides/language/underscores-literals.html)
 
-<br>
-클래스 내부에서 사용하는 상수 : 외부 인터페이스가 아닌 내부 구현에 해당 => 상수 인터페이스는 내부 구현을 클래스의 API로 노출하는 행위<br>
+#### 단점
+- 클래스 내부에서 사용하는 상수 : 외부 인터페이스가 아닌 내부 구현에 해당 -> 상수 인터페이스는 내부 구현을 클래스의 API로 노출하는 행위<br>
 코드가 내부 구현에 해당하는 이 상수들에 종속되게 한다.  
+- **바이너리 호환성**[<sup>1</sup>](#1)을 위해 안 쓰더라도 상수를 계속 구현하고 있어야 한다.
+- final이 아닌 클래스가 상수 인터페이스를 구현한다면 모든 하위 클래스의 이름공간이 그 인터페이스가 정의한 상수들로 오염되어 버린다.
 
-이 상수들을 안 쓰게 되더라도 [[binary-compatibility]]{바이너리 호환성}을 위해 여전히 상수 인터페이스를 구현하고 있어야 한다. 
- 
-(final이 아닌 클래스가 상수 인터페이스를 구현한다면 모든 하위 클래스의 이름공간이 그 인터페이스가 정의한 상수들로 오염되어 버린다.)   
-
-
-인터페이스를 잘못 활용한 예     
-- java.io.ObjectStreamConstants
+#### 인터페이스를 잘못 활용한 예     
+- [java.io.ObjectStreamConstants](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/io/ObjectStreamConstants.html)
 ---
 ### '상수 공개' 목적의 해결 방법
 - 특정 클래스나 인터페이스와 강하게 연관된 상수라면 그 클래스나 인터페이스 자체에 추가
@@ -51,14 +50,23 @@ public class PhysicalConstants {
 	public static final double ELECTRON_MASS      = 9.109_383_56e-31;
 }
 ```
-[1] : 정적 임포트(static import)를 통한 클래스 이름 생략 가능  
-PhysicalConstants.AVOGADROS_NUMBER -> AVOGADROS_NUMBER
+[1] : 정적 임포트(static import)를 통한 클래스 이름 생략 가능(PhysicalConstants.AVOGADROS_NUMBER -> AVOGADROS_NUMBER)
 
 ---
-### 요약
-인터페이스는 타입을 정의하는 용도로만 사용해야 한다. 상수 공개용 수단으로 사용하지 말자
+### 요약  
+인터페이스는 타입을 정의하는 용도로만 사용해야 한다. 상수 공개용 수단으로 사용하지 말자. 
+
+--- 
+### footnotes
+1. 바이너리 호환성(binary compatibility)
+- 클래스의 내용을 변경해도, 사용하는 쪽에서 recompile을 할 필요가 없는 것이다.
+  - ex> public, protected 메서드의 삭제 또는 rename을 하면 바이너리 호환성이 깨진다.
+- 바이너리 호환성을 깨지 않고 클래스의 멤버(필드, 메서드)의 삭제 혹은 이름 변경이 가능한 이유는 외부에서 사용할 수 없는 것들이기 때문
+- [jLS-13](https://docs.oracle.com/javase/specs/jls/se7/html/jls-13.html)
+- [stackoverflow - 바이너리 호환성](https://stackoverflow.com/questions/14973380/what-is-binary-compatibility-in-java)
+<a class="anchor" id="1"></a>
 
 ---
 ### 질문
-- 바이너리 호환성에서 recompile에 대해 언급하고 있는데, .class 파일은 binary 파일이 아니지 않나?
-- 
+- '정규화된 이름을 피한다'의 의미
+- 바이너리 호환성에서 recompile에 대해 언급하고 있는데, .class 파일을 의미?
