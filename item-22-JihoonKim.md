@@ -7,8 +7,7 @@
 ### 상수 인터페이스 안티 패턴
 #### 상수 인터페이스
 - 메서드 없이, static final 필드로만 이루어진 인터페이스
-- 정규화된 이름(qualifed name)을 피하고자 구현하곤 함
-
+- 정규화된 이름(qualified name)을 피하고자 구현하곤 함
 ```java
 public interface PhysicalConstants {
 	static final double AVOGADROS_NUMBER   = 6.022_140_857e23; // [1], [2]
@@ -70,4 +69,5 @@ public class PhysicalConstants {
 ---
 ### 질문
 - '정규화된 이름을 피한다'의 의미
+  - 동일한 이름의 메서드가 여러 개 있을 때, 단 하나의 메서드만을 선택하기 위해 메서드 앞에 부가적으로 class 이름을 적는거?
 - 바이너리 호환성에서 recompile에 대해 언급하고 있는데, .class 파일을 의미?
