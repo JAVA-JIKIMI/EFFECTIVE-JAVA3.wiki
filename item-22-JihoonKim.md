@@ -50,7 +50,8 @@ public class PhysicalConstants {
 	public static final double ELECTRON_MASS      = 9.109_383_56e-31;
 }
 ```
-[1] : 정적 임포트(static import)를 통한 클래스 이름 생략 가능(PhysicalConstants.AVOGADROS_NUMBER -> AVOGADROS_NUMBER)
+[1] : 정적 임포트(static import)를 통한 클래스 이름 생략 가능  
+(PhysicalConstants.AVOGADROS_NUMBER -> AVOGADROS_NUMBER)
 
 ---
 ### 요약  
