@@ -4,6 +4,10 @@
 
 자바 8에서는 핵심 `컬렉션 인터페이스`들에 다수의 디폴트 메서드가 추가되었다. **주로 `람다`를 활용하기 위해서다.** 대부분 상황에서 잘 동작하지만 생각할 수 있는 모든 상황에서 `불변식`을 해치지 않는 디폴트 메서드를 작성 하기란 어려운 법이다.
 
+>디폴트 메서드란 무엇인가?<br/><br/>
+자바 8에서는 호환성을 유지하면서 API를 바꿀 수 있도록 새로운 기능인 디폴트 메서드를 제공한다. 
+자바 8 API 에서는 디폴트 메서드가 상당히 많이 활용 되었을 것 임을 추측할 수 있다. Collection 인터페이스의 stream 메서드처럼 부지불식간에 많은 디폴트 메서드를 사용했다. List 인터페이스의 sort 메서드도 디폴트 메서드다. 이전에 살펴본 Predicate, Function, Comparator 등 많은 함수형 인터페이스도 Predicate.and 또는 Function.andThen 같은 다양한 디폴트 메서드를 포함한다.<br/> - JAVA 8 IN ACTION 발췌
+
 자바 8의 `Collection` 인터페이스에 추가된 `removeIf` 메서드를 예로 생각해보자. 이 메서드는 주어진 불리언 함수(predecate; 프레디키트)가 true를 반환하는 모든 원소를 제거한다.
 ```java
 default boolean removeIf(predicate<? super E> filter) {
