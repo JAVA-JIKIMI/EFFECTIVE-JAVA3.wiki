@@ -28,7 +28,7 @@ public interface PhysicalConstants {
 - **바이너리 호환성**[<sup>1</sup>](#1)을 위해 안 쓰더라도 상수를 계속 구현하고 있어야 한다.
 - final이 아닌 클래스가 상수 인터페이스를 구현한다면 모든 하위 클래스의 이름공간이 그 인터페이스가 정의한 상수들로 오염되어 버린다.
 
-#### 인터페이스를 잘못 활용한 예     
+#### 상수 인터페이스 예     
 - [java.io.ObjectStreamConstants](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/io/ObjectStreamConstants.html)
 ---
 ### '상수 공개' 목적의 해결 방법
