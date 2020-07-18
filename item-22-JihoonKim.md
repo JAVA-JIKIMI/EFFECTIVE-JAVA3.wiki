@@ -22,8 +22,7 @@ public interface PhysicalConstants {
 - [guide 문서](https://docs.oracle.com/javase/7/docs/technotes/guides/language/underscores-literals.html)
 
 #### 단점
-- 클래스 내부에서 사용하는 상수 : 외부 인터페이스가 아닌 내부 구현에 해당 -> 상수 인터페이스는 내부 구현을 클래스의 API로 노출하는 행위<br>
-코드가 내부 구현에 해당하는 이 상수들에 종속되게 한다.  
+- 클래스 내부에서 사용하는 상수 : 내부 구현에 해당하기에 상수 인터페이스는 내부 구현을 클래스의 API로 노출하는 행위
 - **바이너리 호환성**[<sup>1</sup>](#1)을 위해 안 쓰더라도 상수를 계속 구현하고 있어야 한다.
 - final이 아닌 클래스가 상수 인터페이스를 구현한다면 모든 하위 클래스의 이름공간이 그 인터페이스가 정의한 상수들로 오염되어 버린다.
 
