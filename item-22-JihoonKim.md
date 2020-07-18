@@ -15,7 +15,7 @@ public interface PhysicalConstants {
 	static final double ELECTRON_MASS      = 9.109_383_56e-31;
 }
 ```
-[1] : interface의 field는 public static final이 default이다. ([jLS-9](https://docs.oracle.com/javase/specs/jls/se7/html/jls-9.html#jls-9.3))  
+[1] : interface의 field는 public static final이 default이다. ([JLS-9](https://docs.oracle.com/javase/specs/jls/se7/html/jls-9.html#jls-9.3))  
 [2] : 숫자 사이의 밑줄('_')은 아무런 영향을 주지 않고 가독성을 높인다.
 - java 7에 추가  
 - 숫자 끝에 사용 불가  
@@ -61,7 +61,7 @@ public class PhysicalConstants {
 - 클래스의 내용을 변경해도, 사용하는 쪽에서 recompile을 할 필요가 없는 것이다.
   - ex> public, protected 메서드의 삭제 또는 rename을 하면 바이너리 호환성이 깨진다.
 - 바이너리 호환성을 깨지 않고 클래스의 멤버(필드, 메서드)의 삭제 혹은 이름 변경이 가능한 이유는 외부에서 사용할 수 없는 것들이기 때문
-- [jLS-13](https://docs.oracle.com/javase/specs/jls/se7/html/jls-13.html)
+- [JLS-13](https://docs.oracle.com/javase/specs/jls/se7/html/jls-13.html)
 - [stackoverflow - 바이너리 호환성](https://stackoverflow.com/questions/14973380/what-is-binary-compatibility-in-java)
 <a class="anchor" id="1"></a>
 
