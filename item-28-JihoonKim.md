@@ -1,39 +1,46 @@
 ## [item28] 배열보다는 리스트를 사용하라
 ### 배열과 제네릭 타입의 중요한 차이
 - 배열은 공변(함께 변한다는 뜻)이지만, 제네릭은 불공변이다.
-	- Sub가 Super의 하위 타입이면, Sub[]도 Super[]의 하위 타입이다.
+	- `Sub`가 `Super`의 하위 타입이면, `Sub[]`도 `Super[]`의 하위 타입이다.
 	  ```java
 	  Object[] objectArray = new Long[1]; // Long이 Object의 하위 타입
 	  objectArray[0] = "Long에 String을 넣을 수 없어"; // 런타임에 ArrayStoreException 발생
 	  ```
-	- 서로 다른 타입 Type1, Type2가 있을 때, List<Type1>은 List<Type2>의 상위 타입도, 하위 타입도 아니다.([JLS-4.10](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.10))
+	- 서로 다른 타입 `Type1`, `Type2`가 있을 때, `List<Type1>`은 `List<Type2>`의 상위 타입도, 하위 타입도 아니다.([JLS-4.10](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.10))
 	  ```java
 	  List<Object> ol = new ArrayList<Long>(); // 호환되지 않는 타입, Compile 에러
 	  ol.add("Long에 String을 넣을 수 없어");
 	  ```
 
 - 배열은 실체화(reify)된다. ([JLS-4.7](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.7))
-	- 배열은 런타임에도 자시이 담기로 한 원소의 타입을 인지하고 확인하기 때문에 ArrayStoreException 발생도 가능한 것이다. 
-	- 제네릭은 타입 정보가 런타임에는 소거(erasure)된다.([JLS-4.6](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.6), 제네릭 지원되기 전에 대한 하위 호환성 목적)
+	- 배열은 런타임에도 자시이 담기로 한 원소의 타입을 인지하고 확인하기 때문에 `ArrayStoreException` 발생도 가능한 것이다. 
+	- 제네릭은 타입 정보가 런타임에는 `소거(erasure)`된다.(제네릭 지원되기 전에 대한 하위 호환성 목적, [JLS-4.6](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.6))
 ### 제네릭 배열을 생성하지 못한다.
-- `new List<E>[]`(제네릭 타입), 'new List<String>[]'(매개변수화 타입), 'new E[]'(타입 매개변수) 식으로 작성하면 컴파일 에러 발생한다.
+- `new List<E>[]`(제네릭 타입), `new List<String>[]`(매개변수화 타입), `new E[]`(타입 매개변수) 식으로 작성하면 컴파일 에러 발생한다.
 - 제네릭 배열 생성을 못하는 이유는 타입 안전하지 않기 때문이다.
-	- 허용한다면 컴파일러가 자동 생성한 형변환 코드에서 런타임에 ClassCastException이 발생할 수 있어, 이는 제네릭 타입 시스템 취지에 어긋난다.
-	```java
-	List<String>[] stringLists = new List<String>[1]; // (1), 컴파일 에러 발생, 하지만 허용된다고 가정
-	List<Integer> intList = List.of(42);              // (2), List.of()는 java9에 추가
-	Object[] objects = stringLists;                   // (3)
-	objects[0] = intList;                             // (4)
-	String s = stringLists[0].get(0);                 // (5)
-	```
-	- 배열은 공변이니, (3)은 (1)에서 생성한 List<String>의 배열을 Object 배열에 할당하는 것이 가능하다.  
-	- 제네릭은 소거 방식이니, (4)는 (2)에서 생성한 List<Integer>의 인스턴스를 Object 배열의 첫 원소로 저장할 수 있다.	
-	- 런타임에는 List<Integer> 인스턴스의 타입은 단순 List가 되고, List<Integer>[] 인스턴스의 타입은 List[]가 되어, (4)에서도 ArrayStoreException이 발생하지 않는다.
-	- List<String> 인스턴스만 담겠다고 선언한 stringLists 배열에 List<Integer> 인스턴스가 저장되어 있고, (5)는 이 배열의 처음 리스트에서 첫 원소를 꺼내려 한다.  
-	  컴파일러는 꺼낸 원소를 자동으로 String으로 형변환하는데, 이 원소는 Integer이므로 런타임에 ClassCastException이 발생한다. 이를 방지하기 위해서 제네릭 배열 생성되지 않도록 (1)에서 컴파일 에러를 내는 것이다. 
+	- 허용한다면 컴파일러가 자동 생성한 형변환 코드에서 런타임에 `ClassCastException`이 발생할 수 있어, 이는 제네릭 타입 시스템 취지에 어긋난다.
+	  ```java
+	  List<String>[] stringLists = new List<String>[1]; // (1), 컴파일 에러 발생, 하지만 허용된다고 가정
+	  List<Integer> intList = List.of(42);              // (2), List.of()는 java9에 추가
+	  Object[] objects = stringLists;                   // (3)
+	  objects[0] = intList;                             // (4)
+	  String s = stringLists[0].get(0);                 // (5)
+	  ```
+	  - 배열은 공변이니, (3)은 (1)에서 생성한 `List<String>`의 배열을 `Object` 배열에 할당하는 것이 가능하다.  
+	  - 제네릭은 소거 방식이니, (4)는 (2)에서 생성한 `List<Integer>`의 인스턴스를 `Object` 배열의 첫 원소로 저장할 수 있다.	
+	  - 런타임에는 `List<Integer>` 인스턴스의 타입은 단순 `List`가 되고, `List<Integer>[]` 인스턴스의 타입은 `List[]`가 되어, (4)에서도 `ArrayStoreException`이 발생하지 않는다.
+	  - `List<String>` 인스턴스만 담겠다고 선언한 `stringLists` 배열에 `List<Integer>` 인스턴스가 저장되어 있고, (5)는 이 배열의 처음 리스트에서 첫 원소를 꺼내려 한다.  
+	  컴파일러는 꺼낸 원소를 자동으로 `String`으로 형변환하는데, 이 원소는 `Integer`이므로 런타임에 `ClassCastException`이 발생한다. 이를 방지하기 위해서 제네릭 배열 생성되지 않도록 (1)에서 컴파일 에러를 내는 것이다. 
 	
 	
-실체화 불가 타입
+### 실체화 불가 타입
+- `E`, `List<E>`, `List<String>` 같은 타입은 실체화 불가 타입(non-reifiable type, [JLS-4.7](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.7))이다. 
+  - 컴파일타임보다 런타임에 타입 정보를 적게 갖는다
+- `소거` 메커니즘으로 인해 매개변수화 타입 가운데 실체화될 수 있는 타입은 `List<?>`와 `Map<?,?>`같은 비한정적 와일드카드 타입뿐(item26)
+
+### 배열로 형변환시 오류가 발생한다면
+제네릭 배열 생성 오류나 비검사 형변환 경고가 뜨는 경우 대부분 배열인 `E[]` 대신 컬렉션인 `List<E>`를 사용하면 해결된다.
+
 ```java
 // 제네릭 쓰지 않고 구현
 public class Chooser {
@@ -52,7 +59,7 @@ public class Chooser {
 }
 ```
 
-```{.java .numberLines}
+```java
 // 제네릭 구현을 위한 첫 시도(컴파일 에러 발생)
 public class Chooser<T> {
 	public final T[] choiceArray;
@@ -61,7 +68,7 @@ public class Chooser<T> {
 		// 컴파일 에러, incompatible types: java.lang.Object[] cannot be converted to T[]
 		choiceArray = choices.toArray();
 		
-		// 'Unchecked Cast' 경고, T타입이 뭔지 몰라 이 형변환이 런타임에도 안전한지 보장할 수 없다.
+		// 'Unchecked Cast' 경고, T의 타입을 몰라 이 형변환이 런타임에도 안전한지 보장할 수 없다.
 		choiceArray = (T[]) choices.toArray();
 	}
 	// choose method는 동일
