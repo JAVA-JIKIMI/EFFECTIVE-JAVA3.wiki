@@ -1,6 +1,6 @@
 ## [item28] 배열보다는 리스트를 사용하라
 ### 배열과 제네릭 타입의 중요한 차이
-- 배열은 공변(함께 변한다는 뜻)이지만, 제네릭은 불공변이다.
+- 배열은 `공변`('함께 변한다')이지만, 제네릭은 `불공변`이다.
 	- `Sub`가 `Super`의 하위 타입이면, `Sub[]`도 `Super[]`의 하위 타입이다.
 	  ```java
 	  Object[] objectArray = new Long[1]; // Long이 Object의 하위 타입
@@ -12,7 +12,7 @@
 	  ol.add("Long에 String을 넣을 수 없어");
 	  ```
 
-- 배열은 실체화(reify)된다. ([JLS-4.7](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.7))
+- 배열은 `실체화(reify)`된다. ([JLS-4.7](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.7))
 	- 배열은 런타임에도 자시이 담기로 한 원소의 타입을 인지하고 확인하기 때문에 `ArrayStoreException` 발생도 가능한 것이다. 
 	- 제네릭은 타입 정보가 런타임에는 `소거(erasure)`된다.(제네릭 지원되기 전에 대한 하위 호환성 목적, [JLS-4.6](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.6))
 ### 제네릭 배열을 생성하지 못한다.
@@ -60,15 +60,15 @@ public class Chooser {
 ```
 
 ```java
-// 제네릭 구현을 위한 첫 시도(컴파일 에러 발생)
+// 제네릭 구현을 위한 시도(컴파일 에러, 경고 발생)
 public class Chooser<T> {
 	public final T[] choiceArray;
 	
 	public Chooser(Collection<T> choices) {
-		// 컴파일 에러, incompatible types: java.lang.Object[] cannot be converted to T[]
+		// [1] 컴파일 에러, incompatible types: java.lang.Object[] cannot be converted to T[]
 		choiceArray = choices.toArray();
 		
-		// 'Unchecked Cast' 경고, T의 타입을 몰라 이 형변환이 런타임에도 안전한지 보장할 수 없다.
+		// [2] 'Unchecked Cast' 경고, T의 타입을 몰라 이 형변환이 런타임에도 안전한지 보장할 수 없다.
 		choiceArray = (T[]) choices.toArray();
 	}
 	// choose method는 동일
