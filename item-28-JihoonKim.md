@@ -13,7 +13,7 @@
 	  ```
 
 - 배열은 `실체화(reify)`된다. ([JLS-4.7](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.7))
-	- 배열은 런타임에도 자시이 담기로 한 원소의 타입을 인지하고 확인하기 때문에 `ArrayStoreException` 발생도 가능한 것이다. 
+	- 배열은 런타임에도 자신이 담기로 한 원소의 타입을 인지하고 확인하기 때문에 `ArrayStoreException` 발생도 가능한 것이다. 
 	- 제네릭은 타입 정보가 런타임에는 `소거(erasure)`된다.(제네릭 지원되기 전에 대한 하위 호환성 목적, [JLS-4.6](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.6))
 ### 제네릭 배열을 생성하지 못한다.
 - `new List<E>[]`(제네릭 타입), `new List<String>[]`(매개변수화 타입), `new E[]`(타입 매개변수) 식으로 작성하면 컴파일 에러 발생한다.
