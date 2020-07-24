@@ -7,9 +7,8 @@
 2. (비정적) 멤버 클래스 
 3. 익명 클래스
 4. 지역 클래스 
-이 중 정적 멤버 클래스를 제외한 나머지는 내부  클래스에 해당한다. 
-![중첩클래스 종류]
-(https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile5.uf.tistory.com%2Fimage%2F99DA873B5AC20B79183F1C) 
+이 중 정적 멤버 클래스를 제외한 나머지는 내부 클래스에 해당한다. 
+![중첩클래스 종류](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile5.uf.tistory.com%2Fimage%2F99DA873B5AC20B79183F1C) 
 
 ### 정적 멤버 클래스
 
