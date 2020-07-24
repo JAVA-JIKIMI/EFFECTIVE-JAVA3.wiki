@@ -8,11 +8,36 @@
 3. 익명 클래스
 4. 지역 클래스 
 > 이 중 정적 멤버 클래스를 제외한 나머지는 내부 클래스에 해당한다. 
+
+#### 내부클래스 (Inner Class)
+* 내부 클래스로서 일반클래스 내부에 생성된다. Non-Static Nested Class 라고도 불린다.
+* 밖에 있는 클래스는 내부클래스를 멤버변수처럼 사용할 수 있다. 사용하려면 new로 인스턴스를 만들어야한다.
+* 내부 클래스는 자신의 밖에 있는 클래스의 자원을 직접 사용할 수 있다.
+
+```java
+모양새
+class Outer {
+    변수;
+    메소드;
+
+    public class Inner {
+
+    }
+}
+```
+
+```java
+객체 생성
+Outer 객체1 = new Outer();
+Outer.Inner 객체2 = 객체1.new Inner();
+```
+
 ![중첩클래스 종류](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile5.uf.tistory.com%2Fimage%2F99DA873B5AC20B79183F1C) 
 
 ### 정적 멤버 클래스
 
-정적 멤버 클래스는 다른 클래스 안에 선언되고, 바깥 클래스의 `private` 멤버에도 접근할 수 있다는 점만 제외하고는 `일반 클래스`와 똑같다. 정적 멤버 클래스는 흔히 바깥 클래스와 `함께` 쓰일 때만 유용한 **private 도우미 클래스로 쓰인다.**
+* 정적 멤버 클래스는 다른 클래스 안에 선언되고 바깥 클래스의 private 멤버에도 접근할 수 있다는 점만 제외하고는 일반 클래스와 똑같다. 
+* 정적 멤버 클래스는 흔히 바깥 클래스와 `함께` 쓰일 때만 유용한 **private 도우미 클래스로 쓰인다.**
 
 ```java
 public class StaticCar {
