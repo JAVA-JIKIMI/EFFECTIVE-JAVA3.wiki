@@ -86,58 +86,28 @@ public class MySet<E> extends AbstractSet<E> {
 * 오직 `비정적인 문맥`에서 사용될 때만 바깥 클래스의 인스턴스를 참조할 수 있다. `정적 문맥`에서라도 상수 변수 이외의 정적 멤버는 가질 수 없다. 
 * 즉, `상수 표현`을 위해 초기화 된 `final` 기본 타입과 문자열 필드만 가질 수 있다.
 
+
+
 ```java
-interface Inter {
-    public void hi();
+모양새
+Class Inner {
+    변수;
+    메소드;
 }
 
-class Anony {
-    public void f() {
-        System.out.println("Anony.f() 호출.");
+class Outer {
+    변수;
+    메소드1;
+
+    메소드2() {
+        지역변수;
+
+        new Inner() {
+            override된 내용들..
+        }
     }
 }
 
-public class Test {
-    private Integer number;
-
-    public void nonStaticMethod(){
-        Inter ob2 = new Inter() {
-            public void hi() {
-                System.out.println("비 정적문맥 메소드 호출" + number);
-            }
-        };
-    }
-
-    public static void staticMethod() {
-        Inter ob2 = new Inter() {
-            Integer number2 = 1;
-            public void hi() {
-                System.out.println("정적문맥 메소드 호출" + number); // comile Error
-            }
-        };
-    }
-
-    public static void main(String[] args) throws Exception {
-        //Inter ob1 = new Inter(); //Compile Error!!!
-        Inter ob2 = new Inter() {
-            public void hi() {
-                System.out.println("안녕하십니까?");
-            }
-        };
-
-        ob2.hi();
-
-        Anony a1 = new Anony();
-        Anony a2 = new Anony() {
-            public void f() {
-                System.out.println("이히힛.");
-            }
-        };
-
-        a1.f();
-        a2.f();
-    }
-}
 ```
 
 [Reference]
