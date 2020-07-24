@@ -87,7 +87,6 @@ public class MySet<E> extends AbstractSet<E> {
 * 즉, `상수 표현`을 위해 초기화 된 `final` 기본 타입과 문자열 필드만 가질 수 있다.
 
 
-
 ```java
 모양새
 Class Inner {
