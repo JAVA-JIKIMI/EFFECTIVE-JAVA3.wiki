@@ -35,12 +35,12 @@ Chapter 4 클래스와 인터페이스
 * [[item 22] 인터페이스는 타입을 정의하는 용도로만 사용하라 @지훈](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-22)
 * [[item 23] 태그 달린 클래스보다는 클래스 계층구조를 활용하라 @효원](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-23)
 * [[item 24] 멤버 클래스는 되도록 static으로 만들라 @경희 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-24)
-* *[[item 25] 톱레벨 클래스는 한 파일에 하나만 담으라 @시준 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-25)
+* * [[item 25] 톱레벨 클래스는 한 파일에 하나만 담으라 @시준 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-25)
 
 Chapter 5 제네릭
-* [[item 26] 로 타입은 사용하지 말라 @정현 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-26)
-* [[item 27] 비검사 경고를 제거하라 @인철 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-27)
-* [[item 28] 배열보다는 리스트를 사용하라 @지훈 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-28)
+* * [[item 26] 로 타입은 사용하지 말라 @정현 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-26)
+* * [[item 27] 비검사 경고를 제거하라 @인철 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-27)
+* * [[item 28] 배열보다는 리스트를 사용하라 @지훈 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-28)
 * [[item 29] 이왕이면 제네릭 타입으로 만들라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-29)
 * [[item 30] 이왕이면 제네릭 메서드로 만들라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-30)
 * [[item 31] 한정적 와일드카드를 사용해 API 유연성을 높이라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-31)
