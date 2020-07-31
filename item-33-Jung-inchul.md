@@ -71,7 +71,7 @@ Favorites 인스턴스는 타입 안전하다. 따라서 Favorites는 `타입 �
 
 `Class<?>` 타입의 객체가 있고, 이를 (`getAnnotation`처럼) 한정적 타입 토큰을 받는 메서드에 넘기려면 어떻게 해야 할까?
 
-객체를 `Class<? extends Annotation>`으로 형변환할 수도 있지만 이 형변환은 `비검사`이므로 컴파일하면 경고가 뜻 것이다. 운 좋게도 `Class` 클래스가 이런 형변환을 안전하게 수행해주는 인스턴스 메서드를 제공한다. 바로 `asSubClass` 메서드로, 호출된 인스턴스 자신의 `Class` 객체를 인수가 명시한 클래스로 형변환한다. (형변환된다는 것은 이 클래스가 인수로 명시한 클래스의 하위 클래스라는 뜻이다.)
+객체를 `Class<? extends Annotation>`으로 형변환할 수도 있지만 이 형변환은 `비검사`이므로 컴파일하면 경고가 뜬 것이다. 운 좋게도 `Class` 클래스가 이런 형변환을 안전하게 수행해주는 인스턴스 메서드를 제공한다. 바로 `asSubClass` 메서드로, 호출된 인스턴스 자신의 `Class` 객체를 인수가 명시한 클래스로 형변환한다. (형변환된다는 것은 이 클래스가 인수로 명시한 클래스의 하위 클래스라는 뜻이다.)
 
 ```java
 static Annotation getAnnotation(AnnotatedElement element,
