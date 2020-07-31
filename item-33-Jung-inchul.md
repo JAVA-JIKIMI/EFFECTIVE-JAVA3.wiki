@@ -11,16 +11,17 @@
 `컨테이너` 대신 키를 매개변수화한 다음, 컨테이너에 값을 넣거나 뺄 때 `매개변수화`한 키를 함께 제공하면 된다. 이런 설계 방식을 타입 안전 `이종 컨테이너 패턴`이라 한다. 
 
 ```java
-public class Favorite {
-	private Map<Class<?>, Object> favorites = new HashMap<>();
 
-	public <T> void putFavorite(Class<T> type, T instance) {
-		favorites.put(Objects.requireNonNull(type), type.cast(instance));
-	}
-	public <T> T getFavorite(Class<T> type) {
-		return type.cast(favorites.get(type));
-	}
+public class Favorite{
+    private Map<Class<?>, Object> favorites = new HashMap<>();
+    public  <T> void putFavorite(Class<T> type, T instance){
+        favorites.put(Objects.requireNonNull(type), instance);
+    }
+    public  <T> T getFavorite(Class<T> type){
+        return type.cast(favorites.get(type));
+    }
 }
+
 ```
 
 ```java
@@ -50,7 +51,18 @@ Favorites 인스턴스는 타입 안전하다. 따라서 Favorites는 `타입 �
 ### `Favorite` 클래스에는 알아두어야 할 제약이 두 가지 있다.
 
 1. **악의적인 클라이언트가 Class 객체를 (제네릭이 아닌) `로 타입`(아이템 26)으로 넘기면 Favorite 인스턴스의 `타입 안전성`이 쉽게 깨진다.** 하지만 이는 클라이언트 코드에서 컴파일할 때 `비검사 경고`가 뜰 것이다.
+```java
+public class Favorite {
+	private Map<Class<?>, Object> favorites = new HashMap<>();
 
+	public <T> void putFavorite(Class<T> type, T instance) {
+		favorites.put(Objects.requireNonNull(type), type.cast(instance));
+	}
+	public <T> T getFavorite(Class<T> type) {
+		return type.cast(favorites.get(type));
+	}
+}
+```
     Favorites가 `타입 불변식`을 어기는 일이 없도록 보장하려면 `putFavorite` 메서드와 같이 `instance`의 타입이 `type`으로 명시한 타입과 같은지 확인하면 된다. 
 
     `java.util.Collections`에는 `checkedSet`, `checkedList`, `checkedMap` 같은 메서드가 있는데 바로 이 방식을 적용한 컬렉션 래퍼들이다. 
