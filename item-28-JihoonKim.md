@@ -13,8 +13,11 @@
 	  ```
 
 - 배열은 `실체화(reify)`된다. ([JLS-4.7](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.7))
-	- 배열은 런타임에도 자신이 담기로 한 원소의 타입을 인지하고 확인하기 때문에 `ArrayStoreException` 발생도 가능한 것이다. 
-	- 제네릭은 타입 정보가 런타임에는 `소거(erasure)`된다.(제네릭 지원되기 전에 대한 하위 호환성 목적, [JLS-4.6](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.6))
+	- 배열은 **런타임에도 자신이 담기로 한 원소의 타입을 인지하고 확인**한다는 것
+          - `ArrayStoreException` 발생도 가능 
+        - 제네릭은 타입 정보가 런타임에는 `소거(erasure)`된다.([JLS-4.6](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.6))
+          - **원소 타입을 컴파일타임에만 검사하며 런타임에는 알 수 조차 없다**
+          - 제네릭 지원 전 레거시 코드 대한 **하위 호환성** 목적
 
 ### 제네릭 배열을 생성하지 못한다.
 - `new List<E>[]`(제네릭 타입), `new List<String>[]`(매개변수화 타입), `new E[]`(타입 매개변수) 식으로 작성하면 컴파일 에러 발생한다.
@@ -35,7 +38,7 @@
 ### 실체화 불가 타입
 - `E`, `List<E>`, `List<String>` 같은 타입은 `실체화 불가 타입`(non-reifiable type, [JLS-4.7](https://docs.oracle.com/javase/specs/jls/se8/html/jls-4.html#jls-4.7))이다. 
   - 컴파일타임보다 런타임에 타입 정보를 적게 갖는다
-- `소거` 메커니즘으로 인해 매개변수화 타입 가운데 실체화될 수 있는 타입은 `List<?>`와 `Map<?,?>`같은 비한정적 와일드카드 타입뿐(item26)
+- `소거` 메커니즘으로 인해 매개변수화 타입 가운데 **실체화될 수 있는 타입은 `List<?>`와 `Map<?,?>`같은 비한정적 와일드카드 타입뿐(item26)**
 
 ### 배열로 형변환시 오류가 발생한다면
 제네릭 배열 생성 오류나 비검사 형변환 경고가 뜨는 경우 대부분 배열인 `E[]` 대신 컬렉션인 `List<E>`를 사용하면 해결된다.
