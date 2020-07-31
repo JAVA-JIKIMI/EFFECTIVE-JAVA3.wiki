@@ -16,7 +16,7 @@ private final Collection<Stamp> stamps = ...;
 
 ## List같은 Raw 타입은 사용해서는 안되나 List<Object> 처럼 임의 객체를 허용하는 매개변수화 타입은 
 
-괜찮다. 
+## 괜찮다. 
 
 * Raw 타입인 List와 매개변수화 타입은 List<Object>의 차이
 
