@@ -63,6 +63,7 @@ public class Favorite {
 	}
 }
 ```
+
     Favorites가 `타입 불변식`을 어기는 일이 없도록 보장하려면 `putFavorite` 메서드와 같이 `instance`의 타입이 `type`으로 명시한 타입과 같은지 확인하면 된다. 
 
     `java.util.Collections`에는 `checkedSet`, `checkedList`, `checkedMap` 같은 메서드가 있는데 바로 이 방식을 적용한 컬렉션 래퍼들이다. 
