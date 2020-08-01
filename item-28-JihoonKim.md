@@ -85,7 +85,7 @@ public class Chooser<T> {
 	public Chooser(Collection<T> choices) {
 		choiceList = new ArrayList<>(choices);
 	}
-	public Object choose() {
+	public T choose() {
 		Random rnd = ThreadLocalRandom.current();
 		return choiceList.get(rnd.nextInt(choiceList.size()));
 	}
