@@ -13,12 +13,12 @@
 ```java
 
 public class Favorite{
-    private Map<Class<?>, Object> favorites = new HashMap<>();
+    private Map<Class<?>, Object> Favorite = new HashMap<>();
     public  <T> void putFavorite(Class<T> type, T instance){
-        favorites.put(Objects.requireNonNull(type), instance);
+        Favorite.put(Objects.requireNonNull(type), instance);
     }
     public  <T> T getFavorite(Class<T> type){
-        return type.cast(favorites.get(type));
+        return type.cast(Favorite.get(type));
     }
 }
 
@@ -26,21 +26,21 @@ public class Favorite{
 
 ```java
 public static void main(String[] args) {
-	Favorites f = new Favorites();
+	Favorite f = new Favorite();
 	
 	f.putFavorite(String.class, "Java");
 	f.putFavorite(Integer.class, 0xcafebabe);
-	f.putFavorite(Class.class, Favorites.class);
+	f.putFavorite(Class.class, Favorite.class);
 
-	String favoriteString = f.getFavorite(String.class);
+	String Favoritetring = f.getFavorite(String.class);
 	int favoriteInteger = f.getFavorite(Integer.class);
 	Class<?> favoriteClass = f.getFavorite(Class.class);
 
-	System.out.printf("%s %x %s\n", favoriteString, favoriteInteger, favoriteClass.getName());
+	System.out.printf("%s %x %s\n", Favoritetring, favoriteInteger, favoriteClass.getName());
 }
 ```
 
-Favorites 인스턴스는 타입 안전하다. 따라서 Favorites는 `타입 안전 이종 컨테이너`라 할 만하다. 
+Favorite 인스턴스는 타입 안전하다. 따라서 Favorite는 `타입 안전 이종 컨테이너`라 할 만하다. 
 
 `비한정적 와일드카드 타입`이라 이 맵 안에 아무것도 넣을 수 없다고 생각할 수 있지만, 사실은 그 반대다. 와일드카드 타입이 중첩 되었다는 점을 깨달아야 한다. 
 
@@ -53,22 +53,22 @@ Favorites 인스턴스는 타입 안전하다. 따라서 Favorites는 `타입 �
 1. **악의적인 클라이언트가 Class 객체를 (제네릭이 아닌) `로 타입`(아이템 26)으로 넘기면 Favorite 인스턴스의 `타입 안전성`이 쉽게 깨진다.** 하지만 이는 클라이언트 코드에서 컴파일할 때 `비검사 경고`가 뜰 것이다.
 ```java
 public class Favorite {
-	private Map<Class<?>, Object> favorites = new HashMap<>();
+	private Map<Class<?>, Object> Favorite = new HashMap<>();
 
 	public <T> void putFavorite(Class<T> type, T instance) {
-		favorites.put(Objects.requireNonNull(type), type.cast(instance));
+		Favorite.put(Objects.requireNonNull(type), type.cast(instance));
 	}
 	public <T> T getFavorite(Class<T> type) {
-		return type.cast(favorites.get(type));
+		return type.cast(Favorite.get(type));
 	}
 }
 ```
 
-    Favorites가 `타입 불변식`을 어기는 일이 없도록 보장하려면 `putFavorite` 메서드와 같이 `instance`의 타입이 `type`으로 명시한 타입과 같은지 확인하면 된다. 
+    Favorite가 `타입 불변식`을 어기는 일이 없도록 보장하려면 `putFavorite` 메서드와 같이 `instance`의 타입이 `type`으로 명시한 타입과 같은지 확인하면 된다. 
 
     `java.util.Collections`에는 `checkedSet`, `checkedList`, `checkedMap` 같은 메서드가 있는데 바로 이 방식을 적용한 컬렉션 래퍼들이다. 
 
-2. **Favorites 클래스의 두 번째 제약은 `실체화 불가 타입`에는 사용할 수 없다는 것이다.** 다시 말해, 즐겨 찾는 `String`이나 `String[]`은 저장할 수 있어도 즐겨 찾는 List<String>은 저장할 수 없다. 
+2. **Favorite 클래스의 두 번째 제약은 `실체화 불가 타입`에는 사용할 수 없다는 것이다.** 다시 말해, 즐겨 찾는 `String`이나 `String[]`은 저장할 수 있어도 즐겨 찾는 List<String>은 저장할 수 없다. 
 
     `List<String>`을 저장하려는 코드는 컴파일되지 않을 것이다. `List<String>`용 `Class` 객체를 얻을 수 없기 때문이다. `List<String>.class`라고 쓰면 문법 오류가 난다. `List<String>`과 `List<Integer>`는 `List.class`라는 객체를 공유하기 때문이다. 
 
