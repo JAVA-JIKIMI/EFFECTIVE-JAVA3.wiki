@@ -109,7 +109,7 @@ public class Union {
 
 ## Comparator와 Comparable
 
-Comparable<E> 보다는 Comparable<? super E>를 사용하고, Compator<E> 보다는 Comparator<? super E>를 사용해야 한다.
+Comparable\<E> 보다는 Comparable<? super E>를 사용하고, Compator\<E> 보다는 Comparator<? super E>를 사용해야 한다.
 
 ```java
 public interface Comparable<E>
