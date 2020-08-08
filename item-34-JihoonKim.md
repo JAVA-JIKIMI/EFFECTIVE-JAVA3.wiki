@@ -16,9 +16,6 @@ public static final int ORANGE_BLOOD = 2;
 	```
 - 포현력도 좋지 않다.
 - namespace를 지원하지 않아 접두어를 쓰는 등의 방법으로 이름 충돌을 방지해야 한다
-
-### 참고
-- https://woowabros.github.io/tools/2017/07/10/java-enum-uses.html
 - 컴파일하면 그 값이 클라이언트 파일에 그대로 새겨진다.(JSL-13.1)
 	- 상수의 값이 바뀌면 클라이언트도 반드시 다시 컴파일해야 함
 - 정수 대신 문자열 상수를 사용하는 변형 패턴(문자열 열거 패턴, string enum pattern)도 존재한다
@@ -220,3 +217,5 @@ public static Operation inverse(Operation op) {
 	- E.g. 태양계 행성, 체스 말, 메뉴 아이템, 연산 코드, 명령줄 플래그 등
 	- 정의된 상수 개수가 영원히 불변일 필요는 없다. (상수 추가돼도 바이너리 호환 가능)
 
+### 참고
+- https://woowabros.github.io/tools/2017/07/10/java-enum-uses.html
