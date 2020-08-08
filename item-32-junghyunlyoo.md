@@ -136,3 +136,16 @@ static <T> T[] pickTwo(T a, T b, T c) {
     throw new AssertionError();// 도달할 수 없다.
 } 
 ```
+이 메서드는 제네릭 가변인수를 받는 toArray 메서드를 호출한다는 점만 빼면 위험하지 않고 경고도 내지 않는다.
+
+이 메서드를 본 컴파일러는 toArray에 넘길 T 인스턴스 2개를 담을 varargs 매개변수 배열을 만드는 코드를 생성한다.
+
+이 코드가 만드는 배열의 타입은 Object[]이다. 
+
+pickTwo에 어떤 타입의 객체를 넘기더라도 담을 수 있는 가장 구체적인 타입이기 때문이다.
+
+그리고 toArray 메서드가 돌려준 이 Object[] 배열이 그대로 pickTwo를 호출한 클라이언트까지 전달된다.
+
+즉, pickTwo는 항상 Object[] 타입 배열을 반환한다.
+
+다음은 pickTwo를 호출하는 코드이다.
