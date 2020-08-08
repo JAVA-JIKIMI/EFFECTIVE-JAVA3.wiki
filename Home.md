@@ -49,13 +49,13 @@ Chapter 5 제네릭
 
 Chapter 6 열거 타입과 애너테이션
 * [[item 34] int 상수 대신 열거 타입을 사용하라 @지훈 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-34)
-* [[item 35] ordinal 메서드 대신 인스턴스 필드를 사용하라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-35)
-* [[item 36] 비트 필드 대신 EnumSet을 사용하라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-36)
-* [[item 37] ordinal 인덱싱 대신 EnumMap을 사용하라 @dodo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-37)
-* [[item 38] 확장할 수 있는 열거 타입이 필요하면 인터페이스를 사용하라 @dodo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-38)
-* [[item 39] 명명 패턴보다 에너테이션을 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-39)
-* [[item 40] @Override 애너테이션을 일관되게 사용하라 @JungHyunLyoo](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-40)
-* [[item 41] 정의하려는 것이 타입이라면 마커 인터페이스를 사용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-41)
+* [[item 35] ordinal 메서드 대신 인스턴스 필드를 사용하라 @효원 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-35)
+* [[item 36] 비트 필드 대신 EnumSet을 사용하라 @경희 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-36)
+* [[item 37] ordinal 인덱싱 대신 EnumMap을 사용하라 @시준 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-37)
+* [[item 38] 확장할 수 있는 열거 타입이 필요하면 인터페이스를 사용하라 @정현 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-38)
+* [[item 39] 명명 패턴보다 에너테이션을 사용하라 @인철 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-39)
+* [[item 40] @Override 애너테이션을 일관되게 사용하라 @지훈 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-40)
+* [[item 41] 정의하려는 것이 타입이라면 마커 인터페이스를 사용하라 @승민 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-41)
 
 Chapter 7 람다와 스트림
 * [[item 42] 익명클래스보다는 람다를 사용하라 @leekyunghee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-42)
