@@ -33,8 +33,8 @@ static <T> T[] toArray(T... args) {
 static <T> T[] pickTwo(T a, T b, T c) {
     switch(ThreadLocalRandom.current().nextInt(3)) {
     case 0: return toArray(a, b);
-    case 0: return toArray(a, b);
-    case 0: return toArray(a, b);
+    case 1: return toArray(a, b);
+    case 2: return toArray(a, b);
     }
     throw new AssertionError(); // 도달할 수 없다. 
 }
