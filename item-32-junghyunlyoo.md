@@ -149,3 +149,119 @@ pickTwo에 어떤 타입의 객체를 넘기더라도 담을 수 있는 가장 �
 즉, pickTwo는 항상 Object[] 타입 배열을 반환한다.
 
 다음은 pickTwo를 호출하는 코드이다.
+```java
+public static void main(String[] args) {
+    String[] attributes = pickTwo("좋은", "빠른", "저렴한");
+}
+```
+아무런 문제가 없는 메서드이니 별다른 경고 없이 컴파일된다.
+
+하지만 실행하려 들면 형변환하는 곳이 보이지 않아도 ClassCastException을 던진다. 
+
+왜냐하면 pickTwo의 반환값을 attributes에 저장하기 위해 
+
+String[]로 변환하는 코드가 컴파일러에 의해 자동 생성되기 때문이다.
+
+Object[]는 String[]의 하위 타입이 아니므로 이 형변환은 실패한다.
+
+이 실패가 다소 황당하게 느껴질 수 있다.
+
+왜냐하면 힙 오염을 발생시킨 진짜 원인인 toArray로부터 두 단계나 떨어져 있고
+
+varargs 매개변수 배열은 실제 매개변수가 저장된 후 변경된 적도 없기 때문이다.
+***
+이 예는 제네릭 varargs 매개변수 배열에 다른 메서드가 접근하도록 허용하면 안전하지 않다는 점을 다시 한번 상기시킨다. 
+
+단, 예외가 두 가지 있다.
+
+첫 번째, @SafeVarargs가 선언된 또 다른 varargs 메서드에 넘긴는 것은 안전하다.
+
+두 번째, 해당 배열 내용의 일부 함수를 호출만 하는(varargs를 받지 않는) 일반 메서드에 넘기는 것도 안전하다.
+
+아래 코드는 제네릭 varargs 매개변수를 안전하게 사용하는 전형적인 예다.
+```java
+@SafeVarargs
+static <T> List<T> flatten(List<? extends T>... lists) {
+    List<T> result = new ArrayList<>();
+    for (List<? extends T> list : lists)
+        result.addAll(list);
+    return result;
+}
+```
+flatten 메서드는 임의 개수의 리스트를 인수로 받고 받은 순서대로 그 안의 모든 원소를 하나의 리스트로 옮겨 반환한다.
+
+이 메서드에는 @SafeVarargs 애너테이션이 달려 있으니 선언하는 쪽과 사용하는 쪽 모두에서 경고를 내지 않는다.
+***
+@SafeVarargs 애너테이션을 사용해야 할 때를 정하는 규칙은 간단하다.
+
+제네릭이나 매개변수화 타입의 varargs 매개변수를 받는 모든 메서드에 @SafeVarargs를 달자. 
+
+그래야 사용자를 헷갈리게 하는 컴파일러 경고를 없앨 수 있다.
+
+이 말은 안전하지 않은 varargs 메서드는 절대 작성하지 말야야 한다는 뜻이기도 하다.
+
+자신이 컨트롤할 수 있는 메서드 중 제네릭 varargs 매개변수를 사용하며
+
+힙 오염 경고가 뜨는 메서드가 있다면, 그 메서드가 진짜 안전한지 점검하자.
+
+정리하자면, 다음 두 조건을 모두 만족하는 제네릭 varargs 메서드는 안전하다.
+
+- varargs 매개변수 배열에 아무것도 저장하지 않는다.
+
+- 그 배열(혹은 복제본)을 신뢰할 수 없는 코드에 노출하지 않는다.
+```
+@SafeVarargs 애너테이션은 재정의할 수 없는 메서드에만 달아야 한다.
+재정의한 메서드도 안전할지는 보장할 수 없기 때문이다.
+자바 8에서 이 애너테이션은 오직 정적 메서드와 final 인스턴스 메서드에만
+붙일 수 있고, 자바 9부터는 private 인스턴스 메서드에도 허용된다.
+```
+## @SafeVarargs 대신 List 사용하기
+@SafeVarargs 애너테이션이 유일한 정답은 아니다.
+
+item 28의 조언을 따라 (실체는 배열인) varargs 매개변수를 List 매개변수로 바꿀 수도 있다.
+
+이 방식을 앞서의 flatten 메서드에 적용하면 다음처럼 된다.
+
+매개변수 선언만 수정했음에 주목하자.
+```java
+static <T> List<T> flatten(List<List<? extends T>> lists) {
+    List<T> result = new ArrayList<>();
+    for (List<? extends T> list : lists)
+        result.addAll(list);
+    return result;
+}
+```
+정적 팩터리  메서드인 List.of를 활용하면 다음 코드와 같이 이 메서드에 임의 개수의 인수를 넘길 수 있다.
+
+이렇게 사용하는 게 가능한 이유는 List.of에 @SafeVarargs 애너테이션이 있기 때문이다.
+```java
+List<Integer> flatList = flatten(List.of(List.of(1, 2), List.of(3, 4, 5), List.of(6,7)));
+```
+이 방식의 장점은 컴파일러가 이 메서드의 타입 안전성을 검증할 수 있다는 데 있다.
+
+@SafeVarargs 애너테이션을 우리가 직접 달지 않아도 되며 실수로 안전하다고 판단할 걱정도 없다.
+
+단점이라면 클라이언트 코드가 살짝 지저분해지고 속도가 조금 느려질 수 있다는 정도다.
+***
+또한 이 방식은 varargs 메서드를 안전하게 작성하는 게 불가능한 상황에서도 쓸 수 있다.
+```java
+static <T> List<T> pickTwo(T a, T b, T c) {
+    switch(ThreadLocalRandom.current().nextInt(3)) {
+        case 0: return List.of(a, b);
+        case 1: return List.of(a, c);
+        case 2: return List.of(b, c);
+    }
+    throw new AssertionError();
+}
+```
+기존 toArray의 List 버전이 바로 List.of로, 자바 라이브러리 차원에서 제공하니 우리가 직접 작성할 필요도 없다.
+
+그리고 메인 메서드는 다음처럼 쓸 수 있다.
+```java
+public static void main(String[] args) {
+    List<String> attributes = pickTwo("좋은", "빠른", "저렴한");
+    System.out.println(attributes);
+}
+```
+
+결과 코드는 배열 없이 제네릭만 사용하므로 타입 안전하다.
