@@ -57,7 +57,7 @@ Chapter 6 열거 타입과 애너테이션
 * [[item 40] @Override 애너테이션을 일관되게 사용하라 @지훈 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-40)
 * [[item 41] 정의하려는 것이 타입이라면 마커 인터페이스를 사용하라 @승민 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-41)
 
-Chapter 7 람다와 스트림 [8월 22일 start)
+Chapter 7 람다와 스트림 [8월 22일 start]
 * [[item 42] 익명클래스보다는 람다를 사용하라 @효원](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-42)
 * [[item 43] 람다보다는 메서드 참조를 사용하라 @경희](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-43)
 * [[item 44] 표준 함수형 인터페이스를 사용하라 @시준](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-44)
