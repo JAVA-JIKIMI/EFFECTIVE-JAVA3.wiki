@@ -39,7 +39,7 @@ try (Stream<String> words = new Scanner(file).tokens()) {
 
 ```java
 List<String> topTen = freq.keySet().stream()
-	.sorted(comparing(freq::get).revered()
+	.sorted(comparing(freq::get)).revered()
 	.limit(10)
 	.collect(toList());
 ```
