@@ -47,7 +47,7 @@ class GoshThisClassnameIsHumongous{
 
 #### 정적 메서드를 가리키는 메서드 참조
 
-* java.util.function 패키지가 제공하는 **제네릭 정적 팩터리 메서드인 Function.identity()**를 사용하기 보다는 똑같은 기능의 람다(x → x)를 직접 사용하는 편이 코드도 짧고 명확함.
+* java.util.function 패키지가 제공하는 제네릭 정적 팩터리 메서드인 Function.identity()를 사용하기 보다는 똑같은 기능의 람다(x → x)를 직접 사용하는 편이 코드도 짧고 명확함.
 
 #### 인스턴스 메서드를 참조
 
@@ -56,6 +56,6 @@ class GoshThisClassnameIsHumongous{
 * 클래스 생성자를 가리키는 메서드 참조 - 팩터리 객체로 사용
 * 배열 생성자를 가리키는 메서드 참조
 
-# **결론**
+> 핵심요약
 
 **메서드 참조는 람다의 간단 명료한 대안이 될수 있는데, 메소드 참조 쪽이 짧고 명확하다면 메소드 참조를 쓰고 아니면 람다를 써라.**
