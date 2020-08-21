@@ -55,7 +55,7 @@ private static final Map<String, Operation> stringToEnum =
         Stream.of(values()).collect(toMap(Object::toString, e -> e));
 ```
 
-toMap 현태는 스트림의 각 원소가 고유한 키에 매핑되어 있을 때 적합하다. 스트림 원소 다수가 같은 키를 사용한다면 파이프라인이 IllegalStateException을 던지며 종료될 것이다. 
+toMap 형태는 스트림의 각 원소가 고유한 키에 매핑되어 있을 때 적합하다. 스트림 원소 다수가 같은 키를 사용한다면 파이프라인이 IllegalStateException을 던지며 종료될 것이다. 
 
 ## 각 키와 해당 키의 특정 원소를 연관 짓는 맵을 생성하는 수집기
 
