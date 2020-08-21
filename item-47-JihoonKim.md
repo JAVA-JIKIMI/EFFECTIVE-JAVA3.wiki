@@ -8,21 +8,22 @@
 
 스트림이 도입되면서 리턴 타입의 선택이 복잡해졌다.  
 
-스트림은 반복(iteration)을 지원하지 않기 때문에 스트림과 반복을 알맞게 조합해야 좋은 코드가 나온다.
-- 스트림이 Iterable을 학장(extend)하지 않았다.
+### 스트림의 반복 지원
+스트림은 Iterable을 확장(extends)하지 않아 반복(iteration)을 지원하지 않는다. 따라서, 스트림과 반복을 알맞게 조합해야 좋은 코드가 나온다.
 
 ```java
-// Compile 에러(타입 추론 한계)
+// Stream의 iterator 메서드에 메서드 참조를 건네 스트림의 반복을 지원 - Compile 에러(타입 추론 한계)
 for (ProcessHandle p : ProcessHandle.allProcesses()::iterator) { 
 	// process 처리
 }
 
-// 스트림 반복을 위한 '끔찍한' 우회 방법
+// Stream의 iterator 메서드에 메서드 참조를 건네어 스트림의 반복을 지원 - 스트림 반복을 위한 '끔찍한' 우회 방법
 for (ProcessHandle p : (Iterable<ProcessHandle>) ProcessHandle.allProcesses()::iterator) {
 	// process 처리
 }
-```
+```  
 
+어댑터 메서드 작성을 통해 개선 가능하다.
 ```java
 // Stream<E>를 Iterable<E>로 중개해주는 어댑터
 public static <E> Iterable<E> iterableOf(Stream<E> stream) {
@@ -35,25 +36,23 @@ for (ProcessHandle p : iterableOf(ProcessHandle.allProcesses())) {
 ```
 
 ```java
-// Iterable<E>를 Streawm<E>로 중개해주는 어댑터
+// Iterable<E>를 Stream<E>로 중개해주는 어댑터
 public static <E> Stream<E> streamOf(Iterable<E> iterable) {
 	return StreamSupport.stream(iterable.spliterator(), false); // 2nd param은 parallel 여부
-}
-
-for (ProcessHandle p : iterableOf(ProcessHandle.allProcesses())) {
-	// process 처리
 }
 ```
 
 공개 API를 작성한다면 스트림 파이프라인 사용자와 반복문 사용자 모두를 배려해야 한다.
 
+### 일반적으로 Collection 또는 그 하위 타입을 쓰는 게 최선이다.
 Collection 인터페이스는 Iterable의 하위 타입이고 stream 메서드도 제공하니 **반복과 스트림을 동시에 지원**한다. 
 따라서, **원소 시퀀스를 리턴하는 공개 API의 리턴 타입에는 일반적으로 Collection 또는 그 하위 타입을 쓰는 게 최선**이다.
 하지만, **단지 컬렉션을 리턴한다는 이유로 덩치 큰 시퀀스를 메모리에 올려서는 안 된다.**
 
+리턴할 시퀀스가 크지만 표현을 간결하게 할 수 있다면 전용 Collection을 구현하는 방안도 생각해보자.  
 
-리턴할 시퀀스가 크지만 표현을 간결하게 할 수 있다면 전용 Collection을 구현하는 방안도 생각해보자
-예를 들어, 주어진 집합의 멱집합(한 집합의 모든 부분집합을 원소로 하는 집합)을 리턴하는 상황( {a, b, c}의 멱집합은 { {}, {a}, {b}, {c}, {a, b}, {a, c}, {b, c}, {a, b, c} } )
+### 전용 Collection 예제
+주어진 집합의 멱집합(한 집합의 모든 부분집합을 원소로 하는 집합)을 리턴하는 상황( {a, b, c}의 멱집합은 { {}, {a}, {b}, {c}, {a, b}, {a, c}, {b, c}, {a, b, c} } )
 원소 개수가 n개 이면 멱집합의 원소 개수는 2^n개(지수배로 증가)
 
 AbstractList를 이용하여 컬렉션 구현
