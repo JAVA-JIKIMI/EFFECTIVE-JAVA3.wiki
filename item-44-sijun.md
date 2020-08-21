@@ -2,7 +2,7 @@
 
 람다를 지원하면서 상위 클래스의 기본 메서드를 재정의해 원하는 동작을 구현하는 템플릿 메서드 패턴이 정적 펙터리나 생서자를 제공하는 방법으로 대체되어 간다.
 
-LinkedHashMap의 removeEldestEntry를 예로 보자. 아래처럼 재정의할 경우, 맵에 새로운 entry가 추가될 때, 이 메서드를 호출하여 true가 반환되면 가장 오래된 원소를 제거한다. 즉, 가장 최근 100개를 유지하게 된다.
+`LinkedHashMap`의 `removeEldestEntry`를 예로 보자. 아래처럼 재정의할 경우, 맵에 새로운 entry가 추가될 때, 이 메서드를 호출하여 true가 반환되면 가장 오래된 원소를 제거한다. 즉, 가장 최근 100개를 유지하게 된다.
 
 ```java
 protected boolean removeEldestEntry(Map.Entry<K,V> eldest) {
@@ -10,7 +10,7 @@ protected boolean removeEldestEntry(Map.Entry<K,V> eldest) {
 }
 ```
 
-잘 동작하지만 람다를 사용하면 훨씬 잘 해낼 수 있다. LinkedHashMap을 오늘날 다시 구현한다면 함수 객체를 받는 정적 팩터리나 생성자를 제공했을 것이다. 예를들어 함수형 인터페이스는 다음처럼 선언할 수 있다.
+잘 동작하지만 람다를 사용하면 훨씬 잘 해낼 수 있다. `LinkedHashMap`을 오늘날 다시 구현한다면 함수 객체를 받는 정적 팩터리나 생성자를 제공했을 것이다. 예를들어 함수형 인터페이스는 다음처럼 선언할 수 있다.
 
 ```java
 @FunctionalInterface interface EldestEntryRemovalFunction<K,V>{
