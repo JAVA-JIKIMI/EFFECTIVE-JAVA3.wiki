@@ -52,7 +52,7 @@ Collection 인터페이스는 Iterable의 하위 타입이고 stream 메서드�
 AbstractList를 이용하여 컬렌션 구현
 - 비트벡터 사용
 
-```java linenos
+```java
 public class PowerSet {
     public static final <E> Collection<Set<E>> of(Set<E> s) {
        List<E> src = new ArrayList<>(s);
