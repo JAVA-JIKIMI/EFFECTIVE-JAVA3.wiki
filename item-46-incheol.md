@@ -10,7 +10,7 @@
 Map<String, Long> freq = new HashMap<>();
 try (Stream<String> words = new Scanner(file).tokens()) {
 	words.forEach(word -> {
-		freq.merge(word.toLowerCase(), 1L, Long::sum_;
+		freq.merge(word.toLowerCase(), 1L, Long::sum;
 	});
 }
 ```
