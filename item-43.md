@@ -1,1 +1,2 @@
 * [[item 43] 람다보다는 메서드 참조를 사용하라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-43-JungHyunLyoo)
+* [[item 43] 람다보다는 메서드 참조를 사용하라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-43-leekyunghee)
