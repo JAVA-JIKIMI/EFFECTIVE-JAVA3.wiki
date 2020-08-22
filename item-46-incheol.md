@@ -68,7 +68,7 @@ Map<Artist, Album> topHits = albums.collect(
 
 ## 그 외
 
-- groupingBy의 사촌격인 partitioningBy도 있다. 분류 함숭 자리에 프레디키드(predicate)를 받고 키가 Boolean인 맵을 반환한다.
+- groupingBy의 사촌격인 partitioningBy도 있다. 분류 함수 자리에 프레디키드(predicate)를 받고 키가 Boolean인 맵을 반환한다.
 - Stream의 count 메서드를 직접 사용하여 같은 기능을 수행할 수 있으니 collect(counting()) 형태로 사용할 일은 전혀 없다. Collections에는 이런 속성의 메서드가 16개나 더 있다. 그중 9개는 이름이 summing, averaging, summarizing 으로 시작하며, 각각 int, long, double 스트림용으로 하나씩 존재한다.
 - minBy, maxBy는 인수로 받은 비교자를 이용해 스트림에서 값이 가장 작은 혹은 가장 큰 원소를 찾아 반환한다.
 - Collectors의 joining 메서드는 CharSequence 인스턴스의 스트림에만 적용할 수 있다. 이 메소드는 연결 부위에 구분문자를 삽입하는데, 예컨대 구분문자로 쉼표(,)를 입력하면 CSV 형태의 문자열을 만들어준다.
