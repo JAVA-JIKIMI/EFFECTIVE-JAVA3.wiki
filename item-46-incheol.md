@@ -25,7 +25,7 @@ forEach 연산은 종단 연산 중 기능이 가장 적고 가장 '덜' 스트�
 Map<String, Long> freq;
 try (Stream<String> words = new Scanner(file).tokens()) {
 	freq = words.
-					collection(groupingBy(String::toLowerCase, counting()));
+		collection(groupingBy(String::toLowerCase, counting()));
 }
 ```
 
@@ -39,7 +39,7 @@ try (Stream<String> words = new Scanner(file).tokens()) {
 
 ```java
 List<String> topTen = freq.keySet().stream()
-	.sorted(comparing(freq::get)).revered()
+	.sorted(comparing(freq::get).reversed())
 	.limit(10)
 	.collect(toList());
 ```
