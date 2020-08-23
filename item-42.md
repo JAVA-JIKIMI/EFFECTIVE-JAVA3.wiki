@@ -1,1 +1,2 @@
 * [[item 42] 익명 클래스보다는 람다를 사용하라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-42-leekyunghee)
+* [[item 42] 익명 클래스보다는 람다를 사용하라 @hyowon ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-42-hyowon)
