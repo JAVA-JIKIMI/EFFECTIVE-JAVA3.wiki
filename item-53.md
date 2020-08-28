@@ -1,1 +1,2 @@
 * [[item 53] 가변인수는 신중히 사용하라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-53-JungHyunLyoo)
+* [[item 53] 가변인수는 신중히 사용하라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-53-incheol)
