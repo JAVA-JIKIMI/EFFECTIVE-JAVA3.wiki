@@ -56,7 +56,7 @@ public List<Cheese> getCheeses() {
 
 <br>
 
-### 길이가 0인 배열 리턴
+### 빈 배열 리턴
 ```java
 // 길이가 0일 수도 있는 배열을 리턴하는 올바른 방법
 public Cheese[] getCheeses() {
