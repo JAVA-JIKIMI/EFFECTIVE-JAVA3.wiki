@@ -1,1 +1,2 @@
 * [[item 54] null이 아닌, 빈 컬렉션이나 배열을 반환하라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-54-JungHyunLyoo)
+* [[item 54] null이 아닌, 빈 컬렉션이나 배열을 반환하라 @jihoonKim ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-54-jihoonKim)
