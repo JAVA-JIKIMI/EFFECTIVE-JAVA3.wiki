@@ -88,4 +88,4 @@ return cheesesInStock.toArray(new Cheese[cheesesInStock.size()]);
 array identity를 사용한다면 문제가 될 수 있다.
 
 ### 핵심 정리
-null은 예외처리가 필요하기 때문에, **빈 배열이나 빈 컬렉션을 반환**하라.
+null은 예외처리가 필요하기 때문에, **빈 배열이나 빈 컬렉션을 리턴**하라.
