@@ -38,20 +38,20 @@ public List<Cheese> getCheeses() {
 ```
 <br>
 
-매번 똑같은 빈 '불변(immutable)'컬렉션을 리턴하여 최적화
+매번 똑같은 빈 '불변(immutable)' 컬렉션을 리턴하여 최적화
 - Colections.emptyList()
 - Colections.emptySet()
 - Colections.emptyMap()
 
 ```java
-// 최적화 - 빈 '불변(immutable)'컬렉션 리턴(꼭 필요할 때만 사용하고, 성능 개선이 되는지 확인 필수)
+// 최적화 - 빈 '불변(immutable)' 컬렉션 리턴(꼭 필요할 때만 사용하고, 성능 개선이 되는지 확인 필수)
 public List<Cheese> getCheeses() {
 	return cheesesInStock.isEmtpy() ? Collections.emptyList()
 		: new ArrayList<>(cheesesInStock);
 }
 ```
 > 참고)  
-> 불변은 Thread-safe하다.
+> 불변은 Thread-safe하다.  
 > 불변에 add와 같은 변화를 시도한다면 UnsupportedOperationException이 발생할 수 있으므로, 조심히 사용해야 한다.
 
 <br>
@@ -76,16 +76,20 @@ private static final Cheese[] EMTPY_CHEESE_ARRAY = new Cheese[0];
 public Cheese[] getCheeses() {	
 	return cheesesInStock.toArray(EMTPY_CHEESE_ARRAY);
 }
+```
 > 참고)  
 > cheesesInStock의 사이즈가 1 이상이면 배열을 새로 생성해 리턴하고, 사이즈가 0이면 EMPTY_CHEESE_ARRAY를 리턴한다.  
 > array identity를 사용한다면 문제가 될 수 있기에, 모든 곳에 위 코드로 치환하는 것은 유효하지 않다.(https://shipilev.net/blog/2016/arrays-wisdom-ancients/)  
+
+<br>
 
 단순히 성능 개선 목적으로 toArray에 넘기는 배열을 미리 할당하는 건 오히려 [성능이 떨어진다는 연구 결과](https://shipilev.net/blog/2016/arrays-wisdom-ancients/)도 있다.
 ```java
 // 나쁜 예
 return cheesesInStock.toArray(new Cheese[cheesesInStock.size()]);
 ```
-array identity를 사용한다면 문제가 될 수 있다.
+
+<br>
 
 ### 핵심 정리
 null은 예외처리가 필요하기 때문에, **빈 배열이나 빈 컬렉션을 리턴**하라.
