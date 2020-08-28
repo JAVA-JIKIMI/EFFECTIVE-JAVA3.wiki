@@ -50,9 +50,9 @@ public List<Cheese> getCheeses() {
 		: new ArrayList<>(cheesesInStock);
 }
 ```
-> 참고)  
-> 불변은 Thread-safe하다.  
-> 불변에 add와 같은 변화를 시도한다면 UnsupportedOperationException이 발생할 수 있으므로, 조심히 사용해야 한다.
+> 참고)
+> - 불변은 Thread-safe하다.
+> - 불변에 add와 같은 변화를 시도한다면 UnsupportedOperationException이 발생할 수 있으므로, 조심히 사용해야 한다.
 
 <br>
 
@@ -63,10 +63,10 @@ public Cheese[] getCheeses() {
 	return cheesesInStock.toArray(new Cheese[0]);
 }
 ```
-> 참고)  
-> \<T> T[] List.toArray(T[] a) 메서드는 a의 사이즈가 크면 a 안에 원소를 담아 리턴한다.  
-> a의 사이즈가 List보다 작으면 T[] 타입을 새로 만들어 그 안에 원소를 담아 반환한다.  
-> cheesesInStock의 사이즈가 1 이상이면 배열을 새로 생성해 리턴하고, 사이즈가 0이면 0인 배열을 새로 생성해 리턴한다.  
+> 참고)
+> - \<T> T[] List.toArray(T[] a) 메서드는 a의 사이즈가 크면 a 안에 원소를 담아 리턴한다.
+> - a의 사이즈가 List보다 작으면 T[] 타입을 새로 만들어 그 안에 원소를 담아 반환한다.
+> - cheesesInStock의 사이즈가 1 이상이면 배열을 새로 생성해 리턴하고, 사이즈가 0이면 0인 배열을 새로 생성해 리턴한다.
 <br>
 
 ```java
@@ -77,9 +77,9 @@ public Cheese[] getCheeses() {
 	return cheesesInStock.toArray(EMTPY_CHEESE_ARRAY);
 }
 ```
-> 참고)  
-> cheesesInStock의 사이즈가 1 이상이면 배열을 새로 생성해 리턴하고, 사이즈가 0이면 EMPTY_CHEESE_ARRAY를 리턴한다.  
-> array identity를 사용한다면 문제가 될 수 있기에, 모든 곳에 위 코드로 치환하는 것은 유효하지 않다.(https://shipilev.net/blog/2016/arrays-wisdom-ancients/)  
+> 참고)
+> - cheesesInStock의 사이즈가 1 이상이면 배열을 새로 생성해 리턴하고, 사이즈가 0이면 EMPTY_CHEESE_ARRAY를 리턴한다.
+> - array identity를 사용한다면 문제가 될 수 있기에, 모든 곳에 위 코드로 치환하는 것은 유효하지 않다.(https://shipilev.net/blog/2016/arrays-wisdom-ancients/)
 
 <br>
 
