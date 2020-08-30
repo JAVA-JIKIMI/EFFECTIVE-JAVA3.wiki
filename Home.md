@@ -58,13 +58,13 @@ Chapter 6 열거 타입과 애너테이션
 * [[item 41] 정의하려는 것이 타입이라면 마커 인터페이스를 사용하라 @승민 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-41)
 
 Chapter 7 람다와 스트림 [8월 22일 start]
-* x [[item 42] 익명클래스보다는 람다를 사용하라 @효원](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-42)
+* [[item 42] 익명클래스보다는 람다를 사용하라 @효원](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-42)
 * [[item 43] 람다보다는 메서드 참조를 사용하라 @경희](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-43)
 * [[item 44] 표준 함수형 인터페이스를 사용하라 @시준](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-44)
 * [[item 45] 스트림은 주의해서 사용하라 @정현](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-45)
 * [[item 46] 스트림에서는 부작용 없는 함수를 사용하라 @인철](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-46)
 * [[item 47] 반환 타입으로는 스트림보다 컬렉션이 낫다 @지훈 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-47)
-* x [[item 48] 스트림 병렬화는 주의해서 적용하라 @승민 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-48)
+* [[item 48] 스트림 병렬화는 주의해서 적용하라 @승민 ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-48)
 
 Chapter 8 메서드 
 * [[item 49] 매개변수가 유효한지 검사하라 @효원](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-49)
