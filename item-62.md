@@ -1,1 +1,1 @@
-.
+* [[item 62] 다른 타입이 적절하다면 문자열 사용을 피하라 @SeungminLee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/itme-62-SeungminLee)
