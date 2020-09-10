@@ -4,7 +4,7 @@
 
 불변인 두 문자열을 연결할 경우 양쪽의 내용을 모두 복사해야하기 때문이다.
 
-코드 63-1. 문자열 연결을 잘못 사용한 예 - 느리다.
+**코드 63-1. 문자열 연결을 잘못 사용한 예 - 느리다.**
 
 ```java
 public String statement() {
@@ -15,7 +15,7 @@ public String statement() {
 }
 ```
 
-코드 63-2. StringBuilder를 사용해 문자열 연결 성능 향상
+**코드 63-2. StringBuilder를 사용해 문자열 연결 성능 향상**
 
 ```java
 public String statement2() {
@@ -32,6 +32,7 @@ public String statement2() {
 문자열 연결 연산자 `+` 의 수행 시간은 n^2에 비례하므로 statement와 statement2의 성능 격차도 점점 벌어질 것이다.
 
  
+
 ## 결론
 
 많은 문자열을 연결할 때는 문자열 연결 연산자 `+` 를 피하자.
