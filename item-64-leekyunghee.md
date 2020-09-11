@@ -16,9 +16,8 @@ Set<Son> sonSet = new LinkedHashSet<>();
 LinkedHashSet<Son> sonSet = new LinkedHashSet<>();
 ```
 
+#### 만약 LinkedHashSet을 TreeSet으로 변환해야 한다면 어떨까?
 ```java
-만약 LinkedHashSet을 TreeSet으로 변환해야 한다면 어떨까?
-
 //좋은 예
 Set<Son> sonSet = new TreeSet<>();
 
