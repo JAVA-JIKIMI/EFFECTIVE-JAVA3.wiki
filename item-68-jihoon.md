@@ -63,7 +63,7 @@
     - 보통 명사, 명사구 (E.g. Size, hashCode)
 	- get으로 시작하는 동사구로 짓는다 (E.g., getTime)
 	  - 주로 JavaBeans 명세에 뿌리를 두고 있다
-	  - 클래스가 한 송성의 getter와 setter를 모두 제공할 때도 적합한 규칙 (E.g. getAttribute, setAttribute)
+	  - 클래스가 한 속성의 getter와 setter를 모두 제공할 때도 적합한 규칙 (E.g. getAttribute, setAttribute)
     - get으로 시작하는 형태**만** 써야한다는 주장도 있지만 근거가 빈약하다(명사, 명사구 사용 코드가 더 가독성이 좋다).
       ```java
 	  if (car.speed() > 2 * SPEED_LIMIT)
