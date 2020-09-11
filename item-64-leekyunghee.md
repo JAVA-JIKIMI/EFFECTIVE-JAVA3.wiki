@@ -1,6 +1,6 @@
 # 객체는 인터페이스를 사용해 참조하라
 * 아이템 51 [메서드 시그니처를 신중히 설계하라] 에서 **매개변수 타입으로 클래스가 아니라 인터페이스를 사용하라** 는 내용이 있다. 
-* 예를 들어 메서드에 HashMap뿐 아니라 TreeMap, ConcurrentHashMap, TreeMap의 부분맵 등 어떤 Map 구현체도 인수로 건넬 수 있다. 
+* 예를 들어 메서드에 HashMap을 넘길 일은 전혀 없다. 대신 Map을사용하자. 그러면 어떤 Map 구현체도 인수로 건넬 수 있다. (TreeMap, ConcurrentHashMap) 
 * 인터페이스 대신에클래스를사용하면 클라이언트에게 특정 구현체만 사용하도록 제한하는 꼴이며 혹시라도 입력 데이터가 다른 형태로 존재한다면 명시한 특정 구현체의 객체로 옮겨 담느라 비싼 복사 비용을 치러야 한다. 
 * 이 내용을 **객체는 클래스가 아닌 인터페이스로 참조하라** 고까지 확장할 수 있다.
   
@@ -15,6 +15,20 @@ Set<Son> sonSet = new LinkedHashSet<>();
 // 나쁜 예. 클래스를 타입으로 사용했다.
 LinkedHashSet<Son> sonSet = new LinkedHashSet<>();
 ```
+
+```java
+만약 LinkedHashSet을 TreeSet으로 변환해야 한다면 어떨까?
+
+//좋은 예
+Set<Son> sonSet = new TreeSet<>();
+
+//나쁜 예
+LinkedHashSet<Son> sonSet = new TreeSet<>(); //컴파일 에러!
+
+```
+* 위의 좋은 예는 Set 인터페이스 타입이기 때문에 컴파일 타임/런타임에 전혀 문제가 되지 않는다.
+* 나쁜 예는 LinkedHashSet 타입이기 때문에 TreeSet을 LinkedHashSet로 형변환 할 수 없다고 에러가 발생한다.
+
 
 ### 인터페이스를 타입으로 사용하는 습관을 길러두면 프로그램이 훨씬 유연해질 것이다. 
 나중에 구현 클래스를 교체하고자 한다면 그저 새 클래스의 생성자(혹은 다른 정적 팩터리)를 호출해주기만 하면 된다. 
