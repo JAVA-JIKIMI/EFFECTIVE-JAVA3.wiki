@@ -63,14 +63,14 @@ for-each 문을 사용할 수 없는 상황이 세가지 존재한다.
 
 3. 병렬 반복(parallel iteration) - 여러 컬렉션을 병렬로 순회해야 한다면 각각의 반복자와 인덱스 변수를 사용해 엄격하고 명시적으로 제어해야 한다(의도한 것은 아니지만 앞서의 코드 58-4가 이러한 사례에 속한다).
 
-```java
-int[] sample1 = new int[100];
-int[] sample2 = new int[100];
-for(int i=0;i<100;i++) {
-	sample1[i] = 0;
-	sample2[i] = 1;
-}
-```
+    ```java
+    int[] sample1 = new int[100];
+    int[] sample2 = new int[100];
+    for(int i=0;i<100;i++) {
+    	sample1[i] = 0;
+    	sample2[i] = 1;
+    }
+    ```
 
 
 for-each 문은 컬렉션과 배열은 물론 Iterable 인터페이스르 구현한 객체라면 무엇이든 순회할 수 있다. Iterable 인터페이스는 다음과 같이 메서드가 단 하나 뿐이다.
