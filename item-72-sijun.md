@@ -56,7 +56,7 @@ Process finished with exit code 1
 
 - NullPointerException > IllegalArgumentException
     - null 값을 허용하지 않는 메서드
-- IndexOutOfBoundsException > IllegalARgumentException
+- IndexOutOfBoundsException > IllegalArgumentException
     - sequence의 허용 범위를 넘길 때
 
 - ConcurrentModificationExcpetion: 단일 스레드에서 사용하려고 설계한 객체를 여러 스레드가 동시에 수정하려 할 때 던지는 예외
