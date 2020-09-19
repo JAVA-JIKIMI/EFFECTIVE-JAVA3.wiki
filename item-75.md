@@ -1,1 +1,2 @@
 * [[item 75] 예외의 상세 메시지에 실패 관련 정보를 담으라 @SeungminLee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-75-SeungminLee)
+* [[item 75] 예외의 상세 메시지에 실패 관련 정보를 담으라 @jihoon ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-75-jihoon)
