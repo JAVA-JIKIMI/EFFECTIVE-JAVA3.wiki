@@ -95,7 +95,7 @@ Chapter 9 일반적인 프로그래밍 원칙
 Chapter 10 예외
 * [[item 69] 예외는 진짜 예외 상황에만 사용하라 @승민](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-69)
 * [[item 70] 복구할 수 있는 상황에는 검사 예외를, 프로그래밍 오류에는 런타임 예외를 사용하라 @효원](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-70)
-* [[item 71] 필요 없는 검사 예외 사용은 피하라 @경희](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-71)
+* [[item 71] x 필요 없는 검사 예외 사용은 피하라 @경희](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-71)
 * [[item 72] 표준 예외를 사용하라 @시준](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-72)
 * [[item 73] 추상화 수준에 맞는 예외를 던지라 @인철](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-73)
 * [[item 74] 메서드가 던지는 모든 예외를 문서화하라 @정현](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-74)
