@@ -1,0 +1,2 @@
+* [[item 81] wait와 notify보다는 동시성 유틸리티를 애용하라 @leekyunghee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-81-leekyunghee)
+* [[item 81] wait와 notify보다는 동시성 유틸리티를 애용하라 @junghyunlyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-81-junghyunlyoo)
