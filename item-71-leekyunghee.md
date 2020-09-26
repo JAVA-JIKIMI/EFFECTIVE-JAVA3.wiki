@@ -45,6 +45,7 @@ try {
 }
 ```
 ```java
+
 // 메서드 쪼개기 after
 if (obj.actionPermitted(args)) {
     obj.action(args);
@@ -67,7 +68,14 @@ if (obj.actionPermitted(args)) {
 
 
 
+
+
+
 ***
+
+
+
+
 
 
 ![image1](https://madplay.github.io/img/post/2019-03-02-java-checked-unchecked-exceptions-1.png)
