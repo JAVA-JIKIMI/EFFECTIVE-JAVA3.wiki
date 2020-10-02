@@ -1,1 +1,2 @@
 * [[item 87] 커스텀 직렬화 형태를 고려해보라 @SeungminLee ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-87-SeungminLee)
+* [[item 87] 커스텀 직렬화 형태를 고려해보라 @incheol ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-87-incheol)
