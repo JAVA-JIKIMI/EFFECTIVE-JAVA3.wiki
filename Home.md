@@ -4,6 +4,7 @@
 * [소개](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/소개)  
 * 한주에 각자 아이템 1개씩 업로드 하고 발표 (박효원 -> 이경희 -> 노시준 -> 정인철-> 유정현 -> 김지훈 -> 이승민)
 * [오프라인 모임내용](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/오프라인)  
+* [다음 읽을 책](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/다음_책)  
 
 
 Chapter 2 객체 생성과 파괴
