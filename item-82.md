@@ -1,1 +1,2 @@
 * [[item 82] 스레드 안전성 수준을 문서화하라 @JungHyunLyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-82-JungHyunLyoo)
+* [[item 82] 스레드 안전성 수준을 문서화하라 @jihoon ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-82-jihoon)
