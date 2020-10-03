@@ -1,6 +1,6 @@
  프로그램의 동작을 스레드 스케줄러에 기대지 말라
 
-## (참고)Java에서 다중작업을 처리하기 위한 방법들
+## **([참고](http://sjava.net/tag/countdownlatch/)) Java에서 다중작업을 처리하기 위한 방법들**
 
 1. Executor Framework 
 2. 카운트다운래치(CountDownLatch) & 사이클릭배리어(CyclicBarrier)
