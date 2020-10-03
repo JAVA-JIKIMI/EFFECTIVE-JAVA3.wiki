@@ -11,7 +11,7 @@ public class Elvis {
 }
 ```
 - 이 클래스에 implements Serializable을 추가하는 순간 더 이상 싱글턴이 아니게 된다.
-  - 커스텀 직렬를 쓰더라도, 명시적 readObject를 제공하더라도 소용없다.
+  - 커스텀 직렬화나 명시적 readObject를 제공하더라도 소용없다.
 - 어떤 readObject를 사용하든 이 클래스가 초기화될 때 만들어진 인스턴스와는 별개인 인스턴스가 리턴된다.
 
 - readResolve 기능을 이용하면 readObject가 만들어내 인스턴스를 다른 것으로 대체할 수 있다. 
@@ -31,7 +31,7 @@ public class Elvis implements Serializable {
 ```
 - 역직렬화한 객체의 클래스가 readResolve 메서드를 정의해 뒀다면, 역직렬화 후 새로 생성된 객체를 인수로 이 메서드가 호출되고, 이 메서드가 리턴한 객체 참조가 새로 생성된 객체를 대신해 리턴된다. 
 - readResolve를 인스턴스 통제 목적으로 사용한다면 클래스 내부의 객체 참조 타입 인스턴스 필드는 직렬화될 필요가 없으므로 transient를 선언해야 한다.
-  - 싱글턴에서는 readResolve 메서드가 최초 생성된 인스턴스를 리턴하게 만들어 readObject 메서드가 만들어낸 새로운 인스턴스가 필요 없고, 인스턴스 변수 역시 직렬화할 필요가 없기 때문이다.
+  - 싱글턴에서 readResolve 메서드가 최초 생성된 인스턴스를 리턴하게 만들어 readObject 메서드가 만들어낸 새로운 인스턴스가 필요 없고, 인스턴스 변수 역시 직렬화할 필요가 없기 때문이다.
 ```java
 public class Elvis implements Serializable {
     public static final Elvis INSTANCE = new Elvis();
@@ -51,6 +51,7 @@ public class Elvis implements Serializable {
     }
 }
 ```
+- 
 
 ### 싱글턴을 원소 하나짜리 열거 타입으로 구현
 ```java
