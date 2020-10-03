@@ -1,1 +1,2 @@
 * [[item 88] readObject 메서드는 방어적으로 작성하라 @lsucret ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-88-lsucret) 
+* [[item 88] readObject 메서드는 방어적으로 작성하라 @junghyunlyoo ](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-88-junghyunlyoo) 
