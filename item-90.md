@@ -1,1 +1,1 @@
-직렬화된 인스턴스 대신 직렬화 프록시 사용을 검토하라
+* [[item 90] 직렬화된 인스턴스 대신 직렬화 프록시 사용을 검토하라 @SeungminLee](https://github.com/JAVA-JIKIMI/EFFECTIVE-JAVA3/wiki/item-90-SeungminLee)
